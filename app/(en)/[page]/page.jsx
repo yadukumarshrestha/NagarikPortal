@@ -1,0 +1,20 @@
+import { notFound } from "next/navigation";
+import StaticView from "@/components/views/StaticView";
+import { pages, pageSlugs } from "@/lib/i18n";
+import { pageMetadata } from "@/lib/seo";
+
+export const dynamicParams = false;
+export const generateStaticParams = () => pageSlugs.map((page) => ({ page }));
+
+export async function generateMetadata({ params }) {
+  const { page } = await params;
+  const p = pages.en[page];
+  if (!p) return {};
+  return pageMetadata({ lang: "en", path: `/${page}`, title: `${p.title} — Sajilo Sathi`, description: p.desc });
+}
+
+export default async function Page({ params }) {
+  const { page } = await params;
+  if (!pages.en[page]) notFound();
+  return <StaticView lang="en" slug={page} />;
+}
