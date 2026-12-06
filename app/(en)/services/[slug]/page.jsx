@@ -13,7 +13,7 @@ export async function generateMetadata({ params }) {
   return pageMetadata({
     lang: "en",
     path: `/services/${slug}`,
-    title: `${s.name} Nepal: Documents, Steps & Forms — Sajilo Sathi`,
+    title: `${s.name} Nepal: Documents, Steps & Forms — NagarikPortal`,
     description: `${s.short} Check required documents, application steps, and the official ${s.office} portal.`,
     keywords: s.keywords,
   });

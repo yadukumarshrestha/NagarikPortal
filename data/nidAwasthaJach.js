@@ -238,7 +238,7 @@ export const nidAwasthaJachContent = {
         subtitle: "What to do if online status or SMS shows no update",
         intro: "If the online portal or SMS does not show your status:",
         steps: [
-          "Call DONIDCR's official toll-free citizen helpline at 1147 (free from any phone across Nepal, Sun–Fri 10am–5pm) to check card progress.",
+          "Call DONIDCR's official toll-free citizen helpline at 1147 (free from any phone across Nepal, Mon–Fri 9:00 AM – 5:00 PM; Winter Kartik 16–Magh 15: 9:00 AM – 4:00 PM) to check card progress.",
           "Contact the National ID unit at your District Administration Office (DAO).",
           "Inquire at the local level (Ward / Municipality) or registration center where you gave biometrics.",
           "Carry your Application Number slip, original Nepali citizenship certificate, and supporting details.",

@@ -5,7 +5,7 @@ import { getTopicTags } from "@/data/searchIndex";
 export const metadata = pageMetadata({
   lang: "en",
   path: "/services/national-id/naya-darta/required-documents",
-  title: "National ID Required Documents Checklist (Nepal) — Sajilo Sathi",
+  title: "National ID Required Documents Checklist (Nepal) — NagarikPortal",
   description:
     "Full checklist of mandatory citizenship rules and conditional proofs (marriage, migration, birth date) for online and offline National ID registration.",
   keywords: getTopicTags("nid-required-docs"),

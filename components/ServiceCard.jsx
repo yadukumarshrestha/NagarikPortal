@@ -27,9 +27,19 @@ export default function ServiceCard({ service, lang }) {
 
       <div className="card-footer">
         <div className="card-meta tabular-nums">
-          <span>{service.documents.length} {t.services.docsLabel}</span>
-          <span aria-hidden="true">·</span>
-          <span>{service.steps.length} {t.services.stepsLabel}</span>
+          {service.slug === "national-id" ? (
+            <>
+              <span>{lang === "np" ? "७ गाइड" : "7 guides"}</span>
+              <span aria-hidden="true">·</span>
+              <span>{lang === "np" ? "४ A4 फाराम" : "4 A4 forms"}</span>
+            </>
+          ) : (
+            <>
+              <span>{service.documents.length} {t.services.docsLabel}</span>
+              <span aria-hidden="true">·</span>
+              <span>{service.steps.length} {t.services.stepsLabel}</span>
+            </>
+          )}
         </div>
         <span className="card-more">
           <span>{t.services.cardCta}</span>

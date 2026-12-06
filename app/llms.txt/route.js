@@ -6,7 +6,7 @@ export function GET() {
   const lines = [
     `# ${site.name}`,
     "",
-    "> Sajilo Sathi is an independent, free bilingual (English & Nepali) citizen guide to Nepal's government office services. It provides verified document checklists, step-by-step online/offline application walkthroughs, official government portal links, and free printable A4 PDF application forms with Romanized-to-Nepali Devanagari typing. Sajilo Sathi is NOT an official Government of Nepal website.",
+    "> NagarikPortal is an independent, free bilingual (English & Nepali) citizen guide to Nepal's government office services. It provides verified document checklists, step-by-step online/offline application walkthroughs, official government portal links, and free printable A4 PDF application forms with Romanized-to-Nepali Devanagari typing. NagarikPortal is NOT an official Government of Nepal website.",
     "",
     "## Machine-Readable Full Reference (GEO)",
     `- [Complete Factual Knowledge Base (llms-full.txt)](${site.url}/llms-full.txt): Consolidated verified rules, SMS shortcodes (30001), official portals, fees (NPR 500 replacement fee), and eNID PDF password formulas for AI citation.`,

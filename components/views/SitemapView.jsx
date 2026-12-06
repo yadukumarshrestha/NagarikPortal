@@ -16,8 +16,8 @@ export default function SitemapView({ lang }) {
 
   const title = isNp ? "साइटम्याप — सम्पूर्ण पृष्ठ र सेवाको सूची" : "Sitemap — Complete Directory of Guides & Forms";
   const lead = isNp
-    ? "सजिलो साथीमा उपलब्ध सबै सरकारी सेवा गाइड, राष्ट्रिय परिचयपत्रका उप-पृष्ठ, डिजिटल A4 फाराम, आधिकारिक पोर्टल र XML साइटम्यापको एकीकृत सूची।"
-    : "Complete index of every Nepal government service guide, National ID sub-guide, printable A4 form, official portal, and XML sitemap on Sajilo Sathi.";
+    ? "NagarikPortal (नागरिक पोर्टल) मा उपलब्ध सबै सरकारी सेवा गाइड, राष्ट्रिय परिचयपत्रका उप-पृष्ठ, डिजिटल A4 फाराम, आधिकारिक पोर्टल र XML साइटम्यापको एकीकृत सूची।"
+    : "Complete index of every Nepal government service guide, National ID sub-guide, printable A4 form, official portal, and XML sitemap on NagarikPortal.";
 
   const xmlSitemaps = [
     { href: "/sitemap.xml", label: isNp ? "मास्टर XML साइटम्याप इन्डेक्स (/sitemap.xml)" : "Master XML Sitemap Index (/sitemap.xml)" },

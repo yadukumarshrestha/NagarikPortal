@@ -72,8 +72,8 @@ export default function NidHelplineBar({ lang = "np", compact = false }) {
               <Clock size={13} aria-hidden="true" />
               <span>
                 {isNp
-                  ? "कार्यालय समय: आइतबार–शुक्रबार १०:०० – १७:००"
-                  : "Hours: Sun–Fri 10:00 AM – 5:00 PM"}
+                  ? "कार्यालय समय: सोमबार–शुक्रबार ९:०० – १७:०० (जाडोमा १६:००)"
+                  : "Hours: Mon–Fri 9:00 AM – 5:00 PM (Winter: 4:00 PM)"}
               </span>
             </span>
             <span className="nid-helpline-meta-sep" aria-hidden="true">·</span>

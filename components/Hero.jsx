@@ -171,27 +171,25 @@ export default function Hero({ lang, items, popular, topics = [] }) {
         <div className="popular rise" style={{ "--d": "320ms" }}>
           <span className="popular-label">{t.hero.popular}</span>
           <div className="popular-list">
-            {popular.map((s, i) => (
-              <Link key={s.slug} href={lp(lang, `/services/${s.slug}`)} className="quick-link">
-                <span className="quick-num tabular-nums">0{i + 1}</span>
-                <span>{s.name}</span>
-              </Link>
-            ))}
-            <Link href={lp(lang, "/services/national-id/awastha-jach")} className="quick-link">
+            <Link href={lp(lang, "/services/national-id")} className="quick-link">
+              <span className="quick-num tabular-nums">01</span>
+              <span>{lang === "np" ? "राष्ट्रिय परिचयपत्र (NID)" : "National ID (NID)"}</span>
+            </Link>
+            <Link href={lp(lang, "/services/driving-licence")} className="quick-link">
+              <span className="quick-num tabular-nums">02</span>
+              <span>{lang === "np" ? "सवारी लाइसेन्स" : "Driving Licence"}</span>
+            </Link>
+            <Link href={lp(lang, "/services/pan-card")} className="quick-link">
+              <span className="quick-num tabular-nums">03</span>
+              <span>{lang === "np" ? "प्यान कार्ड (PAN)" : "PAN Card"}</span>
+            </Link>
+            <Link href={lp(lang, "/services/police-report")} className="quick-link">
+              <span className="quick-num tabular-nums">04</span>
+              <span>{lang === "np" ? "प्रहरी रिपोर्ट (PCC)" : "Police Clearance"}</span>
+            </Link>
+            <Link href={lp(lang, "/sitemap")} className="quick-link">
               <span className="quick-num tabular-nums">05</span>
-              <span>{lang === "np" ? "अवस्था जाँच (30001)" : "NID Status (30001)"}</span>
-            </Link>
-            <Link href={lp(lang, "/services/national-id/card-na-chhapiyema")} className="quick-link">
-              <span className="quick-num tabular-nums">06</span>
-              <span>{lang === "np" ? "कार्ड नछापिएमा / फाराम" : "NID Not Printed / Rejection"}</span>
-            </Link>
-            <Link href={lp(lang, "/services/national-id/card-line-prakriya")} className="quick-link">
-              <span className="quick-num tabular-nums">07</span>
-              <span>{lang === "np" ? "कार्ड कसरी लिने" : "Card Collection"}</span>
-            </Link>
-            <Link href={lp(lang, "/services/national-id/download-enid")} className="quick-link">
-              <span className="quick-num tabular-nums">08</span>
-              <span>{lang === "np" ? "eNID डाउनलोड" : "Download eNID"}</span>
+              <span>{lang === "np" ? "सबै गाइड र A4 फाराम" : "All Guides & A4 Forms"}</span>
             </Link>
           </div>
         </div>

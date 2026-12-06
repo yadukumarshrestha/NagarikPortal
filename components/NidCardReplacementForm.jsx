@@ -17,7 +17,7 @@ import {
 import { hasAsciiLetters, romanToNepali } from "@/lib/romanToNepali";
 import { lp } from "@/lib/site";
 
-const STORAGE_KEY = "sajilosathi_nid_replacement_form_v1";
+const STORAGE_KEY = "nagarikportal_nid_replacement_form_v1";
 
 const initialForm = {
   date: "",

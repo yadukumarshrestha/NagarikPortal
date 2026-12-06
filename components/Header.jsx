@@ -27,7 +27,7 @@ export default function Header({ lang }) {
   return (
     <header className="header">
       <div className="container header-inner">
-        <Link href={lp(lang, "/")} aria-label="Sajilo Sathi" className="header-brand" onClick={close}>
+        <Link href={lp(lang, "/")} aria-label="NagarikPortal" className="header-brand" onClick={close}>
           <Logo />
         </Link>
 

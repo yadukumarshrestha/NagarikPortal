@@ -21,9 +21,13 @@ export const GLOBAL_SEO_TAGS = {
     "driving licence nepal dotm",
     "pan card nepal ird",
     "police clearance report nepal",
+    "nagarikportal",
+    "nagarik portal nepal",
   ],
   np: [
     "राष्ट्रिय परिचयपत्र नेपाल",
+    "nagarikportal",
+    "नागरिक पोर्टल",
     "nid help nepal",
     "nid card rejection form",
     "राष्ट्रिय परिचयपत्र कार्ड परिवर्तन फाराम",

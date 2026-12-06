@@ -10,7 +10,7 @@ export async function generateMetadata({ params }) {
   const { page } = await params;
   const p = pages.np[page];
   if (!p) return {};
-  return pageMetadata({ lang: "np", path: `/${page}`, title: `${p.title} — Sajilo Sathi`, description: p.desc });
+  return pageMetadata({ lang: "np", path: `/${page}`, title: `${p.title} — NagarikPortal`, description: p.desc });
 }
 
 export default async function Page({ params }) {

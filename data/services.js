@@ -66,16 +66,16 @@ export const services = [
     ],
     documents: {
       en: [
-        "Nepali citizenship certificate (original and copy)",
-        "For minors: birth registration certificate",
-        "For minors: citizenship of a parent",
-        "Proof of any change in name or address (for example, a marriage registration)",
+        "Original Nepali citizenship certificate",
+        "Migration certificate (if migrated from district of citizenship)",
+        "Marriage certificate (if updating marital status or spouse name)",
+        "Academic certificate or passport (if citizenship shows year only without full DOB)",
       ],
       np: [
-        "नेपाली नागरिकताको प्रमाणपत्र (सक्कल र प्रतिलिपि)",
-        "नाबालकका लागि: जन्म दर्ताको प्रमाणपत्र",
-        "नाबालकका लागि: आमा/बुबाको नागरिकता",
-        "नाम वा ठेगाना फेरिएको भए सम्बन्धित प्रमाण (जस्तै: विवाह दर्ता)",
+        "सक्कल नेपाली नागरिकताको प्रमाणपत्र",
+        "बसाइँसराइ दर्ता प्रमाणपत्र (नागरिकता जारी जिल्ला भन्दा बाहिर बसाइँसराइ गरेको भए)",
+        "विवाह दर्ता प्रमाणपत्र (विवाहित र नागरिकतामा पति/पत्नीको नाम नखुलेको भए)",
+        "शैक्षिक प्रमाणपत्र वा राहदानी (नागरिकतामा जन्ममिति पूरा नखुलेको भए)",
       ],
     },
     steps: {

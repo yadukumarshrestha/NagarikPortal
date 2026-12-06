@@ -19,7 +19,7 @@ import {
 import { hasAsciiLetters, romanToNepali } from "@/lib/romanToNepali";
 import { lp } from "@/lib/site";
 
-const STORAGE_KEY = "sajilosathi_nid_offline_form_v1";
+const STORAGE_KEY = "nagarikportal_nid_offline_form_v1";
 
 const CITIZENSHIP_TYPES = [
   "जन्मसिद्ध",

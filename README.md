@@ -1,4 +1,4 @@
-# Sajilo Sathi — All government service information in one place
+# NagarikPortal — All government service information in one place
 
 Next.js (App Router) frontend-only. English: `/`  ·  Nepali: `/np`
 

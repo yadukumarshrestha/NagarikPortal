@@ -14,7 +14,7 @@ export const nidSubFaqs = {
           a: "Your original Nepali citizenship certificate is mandatory. Conditional original proofs are required if updating unrecorded details—such as a marriage registration certificate and spouse citizenship, migration certificate, or academic transcript/birth registration for an exact birth date.",
         },
         {
-          q: "Can I print a ready-to-submit offline NID form using Sajilo Sathi?",
+          q: "Can I print a ready-to-submit offline NID form using NagarikPortal?",
           a: "Yes. Switch to the Digital Offline Application Form tab above, type in English (it automatically converts to Nepali Devanagari Unicode), and print or download an exact 2-page A4 PDF ready to sign and submit.",
         },
       ],
@@ -31,7 +31,7 @@ export const nidSubFaqs = {
           a: "आफ्नो सक्कल नेपाली नागरिकता प्रमाणपत्र अनिवार्य चाहिन्छ। विवाह, बसाइँसराइ वा जन्म मिति प्रमाणित गर्नुपर्ने अवस्थामा सक्कल विवाह दर्ता, बसाइँसराइ दर्ता वा शैक्षिक/जन्म दर्ता प्रमाणपत्र पनि साथमा लैजानुपर्छ।",
         },
         {
-          q: "के सजिलो साथीबाट प्रिन्ट गर्न मिल्ने अफलाइन परिचयपत्र फाराम तयार गर्न सकिन्छ?",
+          q: "के NagarikPortal बाट प्रिन्ट गर्न मिल्ने अफलाइन परिचयपत्र फाराम तयार गर्न सकिन्छ?",
           a: "सकिन्छ। माथि रहेको 'अफलाइन डिजिटल फाराम' ट्याबमा गएर रोमन अंग्रेजीमा टाइप गर्दा स्वतः नेपाली युनिकोड बन्छ र सिधै २ पेजको A4 PDF डाउनलोड वा प्रिन्ट गर्न सकिन्छ।",
         },
       ],
@@ -52,7 +52,7 @@ export const nidSubFaqs = {
         },
         {
           q: "What is DONIDCR's toll-free number if my status shows an issue?",
-          a: "Call the Department's official toll-free citizen helpline at 1147 (toll-free from any phone in Nepal, Sun–Fri 10am–5pm) to check on status blocks, Not Approved/Terminated issues, or delays.",
+          a: "Call the Department's official toll-free citizen helpline at 1147 (toll-free from any phone in Nepal, Mon–Fri 9:00 AM – 5:00 PM; Winter Kartik 16–Magh 15: 9:00 AM – 4:00 PM) to check on status blocks, Not Approved/Terminated issues, or delays.",
         },
       ],
     },
@@ -275,11 +275,11 @@ export const serviceFaqs = {
     en: [
       {
         q: "What is the official toll-free helpline number for National ID (DONIDCR) in Nepal?",
-        a: "The official toll-free helpline number is 1147. You can call 1147 free of charge from any mobile or landline across Nepal during government office hours (Sunday to Friday, 10:00 AM to 5:00 PM) for card delay, status, correction, or enrollment queries.",
+        a: "The official toll-free helpline number is 1147. You can call 1147 free of charge from any mobile or landline across Nepal during government office hours (Monday to Friday, 9:00 AM to 5:00 PM; Winter Kartik 16 – Magh 15: 9:00 AM to 4:00 PM) for card delay, status, correction, or enrollment queries.",
       },
       {
-        q: "Is Sajilo Sathi connected to DONIDCR?",
-        a: "No. Sajilo Sathi is an independent citizen guide linking to official DONIDCR portals (donidcr.gov.np and citizenportal.donidcr.gov.np) and offering free printable A4 forms.",
+        q: "Is NagarikPortal connected to DONIDCR?",
+        a: "No. NagarikPortal is an independent citizen guide linking to official DONIDCR portals (donidcr.gov.np and citizenportal.donidcr.gov.np) and offering free printable A4 forms.",
       },
       {
         q: "Can I check my NID status, download eNID, and print replacement forms here?",
@@ -289,10 +289,10 @@ export const serviceFaqs = {
     np: [
       {
         q: "राष्ट्रिय परिचयपत्र तथा पञ्जीकरण विभाग (DONIDCR) को आधिकारिक टोल फ्री नम्बर के हो?",
-        a: "विभागको आधिकारिक टोल फ्री नम्बर ११४७ (1147) हो। नेपालभित्रका जुनसुकै मोबाइल वा फोनबाट विना कुनै शुल्क (निःशुल्क) कल गरी परिचयपत्रको अवस्था, कार्ड नछापिनुको कारण वा समस्याबारे कार्यालय समय (आइतबार–शुक्रबार बिहान १०:०० देखि साँझ ५:००) मा प्रत्यक्ष बुझ्न सक्नुहुन्छ।",
+        a: "विभागको आधिकारिक टोल फ्री नम्बर ११४७ (1147) हो। नेपालभित्रका जुनसुकै मोबाइल वा फोनबाट विना कुनै शुल्क (निःशुल्क) कल गरी परिचयपत्रको अवस्था, कार्ड नछापिनुको कारण वा समस्याबारे कार्यालय समय (सोमबार–शुक्रबार बिहान ९:०० देखि बेलुका ५:०० बजे; जाडोयाम कात्तिक १६–माघ १५: बिहान ९:०० देखि ४:०० बजे) मा प्रत्यक्ष बुझ्न सक्नुहुन्छ।",
       },
       {
-        q: "के सजिलो साथी राष्ट्रिय परिचयपत्र विभाग (DONIDCR) को आधिकारिक साइट हो?",
+        q: "के NagarikPortal राष्ट्रिय परिचयपत्र विभाग (DONIDCR) को आधिकारिक साइट हो?",
         a: "होइन। यो नागरिक सुविधाका लागि बनाइएको स्वतन्त्र मार्गदर्शन हो, जसले विभागका आधिकारिक पोर्टल र निःशुल्क प्रिन्ट गर्न मिल्ने A4 फाराममा मद्दत गर्छ।",
       },
       {

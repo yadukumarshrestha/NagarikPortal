@@ -13,7 +13,7 @@ export async function generateMetadata({ params }) {
   return pageMetadata({
     lang: "np",
     path: `/services/${slug}`,
-    title: `${s.name}: आवश्यक कागजात र प्रक्रिया — Sajilo Sathi`,
+    title: `${s.name}: आवश्यक कागजात र प्रक्रिया — NagarikPortal`,
     description: `${s.short} ${s.office} को आधिकारिक पोर्टल, कागजात सूची र चरणबद्ध प्रक्रिया हेर्नुहोस्।`,
     keywords: s.keywords,
   });

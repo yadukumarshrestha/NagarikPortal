@@ -124,15 +124,27 @@ export default function ServiceView({ lang, s }) {
               </div>
               <p>{t.detail.guideNoteText}</p>
               <div className="detail-guide-meta tabular-nums">
-                {hasCategories && (
+                {s.slug === "national-id" ? (
                   <>
                     <span>{s.categories.length} {t.detail.categoriesCountLabel}</span>
                     <span aria-hidden="true">·</span>
+                    <span>4 {lang === "np" ? "डिजिटल A4 फाराम" : "digital A4 forms"}</span>
+                    <span aria-hidden="true">·</span>
+                    <span>{s.quickGuides.length} {lang === "np" ? "मुख्य गाइड" : "key guides"}</span>
+                  </>
+                ) : (
+                  <>
+                    {hasCategories && (
+                      <>
+                        <span>{s.categories.length} {t.detail.categoriesCountLabel}</span>
+                        <span aria-hidden="true">·</span>
+                      </>
+                    )}
+                    <span>{s.documents.length} {t.detail.docsCountLabel}</span>
+                    <span aria-hidden="true">·</span>
+                    <span>{s.steps.length} {t.detail.stepsCountLabel}</span>
                   </>
                 )}
-                <span>{s.documents.length} {t.detail.docsCountLabel}</span>
-                <span aria-hidden="true">·</span>
-                <span>{s.steps.length} {t.detail.stepsCountLabel}</span>
               </div>
             </div>
 
@@ -175,15 +187,17 @@ export default function ServiceView({ lang, s }) {
         )}
 
         <div className="detail-cols">
-          <section className="panel" aria-labelledby="docs-heading">
-            <h2 id="docs-heading">{t.detail.docs}</h2>
-            <InteractiveChecklist
-              items={s.documents}
-              hint={t.detail.docsHint}
-              readyLabel={t.detail.docsReady}
-              resetLabel={t.detail.docsReset}
-            />
-          </section>
+          {s.slug !== "national-id" && (
+            <section className="panel" aria-labelledby="docs-heading">
+              <h2 id="docs-heading">{t.detail.docs}</h2>
+              <InteractiveChecklist
+                items={s.documents}
+                hint={t.detail.docsHint}
+                readyLabel={t.detail.docsReady}
+                resetLabel={t.detail.docsReset}
+              />
+            </section>
+          )}
 
           <section className="panel" aria-labelledby="steps-heading">
             <h2 id="steps-heading">{t.detail.steps}</h2>

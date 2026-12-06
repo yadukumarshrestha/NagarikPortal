@@ -11,7 +11,7 @@ export default function ContactForm({ c }) {
 
   const submit = (e) => {
     e.preventDefault();
-    const subject = encodeURIComponent(`Sajilo Sathi — ${name || "message"}`);
+    const subject = encodeURIComponent(`NagarikPortal — ${name || "message"}`);
     const body = encodeURIComponent(`${msg}\n\n— ${name || ""} (${mail})`);
     setSent(true);
     window.location.href = `mailto:${site.email}?subject=${subject}&body=${body}`;

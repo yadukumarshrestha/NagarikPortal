@@ -5,7 +5,7 @@ import { getTopicTags } from "@/data/searchIndex";
 export const metadata = pageMetadata({
   lang: "en",
   path: "/services/national-id/card-na-chhapiyema",
-  title: "If National ID Card Is Not Printed & Rejection Form — Sajilo Sathi",
+  title: "If National ID Card Is Not Printed & Rejection Form — NagarikPortal",
   description:
     "Fix unprinted National ID cards in Nepal: mobile team delays, Plan for Production, Not Approved / Terminated fixes, and printable A4 Card Rejection Form.",
   keywords: getTopicTags("nid-card-rejection"),

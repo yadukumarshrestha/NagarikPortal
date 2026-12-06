@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Search, FileCheck2, ExternalLink, ArrowRight } from "lucide-react";
+import { ArrowRight, Clock, ExternalLink } from "lucide-react";
 import Hero from "@/components/Hero";
 import ServiceCard from "@/components/ServiceCard";
 import AdSlot from "@/components/AdSlot";
@@ -9,9 +9,8 @@ import { site, lp } from "@/lib/site";
 import { getServices, popularSlugs } from "@/data/services";
 import { getSearchTopics, GLOBAL_SEO_TAGS } from "@/data/searchIndex";
 
-const stepIcons = [Search, FileCheck2, ExternalLink];
-
 export default function HomeView({ lang }) {
+  const isNp = lang === "np";
   const t = dict[lang];
   const items = getServices(lang);
   const topics = getSearchTopics(lang);
@@ -67,7 +66,7 @@ export default function HomeView({ lang }) {
         about: { "@id": `${site.url}/#org` },
         speakable: {
           "@type": "SpeakableSpecification",
-          cssSelector: ["h1", ".hero-slogan", ".answer-band", ".faq-wrap"],
+          cssSelector: ["h1", ".hero-slogan", ".home-platform-sec", ".faq-wrap"],
         },
       },
       {
@@ -115,30 +114,18 @@ export default function HomeView({ lang }) {
       <JsonLd data={schema} />
       <Hero lang={lang} items={items} popular={popular} topics={topics} />
 
-      <section className="section answer-sec" aria-labelledby="what">
+      <section className="section home-services-sec" id="services" aria-labelledby="svc-title">
         <div className="container">
-          <div className="answer-band">
-            <div className="answer-intro">
-              <h2 id="what">{t.answer.title}</h2>
-              <p>{t.answer.text}</p>
+          <div className="home-sec-head">
+            <div>
+              <h2 className="section-title" id="svc-title">{t.services.title}</h2>
+              <p className="section-sub">{t.services.sub}</p>
             </div>
-            <div className="answer-pillars">
-              {t.answer.pillars.map((pillar, idx) => (
-                <div key={pillar.title} className="pillar">
-                  <span className="pillar-num tabular-nums">0{idx + 1}.</span>
-                  <h3>{pillar.title}</h3>
-                  <p>{pillar.text}</p>
-                </div>
-              ))}
-            </div>
+            <Link href={lp(lang, "/sitemap")} className="btn btn-ghost">
+              <span>{isNp ? "सबै गाइड र फाराम सूची" : "Browse Full Directory"}</span>
+              <ArrowRight size={16} aria-hidden="true" />
+            </Link>
           </div>
-        </div>
-      </section>
-
-      <section className="section" id="services" aria-labelledby="svc-title">
-        <div className="container">
-          <h2 className="section-title" id="svc-title">{t.services.title}</h2>
-          <p className="section-sub">{t.services.sub}</p>
           <div className="grid">
             {items.map((s) => (
               <ServiceCard key={s.slug} service={s} lang={lang} />
@@ -147,71 +134,98 @@ export default function HomeView({ lang }) {
         </div>
       </section>
 
-      <section className="section home-nid-sec" aria-labelledby="nid-dir-title">
+      <section className="section home-platform-sec" id="about-portal" aria-labelledby="platform-title">
         <div className="container">
-          <div className="home-nid-head">
-            <div>
-              <h2 className="section-title" id="nid-dir-title">
-                {lang === "np"
-                  ? "राष्ट्रिय परिचयपत्र (NID) विशेष गाइड र डिजिटल A4 फारामहरू"
-                  : "National ID (NID) Step-by-Step Guides & Printable A4 Forms"}
-              </h2>
-              <p className="section-sub">
-                {lang === "np"
-                  ? "अवस्था जाँच (30001), कार्ड नछापिएमा वा अस्वीकृत भएमा समाधान, कार्ड कसरी लिने, विवरण सच्याउने र eNID डाउनलोडका प्रत्यक्ष गाइडहरू।"
-                  : "Direct access to NID status checks (SMS 30001), card rejection & not-printed fixes, card collection checklists, NPR 500 replacement guides, and eNID download."}
-              </p>
-            </div>
-            <Link href={lp(lang, "/sitemap")} className="btn btn-ghost">
-              <span>{lang === "np" ? "सम्पूर्ण साइटम्याप हेर्नुहोस्" : "View Full Sitemap"}</span>
-              <ArrowRight size={16} aria-hidden="true" />
-            </Link>
-          </div>
+          <h2 className="section-title" id="platform-title">{t.platform.title}</h2>
+          <p className="section-sub">{t.platform.sub}</p>
 
-          <div className="home-nid-grid">
-            {nidTopics.map((topic, idx) => (
-              <Link key={topic.id} href={lp(lang, topic.href)} className="home-nid-card">
+          <div className="home-features-grid">
+            {t.platform.features.map((feat, idx) => (
+              <article key={feat.title} className="home-feature-card">
                 <div className="home-nid-top">
                   <span className="home-nid-num tabular-nums">
                     {String(idx + 1).padStart(2, "0")}
                   </span>
-                  <span className="home-nid-badge">{topic.badge}</span>
+                  <span className="home-nid-kicker">{feat.kicker}</span>
                 </div>
-                <h3>{topic.title}</h3>
-                <p>{topic.desc}</p>
-                <span className="home-nid-cta">
-                  <span>{lang === "np" ? "पूर्ण विवरण खोल्नुहोस्" : "Read guide & form"}</span>
-                  <ArrowRight size={14} aria-hidden="true" />
-                </span>
-              </Link>
+                <h3>{feat.title}</h3>
+                <p>{feat.text}</p>
+              </article>
             ))}
           </div>
         </div>
       </section>
 
-      <AdSlot lang={lang} />
-
       <section className="section how" id="how" aria-labelledby="how-title">
         <div className="container">
           <h2 className="section-title" id="how-title">{t.how.title}</h2>
           <p className="section-sub">{t.how.sub}</p>
-          <ol className="steps">
-            {t.how.steps.map((s, i) => {
-              const Icon = stepIcons[i] || Search;
-              return (
-                <li key={s.t} className="step">
-                  <div className="step-head">
-                    <span className="step-no tabular-nums">0{i + 1}</span>
-                    <Icon size={20} className="step-icon" aria-hidden="true" />
-                  </div>
-                  <h3>{s.t}</h3>
-                  <p>{s.d}</p>
-                </li>
-              );
-            })}
+
+          <ol className="home-how-grid">
+            {t.how.steps.map((step, i) => (
+              <li key={step.t} className="home-how-card">
+                <span className="step-no tabular-nums">0{i + 1}</span>
+                <h3>{step.t}</h3>
+                <p>{step.d}</p>
+              </li>
+            ))}
           </ol>
         </div>
       </section>
+
+      <section className="section home-ref-sec" id="reference" aria-labelledby="ref-title">
+        <div className="container">
+          <h2 className="section-title" id="ref-title">{t.reference.title}</h2>
+          <p className="section-sub">{t.reference.sub}</p>
+
+          <div className="home-ref-table-wrap">
+            <table className="guide-table home-ref-table">
+              <thead>
+                <tr>
+                  {t.reference.tableHeaders.map((head) => (
+                    <th key={head} scope="col">{head}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {t.reference.tableRows.map((row) => (
+                  <tr key={row.service}>
+                    <td className="col-service">
+                      <Link href={lp(lang, row.href)} className="home-ref-service-link">
+                        <span>{row.service}</span>
+                        <ArrowRight size={14} aria-hidden="true" />
+                      </Link>
+                    </td>
+                    <td>
+                      <span className="home-ref-office">{row.office}</span>
+                      <a
+                        href={row.portalUrl}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="home-ref-portal"
+                      >
+                        <span>{row.portalLabel}</span>
+                        <ExternalLink size={12} aria-hidden="true" />
+                      </a>
+                    </td>
+                    <td className="col-fee tabular-nums">{row.fee}</td>
+                    <td>{row.rule}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+
+          <div className="home-hours-strip">
+            <Clock size={18} aria-hidden="true" />
+            <p>
+              <strong>{t.reference.hoursLabel}</strong> {t.reference.hoursText}
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <AdSlot lang={lang} />
 
       <section className="section" id="faq" aria-labelledby="faq-title">
         <div className="container faq-wrap">
@@ -226,8 +240,6 @@ export default function HomeView({ lang }) {
           </div>
         </div>
       </section>
-
-      <AdSlot lang={lang} />
     </>
   );
 }
