@@ -1,28 +1,41 @@
-﻿import Link from "next/link";
+import Link from "next/link";
+import { ArrowRight } from "lucide-react";
 import ServiceImage from "./ServiceImage";
+import { dict } from "@/lib/i18n";
 import { lp } from "@/lib/site";
 
-// पर्दा कार्ड क्लिक गर्न सकिन्छ; विवरणले सेवाको बारेमा जानकारी दिन्छ।
 export default function ServiceCard({ service, lang }) {
+  const t = dict[lang] ?? dict.en;
   const detailHref = lp(lang, `/services/${service.slug}`);
-  const moreLabel = lang === "np" ? "जानकारी लिनुहोस् →" : "Get info →";
-  const accent = "var(--crimson)";
 
   return (
-    <Link
-      href={detailHref}
-      className="card"
-      aria-label={service.name}
-      style={{ borderTop: `4px solid ${accent}` }}
-    >
-      <div className="card-media">
-        <ServiceImage src={service.image} alt={`${service.name} — ${service.altName}`} emoji={service.emoji} />
+    <Link href={detailHref} className="card" aria-label={service.name}>
+      <div className={`card-media ${service.imageFit === "contain" ? "card-media-emblem" : ""}`}>
+        <ServiceImage
+          src={service.image}
+          alt={`${service.name} — ${service.altName}`}
+          emoji={service.emoji}
+          fit={service.imageFit}
+        />
       </div>
+
       <div className="card-body">
+        <p className="card-office">{service.office}</p>
         <h3 className="card-title">{service.name}</h3>
         <p className="card-desc">{service.short}</p>
-        <span className="card-more" style={{ color: accent }}>
-          {moreLabel}
+      </div>
+
+      <div className="card-footer">
+        <div className="card-meta tabular-nums">
+          <span>{service.documents.length} {t.services.docsLabel}</span>
+          <span aria-hidden="true">·</span>
+          <span>{service.steps.length} {t.services.stepsLabel}</span>
+        </div>
+        <span className="card-more">
+          <span>{t.services.cardCta}</span>
+          <span className="card-arrow" aria-hidden="true">
+            <ArrowRight size={15} />
+          </span>
         </span>
       </div>
     </Link>

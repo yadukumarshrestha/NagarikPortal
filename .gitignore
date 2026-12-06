@@ -1,0 +1,35 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Testing / Playwright
+/coverage
+/.playwright
+
+# Next.js build output
+/.next/
+/out/
+/.next-dev/
+
+# Environment files (secrets)
+.env*.local
+.env.development
+.env.test
+.env.production
+# .env.example is kept for reference
+
+# Debug & logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Operating System & IDE
+.DS_Store
+*.pem
+.vscode/
+.idea/
+
+# Internal AI Studio scratch artifacts
+/.aistudio

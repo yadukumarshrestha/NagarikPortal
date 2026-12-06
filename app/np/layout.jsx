@@ -5,10 +5,18 @@ import { rootMetadata } from "@/lib/seo";
 
 export const metadata = rootMetadata;
 
+export const viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#0e2a47",
+};
+
 export default function NpLayout({ children }) {
   return (
-    <Shell lang="np" fonts={`${bodyFont.variable} ${displayFont.variable}`}>
-      {children}
-    </Shell>
+    <html lang="ne" className={`${bodyFont.variable} ${displayFont.variable}`}>
+      <body>
+        <Shell lang="np">{children}</Shell>
+      </body>
+    </html>
   );
 }

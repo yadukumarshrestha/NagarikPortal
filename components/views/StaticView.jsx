@@ -1,14 +1,43 @@
-import { pages } from "@/lib/i18n";
-import { site } from "@/lib/site";
+import { dict, pages } from "@/lib/i18n";
+import { lp, site } from "@/lib/site";
 import ContactForm from "@/components/ContactForm";
 import AdSlot from "@/components/AdSlot";
+import JsonLd from "@/components/JsonLd";
+import { buildBreadcrumbNode } from "@/lib/seo";
 
 export default function StaticView({ lang, slug }) {
+  const t = dict[lang] ?? dict.en;
   const p = pages[lang][slug];
+  const url = site.url + lp(lang, `/${slug}`);
+  const pageType = slug === "about" ? "AboutPage" : slug === "contact" ? "ContactPage" : "WebPage";
+
+  const schema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": pageType,
+        "@id": `${url}#webpage`,
+        url,
+        name: p.title,
+        description: p.desc,
+        inLanguage: t.htmlLang,
+        isPartOf: { "@id": `${site.url}/#website` },
+        breadcrumb: { "@id": `${url}#breadcrumb` },
+      },
+      buildBreadcrumbNode({
+        id: `${url}#breadcrumb`,
+        items: [
+          { name: t.nav.home, url: site.url + lp(lang, "/") },
+          { name: p.title, url },
+        ],
+      }),
+    ],
+  };
 
   if (slug === "contact") {
     return (
       <div className="detail">
+        <JsonLd data={schema} />
         <div className="container">
           <h1 className="page-title">{p.title}</h1>
           <p className="detail-lead">{p.lead}</p>
@@ -38,6 +67,7 @@ export default function StaticView({ lang, slug }) {
 
   return (
     <div className="detail">
+      <JsonLd data={schema} />
       <div className="container prose">
         <h1 className="page-title">{p.title}</h1>
         {p.sections.map((s) => (

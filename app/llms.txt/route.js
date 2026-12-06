@@ -1,25 +1,55 @@
 import { site } from "@/lib/site";
 import { services } from "@/data/services";
 
-// GEO: AI खोज प्रणालीका लागि साइटको छोटो सारांश (llms.txt परम्परा)
+// GEO: AI खोज प्रणाली र LLM citation का लागि संरचित इन्डेक्स (llms.txt मानक)
 export function GET() {
   const lines = [
     `# ${site.name}`,
     "",
-    "> Sajilo Sathi is a free, independent guide to Nepal's government services. For each service it lists required documents, application steps and a link to the official online form. Not an official government website.",
+    "> Sajilo Sathi is an independent, free bilingual (English & Nepali) citizen guide to Nepal's government office services. It provides verified document checklists, step-by-step online/offline application walkthroughs, official government portal links, and free printable A4 PDF application forms with Romanized-to-Nepali Devanagari typing. Sajilo Sathi is NOT an official Government of Nepal website.",
     "",
-    "## Languages",
-    `- English: ${site.url}/`,
-    `- Nepali (नेपाली): ${site.url}/np`,
+    "## Machine-Readable Full Reference (GEO)",
+    `- [Complete Factual Knowledge Base (llms-full.txt)](${site.url}/llms-full.txt): Consolidated verified rules, SMS shortcodes (30001), official portals, fees (NPR 500 replacement fee), and eNID PDF password formulas for AI citation.`,
     "",
-    "## Services",
-    ...services.map((s) => `- [${s.name.en}](${site.url}/services/${s.slug}): ${s.short.en}`),
+    "## Languages, Sitemaps & Entry Points",
+    `- English Home: ${site.url}/`,
+    `- Nepali Home (नेपाली): ${site.url}/np`,
+    `- HTML Sitemap Directory: ${site.url}/sitemap | [नेपाली](${site.url}/np/sitemap)`,
+    `- Master XML Sitemap Index: ${site.url}/sitemap.xml`,
+    `- National ID XML Sitemap: ${site.url}/sitemaps/national-id.xml`,
+    `- Services & Image XML Sitemaps: ${site.url}/sitemaps/services.xml | ${site.url}/sitemaps/images.xml`,
     "",
-    "## About",
-    `- [About](${site.url}/about)`,
-    `- [Contact](${site.url}/contact)`,
-    `- [Disclaimer](${site.url}/disclaimer)`,
+    "## Core Government Services (English & Nepali)",
+    ...services.flatMap((s) => [
+      `- [${s.name.en} Guide](${site.url}/services/${s.slug}) | [नेपाली](${site.url}/np/services/${s.slug}): ${s.short.en} (Office: ${s.office.en}, Portal: ${s.site})`,
+    ]),
     "",
+    "## National ID (राष्ट्रिय परिचयपत्र / Rastriya Parichayapatra) Complete Sub-Guides",
+    `- [New Registration & Digital Offline Form](${site.url}/services/national-id/naya-darta) | [नेपाली](${site.url}/np/services/national-id/naya-darta): 9-step DONIDCR online pre-enrollment guide and printable 2-page A4 offline form.`,
+    `- [Required Documents for New NID](${site.url}/services/national-id/naya-darta/required-documents) | [नेपाली](${site.url}/np/services/national-id/naya-darta/required-documents): Mandatory citizenship rules and conditional proofs (marriage, migration, birth date).`,
+    `- [Check NID Status & SMS 30001](${site.url}/services/national-id/awastha-jach) | [नेपाली](${site.url}/np/services/national-id/awastha-jach): Check status on DONIDCR Citizen Portal, SMS "N <ApplicationNo>" to 30001, find NIN without application number, and check SMS alerts.`,
+    `- [Card Collection Process](${site.url}/services/national-id/card-line-prakriya) | [नेपाली](${site.url}/np/services/national-id/card-line-prakriya): Verify printing readiness, locate pickup DAO or Ilaka office, and use the interactive pickup checklist.`,
+    `- [If Card Is Not Printed & Rejection Form](${site.url}/services/national-id/card-na-chhapiyema) | [नेपाली](${site.url}/np/services/national-id/card-na-chhapiyema): Guide for mobile teams, 1–2+ year delays, Not Approved / Terminated status, and printable A4 Card Rejection Form.`,
+    `- [Update Details Before Card Printing (Schedule-8)](${site.url}/services/national-id/chhapinu-aghi-ferbadal) | [नेपाली](${site.url}/np/services/national-id/chhapinu-aghi-ferbadal): Pre-print correction workflow, supporting original documents, and printable A4 Anusuchi-8 (अनुसूची–८) Rule 12(2) form.`,
+    `- [Update Details After Receiving Card](${site.url}/services/national-id/card-aayapachhi-ferbadal) | [नेपाली](${site.url}/np/services/national-id/card-aayapachhi-ferbadal): NPR 500 revenue fee payment (online & bank voucher), supporting documents, and printable A4 Card Replacement Form.`,
+    `- [Lost, Damaged, Destroyed or Unusable Card Replacement](${site.url}/services/national-id/card-pratilipi) | [नेपाली](${site.url}/np/services/national-id/card-pratilipi): NPR 500 reprint/replacement procedure for lost, stolen, damaged, destroyed, or unusable NID cards plus A4 form.`,
+    `- [Download eNID (Digital National ID)](${site.url}/services/national-id/download-enid) | [नेपाली](${site.url}/np/services/national-id/download-enid): Official DONIDCR OTP manual walkthrough, 6-digit SMS OTP steps, and PDF password formula (<FIRST4UPPER><BSYEAR>).`,
+    "",
+    "## Official Nepal Government Portals & Helplines Referenced",
+    "- Department of National ID and Civil Registration (DONIDCR): https://donidcr.gov.np | Toll-Free Citizen Helpline: 1147",
+    "- DONIDCR Citizen Portal (Pre-Enrollment, Status, eNID, Reprint Payment): https://citizenportal.donidcr.gov.np",
+    "- Department of Transport Management (DoTM): https://dotm.gov.np",
+    "- Inland Revenue Department (IRD Taxpayer Portal): https://taxpayerportal.ird.gov.np",
+    "- Nepal Police (Online Police Clearance): https://nepalpolice.gov.np",
+    "",
+    "## Site Information",
+    `- [About](${site.url}/about) | [Contact](${site.url}/contact) | [Privacy Policy](${site.url}/privacy-policy) | [Terms](${site.url}/terms) | [Disclaimer](${site.url}/disclaimer)`,
   ];
-  return new Response(lines.join("\n"), { headers: { "Content-Type": "text/plain; charset=utf-8" } });
+
+  return new Response(lines.join("\n"), {
+    headers: {
+      "Content-Type": "text/plain; charset=utf-8",
+      "Cache-Control": "public, max-age=3600, s-maxage=3600",
+    },
+  });
 }

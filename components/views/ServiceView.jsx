@@ -1,26 +1,76 @@
 import Link from "next/link";
+import { ArrowLeft, ArrowDown, ArrowRight, Building2, CheckCircle2, Download, FileCheck2 } from "lucide-react";
 import ServiceImage from "@/components/ServiceImage";
+import ServiceCategories from "@/components/ServiceCategories";
+import InteractiveChecklist from "@/components/InteractiveChecklist";
+import NidFaqSection from "@/components/NidFaqSection";
+import NidSubNav from "@/components/NidSubNav";
 import AdSlot from "@/components/AdSlot";
 import JsonLd from "@/components/JsonLd";
+import { serviceFaqs } from "@/data/nidFaqs";
 import { dict } from "@/lib/i18n";
 import { site, lp } from "@/lib/site";
+import { buildBreadcrumbNode, buildFaqNode, buildWebPageNode } from "@/lib/seo";
 
 export default function ServiceView({ lang, s }) {
   const t = dict[lang];
   const url = site.url + lp(lang, `/services/${s.slug}`);
+  const hasCategories = Array.isArray(s.categories) && s.categories.length > 0;
+  const faqs = serviceFaqs[s.slug]?.[lang] || [];
+  const faqTitle = lang === "np" ? `${s.name} — धेरै सोधिने प्रश्नहरू` : `Frequently asked questions — ${s.name}`;
+
+  const subParts = [
+    ...(s.categories || []).filter((c) => c.href).map((c) => ({
+      "@type": "WebPage",
+      name: c.title,
+      url: site.url + lp(lang, c.href),
+    })),
+    ...(s.quickGuides || []).map((g) => ({
+      "@type": "WebPage",
+      name: g.title,
+      url: site.url + lp(lang, g.href),
+    })),
+  ];
 
   const schema = {
     "@context": "https://schema.org",
     "@graph": [
-      {
-        "@type": "BreadcrumbList",
-        itemListElement: [
-          { "@type": "ListItem", position: 1, name: t.nav.home, item: site.url + lp(lang, "/") },
-          { "@type": "ListItem", position: 2, name: s.name, item: url },
+      buildWebPageNode({
+        url,
+        name: s.name,
+        description: s.short,
+        lang,
+        breadcrumbId: `${url}#breadcrumb`,
+        mainEntityId: `${url}#howto`,
+        keywords: s.keywords,
+        hasPart: subParts,
+      }),
+      buildBreadcrumbNode({
+        id: `${url}#breadcrumb`,
+        items: [
+          { name: t.nav.home, url: site.url + lp(lang, "/") },
+          { name: s.name, url },
         ],
+      }),
+      {
+        "@type": "GovernmentService",
+        "@id": `${url}#service`,
+        name: s.name,
+        alternateName: s.altName,
+        description: s.short,
+        keywords: s.keywords,
+        serviceType: "Citizen Documentation & Application Guide",
+        areaServed: { "@type": "Country", name: "Nepal" },
+        serviceOperator: {
+          "@type": "GovernmentOrganization",
+          name: s.office,
+          url: s.site,
+        },
+        url,
       },
       {
         "@type": "HowTo",
+        "@id": `${url}#howto`,
         name: `${s.name} — ${t.detail.steps}`,
         description: s.short,
         inLanguage: t.htmlLang,
@@ -33,6 +83,7 @@ export default function ServiceView({ lang, s }) {
           url: `${url}#step-${i + 1}`,
         })),
       },
+      ...(faqs.length > 0 ? [buildFaqNode({ id: `${url}#faq`, url, faqs })] : []),
     ],
   };
 
@@ -40,37 +91,106 @@ export default function ServiceView({ lang, s }) {
     <div className="detail">
       <JsonLd data={schema} />
       <div className="container">
-        <Link href={lp(lang, "/", "services")} className="back">{t.detail.back}</Link>
+        <Link href={lp(lang, "/", "services")} className="back">
+          <ArrowLeft size={17} aria-hidden="true" />
+          <span>{t.detail.back}</span>
+        </Link>
+
+        {s.slug === "national-id" && (
+          <NidSubNav lang={lang} currentPath="/services/national-id" />
+        )}
 
         <div className="detail-head">
-          <div className="detail-media">
-            <ServiceImage src={s.image} alt={`${s.name} — ${s.altName}`} emoji={s.emoji} />
+          <div className={`detail-media ${s.imageFit === "contain" ? "detail-media-emblem" : ""}`}>
+            <ServiceImage
+              src={s.image}
+              alt={`${s.name} — ${s.altName}`}
+              emoji={s.emoji}
+              fit={s.imageFit}
+            />
           </div>
-          <div>
+          <div className="detail-summary">
+            <p className="detail-office">
+              <Building2 size={16} aria-hidden="true" />
+              <span>{t.detail.issuedBy}: {s.office}</span>
+            </p>
             <h1>{s.name}</h1>
-            <p className="card-en">{t.detail.issuedBy}: {s.office}</p>
             <p className="detail-lead">{s.short}</p>
+
+            <div className="detail-guide-box">
+              <div className="detail-guide-head">
+                <CheckCircle2 size={17} aria-hidden="true" />
+                <strong>{t.detail.guideNoteTitle}</strong>
+              </div>
+              <p>{t.detail.guideNoteText}</p>
+              <div className="detail-guide-meta tabular-nums">
+                {hasCategories && (
+                  <>
+                    <span>{s.categories.length} {t.detail.categoriesCountLabel}</span>
+                    <span aria-hidden="true">·</span>
+                  </>
+                )}
+                <span>{s.documents.length} {t.detail.docsCountLabel}</span>
+                <span aria-hidden="true">·</span>
+                <span>{s.steps.length} {t.detail.stepsCountLabel}</span>
+              </div>
+            </div>
+
             <div className="detail-actions">
-              <a href={s.formUrl} target="_blank" rel="noopener noreferrer" className="btn btn-accent">{t.detail.form}</a>
-              <a href={s.site} target="_blank" rel="noopener noreferrer" className="btn btn-ghost">{t.detail.official}</a>
+              <a href={hasCategories ? "#categories" : "#docs-heading"} className="btn btn-primary">
+                <span>{t.detail.exploreGuide}</span>
+                <ArrowDown size={16} aria-hidden="true" />
+              </a>
             </div>
           </div>
         </div>
 
+        <ServiceCategories
+          categories={s.categories}
+          lang={lang}
+          labels={t.detail}
+        />
+
+        {Array.isArray(s.quickGuides) && s.quickGuides.length > 0 && (
+          <section className="quick-guides" aria-label={lang === "np" ? "महत्वपूर्ण लिङ्कहरू" : "Key Guides"}>
+            {s.quickGuides.map((guide) => {
+              const GuideIcon = guide.icon === "download" ? Download : FileCheck2;
+              return (
+                <Link key={guide.href} href={lp(lang, guide.href)} className="quick-guide-card">
+                  <div className="quick-guide-copy">
+                    <p className="quick-guide-kicker">
+                      <GuideIcon size={15} aria-hidden="true" />
+                      <span>{guide.badge}</span>
+                    </p>
+                    <h3>{guide.title}</h3>
+                    <p>{guide.desc}</p>
+                  </div>
+                  <span className="quick-guide-arrow" aria-hidden="true">
+                    <ArrowRight size={18} />
+                  </span>
+                </Link>
+              );
+            })}
+          </section>
+        )}
+
         <div className="detail-cols">
-          <section className="panel">
-            <h2>{t.detail.docs}</h2>
-            <ul className="checklist">
-              {s.documents.map((d) => (<li key={d}>{d}</li>))}
-            </ul>
+          <section className="panel" aria-labelledby="docs-heading">
+            <h2 id="docs-heading">{t.detail.docs}</h2>
+            <InteractiveChecklist
+              items={s.documents}
+              hint={t.detail.docsHint}
+              readyLabel={t.detail.docsReady}
+              resetLabel={t.detail.docsReset}
+            />
           </section>
 
-          <section className="panel">
-            <h2>{t.detail.steps}</h2>
+          <section className="panel" aria-labelledby="steps-heading">
+            <h2 id="steps-heading">{t.detail.steps}</h2>
             <ol className="timeline">
               {s.steps.map((st, i) => (
                 <li key={st.title} id={`step-${i + 1}`}>
-                  <span className="step-no">{i + 1}</span>
+                  <span className="step-no tabular-nums">0{i + 1}</span>
                   <div>
                     <h3>{st.title}</h3>
                     <p>{st.text}</p>
@@ -80,6 +200,7 @@ export default function ServiceView({ lang, s }) {
             </ol>
           </section>
         </div>
+        <NidFaqSection title={faqTitle} items={faqs} />
       </div>
 
       <AdSlot lang={lang} />

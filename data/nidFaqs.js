@@ -1,0 +1,370 @@
+// AEO: Direct-answer Q&A pairs for Featured Snippets, People Also Ask, and AI Answer Engines
+
+export const nidSubFaqs = {
+  nayaDarta: {
+    en: {
+      title: "Frequently asked questions — National ID registration",
+      items: [
+        {
+          q: "Is online pre-enrollment mandatory before visiting for National ID biometrics?",
+          a: "In District Administration Offices (DAOs) and major enrollment centers, online pre-enrollment on the DONIDCR Citizen Portal lets you book an appointment date and save time at the counter. Rural stations or mobile camps may accept offline paper forms directly.",
+        },
+        {
+          q: "What documents are required for a new National ID card in Nepal?",
+          a: "Your original Nepali citizenship certificate is mandatory. Conditional original proofs are required if updating unrecorded details—such as a marriage registration certificate and spouse citizenship, migration certificate, or academic transcript/birth registration for an exact birth date.",
+        },
+        {
+          q: "Can I print a ready-to-submit offline NID form using Sajilo Sathi?",
+          a: "Yes. Switch to the Digital Offline Application Form tab above, type in English (it automatically converts to Nepali Devanagari Unicode), and print or download an exact 2-page A4 PDF ready to sign and submit.",
+        },
+      ],
+    },
+    np: {
+      title: "राष्ट्रिय परिचयपत्र नयाँ दर्ताबारे धेरै सोधिने प्रश्न",
+      items: [
+        {
+          q: "बायोमेट्रिक दिन जानुअघि अनलाइन Pre-Enrollment गर्न अनिवार्य छ?",
+          a: "जिल्ला प्रशासन कार्यालय तथा प्रमुख दर्ता केन्द्रमा अनलाइन Pre-Enrollment बाट मिति बुक गरेर जाँदा लाइन बस्नु पर्दैन र छिटो काम हुन्छ। घुम्ती टोली वा अफलाइन दर्ता केन्द्रमा भने कागजी निवेदन फारामबाट सिधै दर्ता गर्न सकिन्छ।",
+        },
+        {
+          q: "नयाँ राष्ट्रिय परिचयपत्र बनाउँदा कुन-कुन कागजात चाहिन्छ?",
+          a: "आफ्नो सक्कल नेपाली नागरिकता प्रमाणपत्र अनिवार्य चाहिन्छ। विवाह, बसाइँसराइ वा जन्म मिति प्रमाणित गर्नुपर्ने अवस्थामा सक्कल विवाह दर्ता, बसाइँसराइ दर्ता वा शैक्षिक/जन्म दर्ता प्रमाणपत्र पनि साथमा लैजानुपर्छ।",
+        },
+        {
+          q: "के सजिलो साथीबाट प्रिन्ट गर्न मिल्ने अफलाइन परिचयपत्र फाराम तयार गर्न सकिन्छ?",
+          a: "सकिन्छ। माथि रहेको 'अफलाइन डिजिटल फाराम' ट्याबमा गएर रोमन अंग्रेजीमा टाइप गर्दा स्वतः नेपाली युनिकोड बन्छ र सिधै २ पेजको A4 PDF डाउनलोड वा प्रिन्ट गर्न सकिन्छ।",
+        },
+      ],
+    },
+  },
+
+  awasthaJach: {
+    en: {
+      title: "Frequently asked questions — Checking NID status & NIN",
+      items: [
+        {
+          q: "How do I check my National ID number (NIN) by SMS in Nepal?",
+          a: "Type N followed by a space and your 16-digit Application Number (e.g., N 1234567890123456) and send the SMS to 30001 from your mobile phone.",
+        },
+        {
+          q: "How can I check if my National ID card is printed online?",
+          a: "Open the DONIDCR Citizen Portal (citizenportal.donidcr.gov.np), select Check NID / Card Status, enter your Request Number (RSN) or NIN, complete the captcha, and search to view approval and printing status.",
+        },
+        {
+          q: "What is DONIDCR's toll-free number if my status shows an issue?",
+          a: "Call the Department's official toll-free citizen helpline at 1147 (toll-free from any phone in Nepal, Sun–Fri 10am–5pm) to check on status blocks, Not Approved/Terminated issues, or delays.",
+        },
+      ],
+    },
+    np: {
+      title: "राष्ट्रिय परिचयपत्रको अवस्था र NIN जाँचबारे प्रश्नोत्तर",
+      items: [
+        {
+          q: "SMS मार्फत राष्ट्रिय परिचयपत्र नम्बर (NIN) कसरी हेर्ने?",
+          a: "मोबाइलको म्यासेज बक्समा N लेखेर स्पेस दिई १६ अंकको आवेदन नम्बर (उदाहरण: N 1234567890123456) टाइप गरी 30001 मा SMS पठाउनुहोस्।",
+        },
+        {
+          q: "मेरो राष्ट्रिय परिचयपत्र कार्ड छापियो कि छापिएन अनलाइन कसरी जाँच गर्ने?",
+          a: "DONIDCR Citizen Portal (citizenportal.donidcr.gov.np) खोली Request Number (RSN) वा NIN र Captcha भरेर Search गर्नुहोस्। कार्ड तयार भएपछि मोबाइलमा SMS पनि आउँछ।",
+        },
+        {
+          q: "दर्ता स्लिप हरायो र Application Number थाहा छैन भने के गर्ने?",
+          a: "आफ्नो सक्कल नागरिकता लिएर विवरण दर्ता गरेको जिल्ला प्रशासन कार्यालय वा परिचयपत्र एकाइमा सम्पर्क गर्नुहोस्; नागरिकता विवरण र बायोमेट्रिकबाट NIN पत्ता लगाउन सकिन्छ।",
+        },
+        {
+          q: "कार्ड अड्किएमा वा जानकारी लिन विभागको टोल फ्री नम्बर कति हो?",
+          a: "राष्ट्रिय परिचयपत्र तथा पञ्जीकरण विभागको आधिकारिक टोल फ्री नम्बर ११४७ हो। नेपालभरका कुनै पनि फोनबाट विना कुनै शुल्क सिधै ११४७ मा डायल गरी परामर्श लिन सकिन्छ।",
+        },
+      ],
+    },
+  },
+
+  cardLinePrakriya: {
+    en: {
+      title: "Frequently asked questions — Card collection",
+      items: [
+        {
+          q: "Where do I collect my printed National ID card?",
+          a: "If you enrolled at a District Administration Office (DAO), collect your card from that same DAO. If you enrolled through an Ilaka Administration Office or local distribution team, collect it at the notified distribution center.",
+        },
+        {
+          q: "Can a family member collect my National ID card on my behalf?",
+          a: "No. The applicant must appear in person because identity verification and biometric confirmation are required at pickup.",
+        },
+        {
+          q: "What documents must I bring to collect my National ID card?",
+          a: "Bring your original Nepali citizenship certificate, your enrollment Confirmation Page or registration slip, the Card Ready SMS, and your Application Number or NIN.",
+        },
+      ],
+    },
+    np: {
+      title: "राष्ट्रिय परिचयपत्र कार्ड लिने प्रक्रियाबारे प्रश्नोत्तर",
+      items: [
+        {
+          q: "छापिएको राष्ट्रिय परिचयपत्र कार्ड कहाँबाट लिने?",
+          a: "जिल्ला प्रशासन कार्यालय (DAO) बाट दर्ता गर्नुभएको भए सम्बन्धित जिल्ला प्रशासन कार्यालयबाट र इलाका प्रशासन कार्यालय वा घुम्ती टोलीबाट दर्ता गर्नुभएको भए तोकिएको वितरण केन्द्रबाट लिनुपर्छ।",
+        },
+        {
+          q: "के मेरो सट्टा परिवारको अन्य सदस्यले कार्ड लिन सक्छन्?",
+          a: "सक्दैनन्। कार्ड बुझ्दा सेवाग्राही स्वयं उपस्थित भई सनाखत र प्रमाणीकरण गर्नुपर्छ।",
+        },
+        {
+          q: "कार्ड लिन जाँदा के-के कागजात अनिवार्य लैजानुपर्छ?",
+          a: "सक्कल नेपाली नागरिकता प्रमाणपत्र, परिचयपत्र दर्ता स्लिप (Confirmation Page), कार्ड तयार भएको SMS र आवेदन नम्बर वा NIN विवरण साथमा लैजानुपर्छ।",
+        },
+      ],
+    },
+  },
+
+  cardNaChhapiyema: {
+    en: {
+      title: "Frequently asked questions — Card not printed or rejected",
+      items: [
+        {
+          q: "Why does my National ID status show Plan for Production for months?",
+          a: "Plan for Production means your application is approved and queued for card printing. You can download and use your digital eNID in the meantime if you already have your NIN.",
+        },
+        {
+          q: "What should I do if my National ID status shows Not Approved or Terminated?",
+          a: "Visit your District Administration Office with your original citizenship certificate, original supporting proofs for the mismatched field (such as a marriage certificate and spouse citizenship), and submit the Card Rejection Form.",
+        },
+        {
+          q: "My enrollment was done by a mobile team (घुम्ती टोली). Where is my card?",
+          a: "Cards from mobile camp enrollments are typically distributed when a mobile distribution team revisits the area or via the designated local office. Check with your ward office or DAO.",
+        },
+      ],
+    },
+    np: {
+      title: "कार्ड नछापिएको वा Not Approved अवस्थाबारे प्रश्नोत्तर",
+      items: [
+        {
+          q: "Status मा 'Plan for Production' देखिएमा के गर्ने?",
+          a: "तपाईंको विवरण स्वीकृत भई कार्ड छपाइको लाइनमा छ भन्ने बुझिन्छ। तत्काल काम परेमा प्राप्त NIN बाट डिजिटल eNID डाउनलोड गरी प्रयोग गर्न सक्नुहुन्छ।",
+        },
+        {
+          q: "'Not Approved' वा 'Terminated' देखिएमा के-के कागजात लिएर जाने?",
+          a: "सक्कल नागरिकता, जुन विवरण सच्याउनुपर्ने हो त्यसको सक्कल प्रमाण (जस्तै पत्नीको नाम बिग्रिए पत्नीको सक्कल नागरिकता र विवाह दर्ता) तथा यस पृष्ठमा रहेको डिजिटल A4 कार्ड परिवर्तन फाराम प्रिन्ट गरी कार्यालय जानुहोस्।",
+        },
+        {
+          q: "घुम्ती टोलीमार्फत दर्ता गरेको कार्ड कहाँ आउँछ?",
+          a: "घुम्ती टोलीमार्फत दर्ता भएका कार्ड वितरण गर्न पुनः स्थानीय तह वा नजिकको केन्द्रमा टोली खटिन सक्छ; स्थानीय प्रशासन वा वडा कार्यालयबाट सूचना लिनुहोस्।",
+        },
+      ],
+    },
+  },
+
+  chhapinuAghiFerbadal: {
+    en: {
+      title: "Frequently asked questions — Update before card printing",
+      items: [
+        {
+          q: "How do I correct my National ID details before the physical card is printed?",
+          a: "Check your status to ensure the card has not been printed yet, fill out the Schedule-8 (Anusuchi-8) application form under Rule 12(2), and submit it at your DAO or NID Unit along with your original citizenship and original supporting proof.",
+        },
+        {
+          q: "Do I need to pay NPR 500 to update details before my card is printed?",
+          a: "The NPR 500 reprint fee applies when re-issuing after a physical card has already been produced/received. Pre-print corrections use the Schedule-8 application form at the DAO (confirm local verification requirements at the office).",
+        },
+      ],
+    },
+    np: {
+      title: "कार्ड छापिनुअघि विवरण अद्यावधिकबारे प्रश्नोत्तर",
+      items: [
+        {
+          q: "कार्ड नछापिँदै नाम, ठेगाना वा अन्य विवरण कसरी सच्याउने?",
+          a: "पहिले कार्ड छापिएको छैन भनी Status जाँच गर्नुहोस्, त्यसपछि नियम १२(२) बमोजिमको अनुसूची–८ फाराम भरी सक्कल नागरिकता र सच्याउनुपर्ने विवरणको सक्कल प्रमाणसहित जिल्ला प्रशासन कार्यालयमा बुझाउनुहोस्।",
+        },
+        {
+          q: "के कार्ड छापिनुअघि विवरण सच्याउँदा पनि रु. ५०० दस्तुर लाग्छ?",
+          a: "रु. ५०० दस्तुर कार्ड प्राप्त गरिसकेपछि वा प्रतिलिपि निकाल्दा मात्र लाग्छ। कार्ड छापिनुअघि अनुसूची–८ निवेदन र सक्कल प्रमाणका आधारमा कार्यालयबाट अद्यावधिक प्रक्रिया अगाडि बढाइन्छ।",
+        },
+      ],
+    },
+  },
+
+  cardAayapachhiFerbadal: {
+    en: {
+      title: "Frequently asked questions — Update after card delivery",
+      items: [
+        {
+          q: "How much is the fee to update details after receiving a physical National ID card?",
+          a: "The government reprint/replacement revenue fee is NPR 500, payable online via the DONIDCR Citizen Portal (nid-card-reprint) or at a designated bank via an offline revenue voucher.",
+        },
+        {
+          q: "What documents are needed to add or change spouse name after receiving the card?",
+          a: "You need your original citizenship certificate, old National ID card, original marriage registration certificate, spouse's original citizenship certificate, the NPR 500 payment receipt/voucher, and the A4 Card Replacement Form.",
+        },
+      ],
+    },
+    np: {
+      title: "कार्ड आएपछि विवरण अद्यावधिकबारे प्रश्नोत्तर",
+      items: [
+        {
+          q: "भौतिक परिचयपत्र कार्ड पाइसकेपछि विवरण सच्याउन कति दस्तुर लाग्छ?",
+          a: "कार्ड प्राप्त गरिसकेपछि विवरण सच्याएर नयाँ कार्ड निकाल्दा रु. ५०० राजस्व दस्तुर लाग्छ, जुन अनलाइन भुक्तानी पोर्टल वा कार्यालयले तोकेको बैंक भौचरमार्फत तिर्न सकिन्छ।",
+        },
+        {
+          q: "कार्ड आएपछि पत्नी वा पतिको नाम सच्याउन वा थप्न के-के चाहिन्छ?",
+          a: "आफ्नो सक्कल नागरिकता, पुरानो परिचयपत्र कार्ड, सक्कल विवाह दर्ता प्रमाणपत्र, पति वा पत्नीको सक्कल नागरिकता, रु. ५०० तिरेको रसिद/भौचर र प्रतिलिपि दरखास्त फाराम चाहिन्छ।",
+        },
+      ],
+    },
+  },
+
+  cardPratilipi: {
+    en: {
+      title: "Frequently asked questions — Lost or damaged NID card replacement",
+      items: [
+        {
+          q: "How do I replace a lost, stolen, damaged, or unusable National ID card in Nepal?",
+          a: "Confirm payment mode with your DAO/NID unit, pay the NPR 500 reprint fee online at citizenportal.donidcr.gov.np/en/nid-card-reprint or by bank voucher, print and fill the A4 Card Replacement Form, and submit it in person with your original citizenship.",
+        },
+        {
+          q: "Which digital wallets work on the DONIDCR NPR 500 online reprint portal?",
+          a: "The official DONIDCR Citizen Portal reprint payment gateway supports digital wallets such as eSewa, Khalti, ConnectIPS, IME Pay, and supported banking cards once authorized by your local office.",
+        },
+      ],
+    },
+    np: {
+      title: "हराएको वा बिग्रिएको कार्ड प्रतिलिपिबारे प्रश्नोत्तर",
+      items: [
+        {
+          q: "राष्ट्रिय परिचयपत्र हरायो, बिग्रियो वा नष्ट भयो भने नयाँ कार्ड कसरी बनाउने?",
+          a: "सम्बन्धित कार्यालयमा सोधेर अनलाइन पोर्टल (nid-card-reprint) वा बैंक भौचरबाट रु. ५०० दस्तुर तिर्नुहोस्, रसिद र सक्कल नागरिकतासहित प्रतिलिपि दरखास्त फाराम भरेर कार्यालयमा बुझाउनुहोस्।",
+        },
+        {
+          q: "के कार्ड प्रयोग गर्न नमिल्ने भएमा पनि यही रु. ५०० वाला प्रक्रिया लागू हुन्छ?",
+          a: "हो। कार्ड हराएको, चोरी भएको, बिग्रिएको, नष्ट भएको, प्रयोग गर्न नमिल्ने भएको वा कार्ड आएपछि विवरण सच्याउनुपरेको सबै अवस्थामा यही प्रतिलिपि दरखास्त प्रक्रिया लागू हुन्छ।",
+        },
+      ],
+    },
+  },
+
+  downloadEnid: {
+    en: {
+      title: "Frequently asked questions — Downloading eNID PDF",
+      items: [
+        {
+          q: "What is the password to open the downloaded Nepal eNID PDF file?",
+          a: "The eNID PDF password is the first 4 letters of your first name in UPPERCASE followed by your birth year in Bikram Sambat (BS) with no spaces—for example, SITA2055.",
+        },
+        {
+          q: "Why am I not receiving the 6-digit OTP to download my eNID card?",
+          a: "OTP SMS messages are sent strictly to the mobile number registered during your original biometric enrollment. If you changed your SIM number, you must update your mobile number at a DAO or NID unit first.",
+        },
+      ],
+    },
+    np: {
+      title: "eNID (डिजिटल परिचयपत्र) डाउनलोडबारे प्रश्नोत्तर",
+      items: [
+        {
+          q: "डाउनलोड भएको eNID PDF फाइल खोल्ने पासवर्ड के हुन्छ?",
+          a: "तपाईंको नामको अङ्ग्रेजी पहिलो शब्दको सुरुका ४ अक्षर CAPITAL LETTERS र विक्रम संवत् (BS) मा जन्म वर्ष बिना स्पेस जोडेर पासवर्ड बन्छ—उदाहरणका लागि SITA2055।",
+        },
+        {
+          q: "मेरो मोबाइलमा ६ अंकको OTP नआएमा के गर्ने?",
+          a: "eNID डाउनलोडको OTP परिचयपत्र दर्ता गर्दा लेखाइएको मोबाइल नम्बरमा मात्र आउँछ। सिम हराएको वा नम्बर फेरिएको भए जिल्ला प्रशासन कार्यालयमा गई मोबाइल नम्बर अद्यावधिक गराउनुपर्छ।",
+        },
+      ],
+    },
+  },
+};
+
+export const serviceFaqs = {
+  "national-id": {
+    en: [
+      {
+        q: "What is the official toll-free helpline number for National ID (DONIDCR) in Nepal?",
+        a: "The official toll-free helpline number is 1147. You can call 1147 free of charge from any mobile or landline across Nepal during government office hours (Sunday to Friday, 10:00 AM to 5:00 PM) for card delay, status, correction, or enrollment queries.",
+      },
+      {
+        q: "Is Sajilo Sathi connected to DONIDCR?",
+        a: "No. Sajilo Sathi is an independent citizen guide linking to official DONIDCR portals (donidcr.gov.np and citizenportal.donidcr.gov.np) and offering free printable A4 forms.",
+      },
+      {
+        q: "Can I check my NID status, download eNID, and print replacement forms here?",
+        a: "Yes. Choose any of the 7 National ID service categories above to view exact instructions, SMS 30001 helpers, eNID password calculators, and exact A4 PDF application forms.",
+      },
+    ],
+    np: [
+      {
+        q: "राष्ट्रिय परिचयपत्र तथा पञ्जीकरण विभाग (DONIDCR) को आधिकारिक टोल फ्री नम्बर के हो?",
+        a: "विभागको आधिकारिक टोल फ्री नम्बर ११४७ (1147) हो। नेपालभित्रका जुनसुकै मोबाइल वा फोनबाट विना कुनै शुल्क (निःशुल्क) कल गरी परिचयपत्रको अवस्था, कार्ड नछापिनुको कारण वा समस्याबारे कार्यालय समय (आइतबार–शुक्रबार बिहान १०:०० देखि साँझ ५:००) मा प्रत्यक्ष बुझ्न सक्नुहुन्छ।",
+      },
+      {
+        q: "के सजिलो साथी राष्ट्रिय परिचयपत्र विभाग (DONIDCR) को आधिकारिक साइट हो?",
+        a: "होइन। यो नागरिक सुविधाका लागि बनाइएको स्वतन्त्र मार्गदर्शन हो, जसले विभागका आधिकारिक पोर्टल र निःशुल्क प्रिन्ट गर्न मिल्ने A4 फाराममा मद्दत गर्छ।",
+      },
+      {
+        q: "यहाँबाट अवस्था जाँच, eNID डाउनलोड र प्रतिलिपि फाराम सबै जानकारी पाइन्छ?",
+        a: "पाइन्छ। माथिका ७ वटै सेवा प्रकारमध्ये आफूलाई चाहिएको विकल्प छानेर आवश्यक कागजात, शुल्क र प्रिन्ट गर्न मिल्ने A4 फाराम प्रयोग गर्न सक्नुहुन्छ।",
+      },
+    ],
+  },
+  "driving-licence": {
+    en: [
+      {
+        q: "Where do I submit the online driving licence application in Nepal?",
+        a: "Applications are submitted on the Department of Transport Management (DoTM) online portal at dotm.gov.np before visiting the assigned transport office for biometrics and exams.",
+      },
+      {
+        q: "What documents do I carry for biometric verification and trial exam?",
+        a: "Carry your original Nepali citizenship certificate, printed online application slip, fee payment receipt, blood group report, and medical check-up certificate if requested.",
+      },
+    ],
+    np: [
+      {
+        q: "नेपालमा सवारी चालक अनुमतिपत्रको अनलाइन फारम कहाँ भर्ने?",
+        a: "यातायात व्यवस्था विभागको आधिकारिक वेबसाइट dotm.gov.np मार्फत अनलाइन आवेदन भरेर तोकिएको यातायात कार्यालयमा बायोमेट्रिक र परीक्षा दिन जानुपर्छ।",
+      },
+      {
+        q: "बायोमेट्रिक र ट्रायल जाँचमा जाँदा के-के कागजात लैजानुपर्छ?",
+        a: "सक्कल नेपाली नागरिकता, अनलाइन आवेदन स्लिप, शुल्क तिरेको रसिद, रक्त समूह खुल्ने कागज र स्वास्थ्य परीक्षण प्रमाणपत्र साथमा लैजानुपर्छ।",
+      },
+    ],
+  },
+  "pan-card": {
+    en: [
+      {
+        q: "Is Personal PAN registration free on the Inland Revenue Department portal?",
+        a: "Yes, registering for an individual Permanent Account Number (PAN) via taxpayerportal.ird.gov.np has no government registration fee; confirm any office-specific requirements directly with IRD.",
+      },
+      {
+        q: "Can I apply for a Personal PAN without visiting the tax office?",
+        a: "You submit the online form on the Taxpayer Portal and upload scanned copies of citizenship and photo. Depending on verification rules, some offices approve digitally while others verify originals in person.",
+      },
+    ],
+    np: [
+      {
+        q: "व्यक्तिगत प्यान (Personal PAN) दर्ता गर्न शुल्क लाग्छ?",
+        a: "लाग्दैन। आन्तरिक राजस्व विभागको करदाता पोर्टल (taxpayerportal.ird.gov.np) बाट व्यक्तिगत प्यान दर्ता निःशुल्क हुन्छ।",
+      },
+      {
+        q: "के कर कार्यालय नगई अनलाइनबाटै प्यान प्रमाणपत्र लिन सकिन्छ?",
+        a: "करदाता पोर्टलमा विवरण र कागजात स्क्यान गरी पेश गरेपछि कार्यालय अनुसार अनलाइन प्रमाणीकरण वा नजिकको कर कार्यालयमा सक्कल कागजात रुजु भएपछि प्यान प्रमाणपत्र पाइन्छ।",
+      },
+    ],
+  },
+  "police-report": {
+    en: [
+      {
+        q: "Where do I apply for an Online Police Clearance Certificate in Nepal?",
+        a: "Apply through the Nepal Police Online Police Clearance Registration System via nepalpolice.gov.np using your Nepali citizenship certificate and passport (for foreign travel).",
+      },
+      {
+        q: "What documents are needed for a Police Clearance Report for abroad?",
+        a: "Prepare scanned copies and originals of your Nepali citizenship certificate, valid passport bio page, a recent passport-size photograph, and fee receipt if applicable.",
+      },
+    ],
+    np: [
+      {
+        q: "अनलाइन पुलिस रिपोर्ट (चारित्रिक प्रमाणपत्र) कहाँबाट आवेदन दिने?",
+        a: "नेपाल प्रहरीको आधिकारिक वेबसाइट nepalpolice.gov.np अन्तर्गतको अनलाइन पुलिस क्लियरेन्स प्रणालीमार्फत नागरिकता र राहदानी विवरण भरेर आवेदन दिन सकिन्छ।",
+      },
+      {
+        q: "विदेश जान पुलिस क्लियरेन्स बनाउँदा कुन कागजात चाहिन्छ?",
+        a: "नेपाली नागरिकताको प्रमाणपत्र, वैध राहदानी (Passport), हालसालै खिचेको पासपोर्ट साइज फोटो र आवश्यक परे शुल्क तिरेको रसिद चाहिन्छ।",
+      },
+    ],
+  },
+};

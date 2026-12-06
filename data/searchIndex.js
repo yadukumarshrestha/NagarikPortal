@@ -1,0 +1,638 @@
+// सम्पूर्ण साइटका सेवा, उप-पृष्ठ, फाराम र उपकरणहरूको एकीकृत Search Index र Tags (English + नेपाली + Romanized)
+
+export const GLOBAL_SEO_TAGS = {
+  en: [
+    "nid nepal",
+    "nid help nepal",
+    "national id nepal",
+    "rastriya parichayapatra nepal",
+    "nid card rejection form",
+    "nid card not printed nepal",
+    "nid card kasari liney",
+    "national id status check 30001",
+    "download enid card nepal",
+    "enid pdf password nepal",
+    "nid update before printing schedule 8",
+    "nid card replacement 500 fee",
+    "lost national id card nepal",
+    "nid toll free number 1147",
+    "donidcr helpline 1147",
+    "donidcr citizen portal nepal",
+    "driving licence nepal dotm",
+    "pan card nepal ird",
+    "police clearance report nepal",
+  ],
+  np: [
+    "राष्ट्रिय परिचयपत्र नेपाल",
+    "nid help nepal",
+    "nid card rejection form",
+    "राष्ट्रिय परिचयपत्र कार्ड परिवर्तन फाराम",
+    "कार्ड कसरी लिने",
+    "राष्ट्रिय परिचयपत्र अवस्था जाँच",
+    "sms 30001 nin",
+    "eNID डाउनलोड",
+    "eNID पासवर्ड",
+    "कार्ड नछापिएमा के गर्ने",
+    "कार्ड नछापिँदै विवरण सच्याउने अनुसूची ८",
+    "कार्ड हरायो बिग्रियो प्रतिलिपि रु ५००",
+    "राष्ट्रिय परिचयपत्र टोल फ्री ११४७",
+    "nid helpline 1147",
+    "सवारी चालक अनुमतिपत्र लाइसेन्स",
+    "प्यान कार्ड प्यान दर्ता",
+    "प्रहरी रिपोर्ट चारित्रिक प्रमाणपत्र",
+  ],
+};
+
+const TOPICS = [
+  {
+    id: "nid-hub",
+    href: "/services/national-id",
+    emoji: "🪪",
+    badge: { en: "Main Service Hub", np: "मुख्य सेवा" },
+    title: {
+      en: "National ID Card (Rastriya Parichayapatra) — Complete Guide & Help",
+      np: "राष्ट्रिय परिचयपत्र (NID) — सम्पूर्ण सेवा, सहयोग र गाइड",
+    },
+    desc: {
+      en: "All 7 National ID services: new registration, status check, card collection, not printed/rejected help, updates, lost card replacement & eNID.",
+      np: "नयाँ दर्ता, अवस्था जाँच, कार्ड लिने प्रक्रिया, कार्ड नछापिएमा/अस्वीकृत भएमा समाधान, विवरण अद्यावधिक, प्रतिलिपि र eNID डाउनलोड।",
+    },
+    tags: [
+      "nid",
+      "nid help",
+      "nid healp",
+      "1147",
+      "११४७",
+      "toll free",
+      "toll free 1147",
+      "tollfree",
+      "helpline",
+      "nid helpline",
+      "donidcr helpline",
+      "टोल फ्री",
+      "टोल फ्री नम्बर ११४७",
+      "हेल्पलाइन",
+      "national id",
+      "national id help",
+      "national id nepal",
+      "rastriya parichayapatra",
+      "rastriya parichaya patra",
+      "donidcr",
+      "nin",
+      "id card",
+      "परिचयपत्र",
+      "राष्ट्रिय परिचयपत्र",
+      "राष्ट्रिय परिचय पत्र",
+      "nid support",
+      "nid guide",
+      "nid all services",
+      "nid samasya",
+    ],
+  },
+  {
+    id: "nid-card-rejection",
+    href: "/services/national-id/card-na-chhapiyema",
+    emoji: "⏳",
+    badge: { en: "Not Printed & Rejection Form", np: "नछापिएमा / परिवर्तन फाराम" },
+    title: {
+      en: "If National ID Card Is Not Printed & Card Rejection Form (A4 PDF)",
+      np: "राष्ट्रिय परिचयपत्र कार्ड नछापिएमा (Not Approved / Terminated) र A4 परिवर्तन फाराम",
+    },
+    desc: {
+      en: "Fix Not Approved, Terminated, Plan for Production, or mobile camp delays; view required original documents & print the A4 Card Rejection Form.",
+      np: "घुम्ती टोली वा कार्यालयबाट कार्ड नछापिएमा, Not Approved वा Terminated देखिएमा चाहिने सक्कल कागजात र प्रिन्ट गर्न मिल्ने A4 कार्ड परिवर्तन फाराम।",
+    },
+    tags: [
+      "nid",
+      "nid card rejection",
+      "card rejection",
+      "card rejection form",
+      "rejection form",
+      "not approved",
+      "terminated",
+      "rejected",
+      "nid rejected",
+      "nid not printed",
+      "card not printed",
+      "plan for production",
+      "receive at delivery location",
+      "card chhapiena",
+      "card nachhapima",
+      "card na chhapiyema",
+      "parivartan form",
+      "परिवर्तन फाराम",
+      "कार्ड नछापिएमा",
+      "अस्वीकृत",
+      "ghumti toli",
+      "mobile team",
+      "घुम्ती टोली",
+      "wife name mistake",
+      "correction rejected",
+    ],
+  },
+  {
+    id: "nid-card-collection",
+    href: "/services/national-id/card-line-prakriya",
+    emoji: "💳",
+    badge: { en: "Card Collection", np: "कार्ड लिने प्रक्रिया" },
+    title: {
+      en: "National ID Card Collection Process — Where & How to Collect",
+      np: "राष्ट्रिय परिचयपत्रको कार्ड कसरी लिने? (कार्यालय र आवश्यक कागजात)",
+    },
+    desc: {
+      en: "Check card readiness, find pickup location (DAO vs Ilaka office), and use the interactive card collection document checklist.",
+      np: "कार्ड तयार भए नभएको जाँच, जिल्ला वा इलाका प्रशासन कार्यालयबाट कार्ड लिने स्थान र आवश्यक कागजात चेकलिस्ट।",
+    },
+    tags: [
+      "nid",
+      "card kasari liney",
+      "card kasari line",
+      "nid card kasari liney",
+      "card lina",
+      "card line",
+      "card line prakriya",
+      "card collection",
+      "collect national id",
+      "pickup card",
+      "dao",
+      "ilaka office",
+      "card lina k k chainxa",
+      "checklist",
+      "कार्ड लिने",
+      "कार्ड कसरी लिने",
+      "कार्ड कहाँबाट लिने",
+      "जिल्ला प्रशासन कार्यालय",
+      "इलाका प्रशासन कार्यालय",
+      "receive card",
+    ],
+  },
+  {
+    id: "nid-status-check",
+    href: "/services/national-id/awastha-jach",
+    emoji: "🔎",
+    badge: { en: "Status & SMS 30001", np: "अवस्था जाँच र SMS" },
+    title: {
+      en: "Check National ID Status Online, Find NIN via SMS 30001",
+      np: "राष्ट्रिय परिचयपत्रको अवस्था जाँच (Status Check) र SMS 30001",
+    },
+    desc: {
+      en: "Track application status on DONIDCR Citizen Portal with RSN/NIN, check NIN via SMS 'N <AppNo>' to 30001, or recover lost application numbers.",
+      np: "DONIDCR पोर्टलबाट RSN वा NIN जाँच गर्ने, 30001 मा SMS पठाएर NIN पत्ता लगाउने र आवेदन नम्बर हराएमा खोज्ने तरिका।",
+    },
+    tags: [
+      "nid",
+      "nid status",
+      "status check",
+      "awastha jach",
+      "nid status check",
+      "30001",
+      "sms 30001",
+      "find nin",
+      "nin check",
+      "rsn",
+      "request number",
+      "application number",
+      "card banyo ki nai",
+      "card print vayo ki nai",
+      "citizenportal",
+      "अवस्था जाँच",
+      "परिचयपत्र नम्बर",
+      "एसएमएस",
+      "स्टाटस",
+    ],
+  },
+  {
+    id: "nid-download-enid",
+    href: "/services/national-id/download-enid",
+    emoji: "📲",
+    badge: { en: "eNID & PDF Password", np: "eNID डाउनलोड" },
+    title: {
+      en: "Download eNID Card Online (OTP Manual & PDF Password Calculator)",
+      np: "Download eNID — डिजिटल राष्ट्रिय परिचयपत्र डाउनलोड र PDF पासवर्ड",
+    },
+    desc: {
+      en: "Step-by-step official OTP download walkthrough plus live PDF password generator (<FIRST4UPPER><BSYEAR>).",
+      np: "आधिकारिक OTP म्यानुअल अनुसार ६ अंकको SMS OTP बाट eNID डाउनलोड गर्ने तरिका र PDF पासवर्ड पत्ता लगाउने उपकरण।",
+    },
+    tags: [
+      "nid",
+      "enid",
+      "e-nid",
+      "download enid",
+      "enid download",
+      "digital nid",
+      "digital card",
+      "enid password",
+      "pdf password",
+      "otp",
+      "6 digit otp",
+      "manual",
+      "डिजिटल परिचयपत्र",
+      "पासवर्ड",
+      "ओटिपी",
+      "ईएनआइडी",
+    ],
+  },
+  {
+    id: "nid-new-registration",
+    href: "/services/national-id/naya-darta",
+    emoji: "📝",
+    badge: { en: "New Registration & Offline Form", np: "नयाँ दर्ता र फाराम" },
+    title: {
+      en: "National ID New Registration — 9-Step Online Guide & Offline A4 Form",
+      np: "राष्ट्रिय परिचयपत्र नयाँ दर्ता — अनलाइन Pre-Enrollment र अफलाइन A4 फाराम",
+    },
+    desc: {
+      en: "Book pre-enrollment online on Citizen Portal or fill our Romanized-to-Nepali 2-page A4 offline NID application PDF.",
+      np: "अनलाइन Pre-Enrollment भर्ने ९ चरण र रोमन अंग्रेजीमा टाइप गरी प्रिन्ट गर्न मिल्ने २ पेजको A4 अफलाइन निवेदन फाराम।",
+    },
+    tags: [
+      "nid",
+      "new registration",
+      "naya darta",
+      "nid apply",
+      "pre enrollment",
+      "pre-enrollment",
+      "online form",
+      "offline form",
+      "enrollment form",
+      "biometric",
+      "appointment",
+      "नयाँ दर्ता",
+      "पूर्व दर्ता",
+      "बायोमेट्रिक",
+      "अफलाइन फाराम",
+      "निःशुल्क फाराम",
+    ],
+  },
+  {
+    id: "nid-offline-form",
+    href: "/services/national-id/naya-darta?tab=offline",
+    emoji: "🖨️",
+    badge: { en: "Interactive PDF Form", np: "डिजिटल A4 फाराम" },
+    title: {
+      en: "National ID Offline A4 Application Form (Romanized Nepali PDF Tool)",
+      np: "राष्ट्रिय परिचयपत्र अफलाइन निवेदन फाराम (A4 PDF र नेपाली टाइपिङ)",
+    },
+    desc: {
+      en: "Fill the official 2-page NID registration form digitally in Romanized Nepali and print or download clean A4 PDF.",
+      np: "रोमन अंग्रेजीमा टाइप गर्दा नेपाली बन्ने र सिधै २ पेजको A4 साइजमा प्रिन्ट/PDF डाउनलोड गर्न मिल्ने अफलाइन फाराम।",
+    },
+    tags: [
+      "nid",
+      "nid form",
+      "offline nid form",
+      "nid pdf form",
+      "a4 form",
+      "romanized nepali",
+      "roman to nepali",
+      "nid form download",
+      "nid application form",
+      "फाराम डाउनलोड",
+      "निःशुल्क फाराम",
+      "परिचयपत्र फाराम",
+    ],
+  },
+  {
+    id: "nid-required-docs",
+    href: "/services/national-id/naya-darta/required-documents",
+    emoji: "📂",
+    badge: { en: "Document Checklist", np: "आवश्यक कागजात" },
+    title: {
+      en: "Required Documents for National ID Registration (Complete Checklist)",
+      np: "नयाँ राष्ट्रिय परिचयपत्र बनाउन चाहिने कागजात (पूरा सूची)",
+    },
+    desc: {
+      en: "Mandatory citizenship rules and conditional proofs (marriage registration, migration certificate, academic DOB proof) + interactive checklist.",
+      np: "अनिवार्य नागरिकता तथा विवाह दर्ता, बसाइँसराइ, जन्म मिति प्रमाण लगायत सम्पूर्ण कागजात र चेकलिस्ट।",
+    },
+    tags: [
+      "nid",
+      "required documents",
+      "nid documents",
+      "documents",
+      "kagajat",
+      "kk chainxa",
+      "ke ke chainchha",
+      "citizenship",
+      "marriage certificate",
+      "bibaha darta",
+      "migration certificate",
+      "basaisarai",
+      "birth date",
+      "आवश्यक कागजात",
+      "कागजात सूची",
+      "नागरिकता",
+      "विवाह दर्ता",
+      "बसाइँसराइ",
+    ],
+  },
+  {
+    id: "nid-update-before-print",
+    href: "/services/national-id/chhapinu-aghi-ferbadal",
+    emoji: "✏️",
+    badge: { en: "Before Printing · Schedule-8", np: "छापिनुअघि · अनुसूची–८" },
+    title: {
+      en: "Update NID Details Before Printing (Schedule-8 / अनुसूची–८ A4 Form)",
+      np: "कार्ड नछापिँदै विवरण फेरबदल वा अद्यावधिक (अनुसूची–८ A4 फाराम)",
+    },
+    desc: {
+      en: "Fix name, date of birth, or family details before card printing using original proof and the printable A4 Schedule-8 form.",
+      np: "कार्ड छापिनुअघि नै नाम, जन्म मिति, ठेगाना वा अन्य विवरण सच्याउने प्रक्रिया र नियम १२(२) को डिजिटल A4 अनुसूची–८ फाराम।",
+    },
+    tags: [
+      "nid",
+      "update before printing",
+      "before printing",
+      "chhapinu aghi",
+      "ferbadal",
+      "anusuchi 8",
+      "anusuchi-8",
+      "schedule 8",
+      "schedule-8",
+      "rule 12",
+      "bibaran sachyaune",
+      "name correction",
+      "dob correction",
+      "edit nid",
+      "विवरण सच्याउने",
+      "फेरबदल",
+      "अनुसूची ८",
+      "नछापिँदै",
+    ],
+  },
+  {
+    id: "nid-update-after-card",
+    href: "/services/national-id/card-aayapachhi-ferbadal",
+    emoji: "💳",
+    badge: { en: "After Card · NPR 500", np: "कार्ड आएपछि · रु. ५००" },
+    title: {
+      en: "Update Details After Receiving NID Card (NPR 500 Payment & A4 Form)",
+      np: "कार्ड आइसकेपछि विवरण फेरबदल वा सच्याउने प्रक्रिया (रु. ५०० र A4 फाराम)",
+    },
+    desc: {
+      en: "Pay the NPR 500 reprint fee via Online Payment Portal or bank voucher, attach supporting proofs, and print the A4 Replacement Form.",
+      np: "भौतिक कार्ड आएपछि विवरण सच्याउन रु. ५०० अनलाइन वा बैंक भौचरबाट तिर्ने तरिका, आवश्यक कागजात र प्रिन्ट गर्न मिल्ने A4 फाराम।",
+    },
+    tags: [
+      "nid",
+      "update after card",
+      "after receive card",
+      "card aayapachhi",
+      "500",
+      "rs 500",
+      "npr 500",
+      "reprint payment",
+      "online payment portal",
+      "nid card reprint",
+      "esewa",
+      "khalti",
+      "connectips",
+      "bank voucher",
+      "marriage update",
+      "wife name",
+      "कार्ड आएपछि",
+      "रु ५००",
+      "दस्तुर",
+      "भौचर",
+      "अद्यावधिक",
+    ],
+  },
+  {
+    id: "nid-lost-damaged",
+    href: "/services/national-id/card-pratilipi",
+    emoji: "🛡️",
+    badge: { en: "Card Replacement", np: "प्रतिलिपि कार्ड" },
+    title: {
+      en: "Lost, Stolen, Damaged or Destroyed National ID Card Replacement",
+      np: "कार्ड हरायो, बिग्रियो, नष्ट भयो वा प्रयोग गर्न नमिल्ने भएमा (प्रतिलिपि)",
+    },
+    desc: {
+      en: "Step-by-step NPR 500 card replacement payment guide, office verification checklist, and printable A4 Card Replacement Form.",
+      np: "कार्ड हराएको, चोरी भएको, बिग्रिएको वा नष्ट भएको अवस्थामा रु. ५०० दस्तुर तिरेर प्रतिलिपि कार्ड लिने पूरा प्रक्रिया र A4 फाराम।",
+    },
+    tags: [
+      "nid",
+      "lost card",
+      "lost national id",
+      "damaged card",
+      "destroyed card",
+      "stolen card",
+      "unusable card",
+      "card replacement",
+      "pratilipi",
+      "card harayo",
+      "card bigriyo",
+      "card nast vayo",
+      "harayo",
+      "bigriyo",
+      "chori vayo",
+      "500",
+      "कार्ड हरायो",
+      "कार्ड बिग्रियो",
+      "कार्ड नष्ट भयो",
+      "प्रतिलिपि",
+      "प्रयोग गर्न नमिल्ने",
+    ],
+  },
+  {
+    id: "driving-licence",
+    href: "/services/driving-licence",
+    emoji: "🚗",
+    badge: { en: "Transport · DoTM", np: "यातायात · DoTM" },
+    title: {
+      en: "Driving Licence (New Application, Written, Trial & Renewal)",
+      np: "सवारी चालक अनुमतिपत्र (ड्राइभिङ लाइसेन्स) आवेदन र नवीकरण",
+    },
+    desc: {
+      en: "Required documents, blood group & medical rules, DoTM EDLVRS online application steps, written/trial exams, and smart card renewal.",
+      np: "मोटरसाइकल, कार आदिको नयाँ लाइसेन्स आवेदन, आवश्यक कागजात, लिखित/ट्रायल परीक्षा र लाइसेन्स नवीकरण प्रक्रिया।",
+    },
+    tags: [
+      "driving licence",
+      "driving license",
+      "licence",
+      "license",
+      "dotm",
+      "edlvrs",
+      "bike licence",
+      "car licence",
+      "trial exam",
+      "renew licence",
+      "लाइसेन्स",
+      "सवारी चालक अनुमतिपत्र",
+      "ड्राइभिङ",
+      "ट्रायल",
+    ],
+  },
+  {
+    id: "pan-card",
+    href: "/services/pan-card",
+    emoji: "🧾",
+    badge: { en: "Tax · IRD", np: "कर · आन्तरिक राजस्व" },
+    title: {
+      en: "PAN Card (Personal & Business Permanent Account Number)",
+      np: "स्थायी लेखा नम्बर (प्यान कार्ड) अनलाइन दर्ता प्रक्रिया",
+    },
+    desc: {
+      en: "Apply for Personal or Business PAN on the IRD Taxpayer Portal, required citizenship/photo/address documents & verification steps.",
+      np: "आन्तरिक राजस्व विभागको करदाता पोर्टलबाट व्यक्तिगत वा व्यावसायिक प्यान नम्बर लिन चाहिने कागजात र अनलाइन आवेदन प्रक्रिया।",
+    },
+    tags: [
+      "pan",
+      "pan card",
+      "pan number",
+      "personal pan",
+      "business pan",
+      "ird",
+      "taxpayer portal",
+      "tax",
+      "प्यान",
+      "प्यान कार्ड",
+      "स्थायी लेखा नम्बर",
+      "कर",
+    ],
+  },
+  {
+    id: "police-report",
+    href: "/services/police-report",
+    emoji: "🛡️",
+    badge: { en: "Police Clearance", np: "नेपाल प्रहरी" },
+    title: {
+      en: "Police Report / Online Police Clearance Certificate (Nepal Police)",
+      np: "प्रहरी रिपोर्ट / अनलाइन चारित्रिक प्रमाणपत्र (Police Clearance)",
+    },
+    desc: {
+      en: "Documents (citizenship, passport, photo), fee steps, and official Nepal Police online clearance certificate application guide.",
+      np: "नेपाल तथा विदेश जान चाहिने अनलाइन पुलिस क्लियरेन्स (चारित्रिक प्रमाणपत्र) का लागि चाहिने कागजात र आवेदन प्रक्रिया।",
+    },
+    tags: [
+      "police report",
+      "police clearance",
+      "character certificate",
+      "pcc nepal",
+      "nepal police",
+      "abroad visa police report",
+      "प्रहरी रिपोर्ट",
+      "पुलिस क्लियरेन्स",
+      "चारित्रिक प्रमाणपत्र",
+    ],
+  },
+];
+
+function normalize(str = "") {
+  return str
+    .toLowerCase()
+    .replace(/[-_/.,!?()]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+// हल्का typo सहन गर्ने edit distance (<=1 वा <=2 छोटो अक्षरका लागि, जस्तै healp -> help)
+function isFuzzyWordMatch(queryWord, candidateWord) {
+  if (candidateWord.includes(queryWord)) return true;
+  if (queryWord.length < 4 || candidateWord.length < 4) return false;
+  if (Math.abs(queryWord.length - candidateWord.length) > 2) return false;
+
+  const a = queryWord;
+  const b = candidateWord;
+  let diffs = 0;
+  let i = 0;
+  let j = 0;
+
+  while (i < a.length && j < b.length) {
+    if (a[i] === b[j]) {
+      i++;
+      j++;
+    } else {
+      diffs++;
+      if (diffs > 2) return false;
+      if (a.length > b.length) i++;
+      else if (b.length > a.length) j++;
+      else {
+        i++;
+        j++;
+      }
+    }
+  }
+  diffs += (a.length - i) + (b.length - j);
+  return diffs <= 2;
+}
+
+export function getSearchTopics(lang) {
+  const isNp = lang === "np";
+  return TOPICS.map((item) => ({
+    id: item.id,
+    href: item.href,
+    emoji: item.emoji,
+    badge: isNp ? item.badge.np : item.badge.en,
+    title: isNp ? item.title.np : item.title.en,
+    altTitle: isNp ? item.title.en : item.title.np,
+    desc: isNp ? item.desc.np : item.desc.en,
+    tags: item.tags,
+  }));
+}
+
+export function searchTopics(topics, rawQuery) {
+  const qNorm = normalize(rawQuery);
+  if (!qNorm) return [];
+
+  const tokens = qNorm.split(" ").filter(Boolean);
+
+  const scored = topics
+    .map((topic) => {
+      const titleNorm = normalize(`${topic.title} ${topic.altTitle}`);
+      const descNorm = normalize(topic.desc);
+      const tagsNorm = topic.tags.map((tg) => normalize(tg));
+      const allWords = Array.from(
+        new Set([
+          ...titleNorm.split(" "),
+          ...tagsNorm.flatMap((t) => t.split(" ")),
+        ])
+      ).filter(Boolean);
+
+      let score = 0;
+
+      // Exact phrase boosts
+      if (titleNorm.includes(qNorm)) score += 120;
+      if (tagsNorm.some((tg) => tg === qNorm)) score += 140;
+      if (tagsNorm.some((tg) => tg.includes(qNorm))) score += 85;
+      if (descNorm.includes(qNorm)) score += 35;
+
+      // Token-by-token scoring (handles multi-word Romanized Nepali queries like "nid card rejection" or "card kasari liney")
+      let matchedTokens = 0;
+      for (const tok of tokens) {
+        if (titleNorm.includes(tok)) {
+          score += 32;
+          matchedTokens++;
+        } else if (tagsNorm.some((tg) => tg.includes(tok))) {
+          score += 24;
+          matchedTokens++;
+        } else if (descNorm.includes(tok)) {
+          score += 10;
+          matchedTokens++;
+        } else if (allWords.some((w) => isFuzzyWordMatch(tok, w))) {
+          score += 14;
+          matchedTokens++;
+        }
+      }
+
+      if (matchedTokens === 0) return null;
+
+      // Bonus if ALL words in query matched
+      if (tokens.length > 1 && matchedTokens === tokens.length) {
+        score += 55;
+      }
+
+      return { topic, score };
+    })
+    .filter(Boolean)
+    .sort((a, b) => b.score - a.score);
+
+  return scored.map((s) => s.topic);
+}
+
+export function getTopicTags(id) {
+  const found = TOPICS.find((item) => item.id === id);
+  return found ? found.tags : [];
+}
