@@ -15,6 +15,14 @@ export const services = [
       np: "राष्ट्रिय परिचयपत्र पूर्व-दर्ता (Pre-Enrollment) फारम",
     },
     name: { en: "National ID", np: "राष्ट्रिय परिचयपत्र" },
+    seoTitle: {
+      en: "National ID Nepal (NID): Status, eNID & Forms — NagarikPortal",
+      np: "राष्ट्रिय परिचयपत्र (NID): अवस्था जाँच, eNID र फाराम — NagarikPortal",
+    },
+    seoDesc: {
+      en: "Complete Nepal National ID guide: DONIDCR status check, SMS 30001, eNID download & password, card collection, 1147 helpline & A4 PDF forms.",
+      np: "राष्ट्रिय परिचयपत्र (NID) गाइड: अवस्था जाँच, SMS 30001, eNID डाउनलोड र पासवर्ड, कार्ड लिने तरिका, ११४७ टोल फ्री र A4 PDF फाराम।",
+    },
     helpline: "1147",
     office: {
       en: "Department of National ID and Civil Registration",
@@ -26,7 +34,17 @@ export const services = [
     },
     keywords: [
       "national id",
+      "national id nepal",
+      "national id card nepal",
+      "national id card nepal status check",
       "nid",
+      "nid nepal",
+      "nid status check nepal",
+      "nid number check nepal",
+      "check nid status by sms 30001",
+      "donidcr",
+      "donidcr citizen portal",
+      "citizenportal donidcr gov np",
       "1147",
       "११४७",
       "toll free 1147",
@@ -37,24 +55,31 @@ export const services = [
       "टोल फ्री",
       "हेल्पलाइन",
       "nid help",
+      "nid help nepal",
       "nid status",
       "nid card rejection",
       "card rejection form",
       "not approved",
       "terminated",
+      "plan for production nid",
+      "receive at delivery location nid",
       "card kasari liney",
       "card line prakriya",
       "card collection",
       "card not printed",
+      "how to download enid nepal",
       "enid download",
-      "enid password",
+      "enid pdf password",
       "sms 30001",
       "anusuchi 8",
       "schedule 8",
+      "nid card reprint nepal 500",
       "id card",
       "परिचयपत्र",
       "राष्ट्रिय परिचय पत्र",
       "राष्ट्रिय परिचयपत्र",
+      "राष्ट्रिय परिचयपत्र अनलाइन फारम",
+      "राष्ट्रिय परिचयपत्र अवस्था जाँच",
       "कार्ड हरायो",
       "कार्ड बिग्रियो",
       "कार्ड नष्ट भयो",
@@ -263,6 +288,14 @@ export const services = [
       np: "सवारी चालक अनुमतिपत्र अनलाइन आवेदन फारम",
     },
     name: { en: "Driving Licence", np: "सवारी चालक अनुमतिपत्र" },
+    seoTitle: {
+      en: "Driving Licence Nepal (DoTM): Documents & EDLVRS — NagarikPortal",
+      np: "सवारी चालक अनुमतिपत्र (लाइसेन्स): कागजात र अनलाइन फाराम — NagarikPortal",
+    },
+    seoDesc: {
+      en: "Apply or renew a Nepal driving licence via DoTM EDLVRS: required documents, blood group, Rs. 500 application fee, written & trial exam steps.",
+      np: "यातायात व्यवस्था विभाग (EDLVRS) बाट सवारी लाइसेन्स नयाँ दर्ता र नवीकरण: आवश्यक कागजात, रक्त समूह, शुल्क र लिखित/ट्रायल परीक्षा प्रक्रिया।",
+    },
     office: {
       en: "Department of Transport Management",
       np: "यातायात व्यवस्था विभाग",
@@ -273,8 +306,9 @@ export const services = [
     },
     keywords: [
       "driving licence",
-      "driving license",
-      "license",
+      "driving license nepal",
+      "edlvrs dotm gov np",
+      "license nepal",
       "licence",
       "लाइसेन्स",
       "ड्राइभिङ",
@@ -299,41 +333,87 @@ export const services = [
     steps: {
       en: [
         {
-          title: "Apply online",
-          text: "Fill in your details and submit the application on the department's system.",
+          title: "Register online on DoTM EDLVRS",
+          text: "Create a profile on dotm.gov.np using your citizenship details, pick your nearest Transport Management Office, select your vehicle category (e.g., A/K for bike/scooter, B for car), and print the appointment slip.",
         },
         {
-          title: "Pay the fee",
-          text: "Pay the prescribed fee and keep the receipt safe.",
+          title: "Complete biometric verification & medical",
+          text: "Visit the assigned transport office on your appointment date with your original citizenship, printed slip, and blood group proof for photo, fingerprints, and vision/medical check.",
         },
         {
-          title: "Take the written and trial exams",
-          text: "Attend the exams on the date and at the office assigned to you.",
+          title: "Pay the Rs. 500 exam fee & sit the written test",
+          text: "Pay the application and written exam fee at the counter or designated bank/payment gateway and pass the 25-question traffic & road rules exam (Likhit).",
         },
         {
-          title: "Collect your licence",
-          text: "If you pass, the licence is printed and distributed.",
+          title: "Pass the practical driving trial",
+          text: "After passing the written exam, attend the practical trial on the assigned date; retrial attempts are available upon paying the retrial fee if needed.",
+        },
+        {
+          title: "Pay smart card fee & collect your licence",
+          text: "Pay the category-wise licence issuance fee after passing the trial, keep the revenue receipt (valid for driving temporarily), and collect your printed smart licence once notified.",
         },
       ],
       np: [
         {
-          title: "अनलाइन आवेदन दिनुहोस्",
-          text: "यातायात व्यवस्था विभागको प्रणालीमा विवरण भरेर आवेदन दिनुहोस्।",
+          title: "EDLVRS प्रणालीमा अनलाइन आवेदन दिनुहोस्",
+          text: "dotm.gov.np मा गई नागरिकता विवरण, नजिकको यातायात कार्यालय र सवारी वर्ग (जस्तै A/K बाइक/स्कुटर, B कार) छानी मिति बुक गरेर स्लिप प्रिन्ट गर्नुहोस्।",
         },
         {
-          title: "शुल्क बुझाउनुहोस्",
-          text: "तोकिएको शुल्क बुझाई रसिद सुरक्षित राख्नुहोस्।",
+          title: "बायोमेट्रिक र स्वास्थ्य परीक्षण पूरा गर्नुहोस्",
+          text: "तोकिएको मितिमा सक्कल नागरिकता, आवेदन स्लिप र रक्त समूह प्रमाण लिएर यातायात कार्यालयमा फोटो, औंठाछाप र आँखा/स्वास्थ्य जाँच गराउनुहोस्।",
         },
         {
-          title: "लिखित र ट्रायल परीक्षा दिनुहोस्",
-          text: "तोकिएको मितिमा तोकिएको कार्यालयमा परीक्षा दिनुहोस्।",
+          title: "रु. ५०० शुल्क तिरेर लिखित परीक्षा (Likhit) दिनुहोस्",
+          text: "तोकिएको परीक्षा दस्तुर बुझाई ट्राफिक नियम र सवारी सम्बन्धी लिखित परीक्षामा सहभागी भई उत्तीर्ण हुनुहोस्।",
         },
         {
-          title: "लाइसेन्स बुझ्नुहोस्",
-          text: "उत्तीर्ण भएपछि लाइसेन्स छापिएर वितरण हुन्छ।",
+          title: "प्रयोगात्मक ट्रायल परीक्षा दिनुहोस्",
+          text: "लिखित पास भएपछि तोकिएको मितिमा ट्रायल मैदानमा प्रयोगात्मक परीक्षा दिनुहोस्; अनुत्तीर्ण भएमा तोकिएको मौकामा रि-ट्रायल दिन सकिन्छ।",
+        },
+        {
+          title: "राजस्व शुल्क बुझाई स्मार्ट लाइसेन्स लिनुहोस्",
+          text: "ट्रायल पास भएपछि सवारी वर्ग अनुसारको कार्ड शुल्क बुझाएर रसिद सुरक्षित राख्नुहोस् र कार्ड छापिएपछि कार्यालयबाट स्मार्ट लाइसेन्स बुझ्नुहोस्।",
         },
       ],
     },
+    categories: [
+      {
+        slug: "new-licence",
+        icon: "user-plus",
+        title: { en: "New Driving Licence", np: "नयाँ सवारी चालक अनुमतिपत्र" },
+        summary: {
+          en: "Online EDLVRS registration, biometrics, written (Likhit), and trial guide for bike/scooter & car.",
+          np: "बाइक, स्कुटर वा कारको नयाँ लाइसेन्सका लागि EDLVRS दर्ता, लिखित र ट्रायल प्रक्रिया।",
+        },
+      },
+      {
+        slug: "category-add",
+        icon: "file-pen",
+        title: { en: "Add Vehicle Category", np: "सवारी वर्ग थप (Category Add)" },
+        summary: {
+          en: "Add a new vehicle class (e.g. Car/B on top of Bike/A) to an existing valid licence.",
+          np: "पहिले नै भएको लाइसेन्समा अर्को सवारी वर्ग (जस्तै बाइकपछि कार) थप्ने प्रक्रिया।",
+        },
+      },
+      {
+        slug: "licence-renewal",
+        icon: "refresh",
+        title: { en: "Driving Licence Renewal", np: "लाइसेन्स नवीकरण (Renewal)" },
+        summary: {
+          en: "Renew an expired or expiring smart licence, medical check-up, and late fee rules.",
+          np: "म्याद सकिएको वा सकिन लागेको लाइसेन्स नवीकरण, स्वास्थ्य जाँच र जरिवाना नियम।",
+        },
+      },
+      {
+        slug: "retrial-and-status",
+        icon: "search-check",
+        title: { en: "Re-Trial & Smart Card Print Status", np: "रि-ट्रायल र स्मार्ट कार्ड अवस्था" },
+        summary: {
+          en: "Re-apply after failing trial, check smart card printing status, or replace a lost licence.",
+          np: "ट्रायल फेल भएपछि रि-ट्रायल भर्ने, कार्ड प्रिन्ट अवस्था हेर्ने र प्रतिलिपि लिने तरिका।",
+        },
+      },
+    ],
   },
   {
     slug: "pan-card",
@@ -348,6 +428,14 @@ export const services = [
       np: "करदाता पोर्टल प्यान (PAN) दर्ता फारम",
     },
     name: { en: "PAN Card", np: "स्थायी लेखा नम्बर (प्यान)" },
+    seoTitle: {
+      en: "PAN Card Nepal (IRD): Free Online Registration — NagarikPortal",
+      np: "प्यान कार्ड (PAN) दर्ता: निःशुल्क अनलाइन प्रक्रिया — NagarikPortal",
+    },
+    seoDesc: {
+      en: "Register free for a Personal or Business PAN Card on IRD Taxpayer Portal: citizenship, photo, address documents & 4-step online guide.",
+      np: "आन्तरिक राजस्व विभागको करदाता पोर्टलबाट निःशुल्क व्यक्तिगत वा व्यावसायिक प्यान (PAN) दर्ता: आवश्यक कागजात र चरणबद्ध अनलाइन प्रक्रिया।",
+    },
     office: { en: "Inland Revenue Department", np: "आन्तरिक राजस्व विभाग" },
     short: {
       en: "Register for a Permanent Account Number (PAN) used for paying tax and doing business.",
@@ -355,7 +443,9 @@ export const services = [
     },
     keywords: [
       "pan",
-      "pan card",
+      "pan card nepal",
+      "personal pan online nepal",
+      "ird taxpayer portal",
       "pan number",
       "tax",
       "प्यान",
@@ -379,41 +469,87 @@ export const services = [
     steps: {
       en: [
         {
-          title: "Apply on the taxpayer portal",
-          text: "Fill in your or your business details in the online form.",
+          title: "Open IRD Taxpayer Portal & generate submission number",
+          text: "Visit taxpayerportal.ird.gov.np, select Personal PAN or Business PAN registration, enter your mobile number and details, and save the temporary submission number.",
         },
         {
-          title: "Upload your documents",
-          text: "Attach scanned copies of the requested documents.",
+          title: "Enter personal, address & business details",
+          text: "Fill in your citizenship/passport information, permanent and temporary address, and (for Business PAN) firm registration, nature of business, and office location.",
         },
         {
-          title: "Verify at the tax office",
-          text: "If asked, visit the nearest tax office to confirm your details.",
+          title: "Upload clear scanned documents & photo",
+          text: "Attach clear images of your citizenship certificate, passport-size photograph, and business registration certificate or address proof if applying for Business PAN.",
         },
         {
-          title: "Collect your PAN certificate",
-          text: "Once approved you receive your PAN and certificate.",
+          title: "Submit & verify with the nearest Inland Revenue Office",
+          text: "Submit the application online (Rs. 0 fee) and, if prompted by the selected tax office, visit with original documents to complete verification.",
+        },
+        {
+          title: "Download or collect your 9-digit PAN Certificate",
+          text: "Once verified and approved, your 9-digit Permanent Account Number (PAN) is issued and can be printed directly from the Taxpayer Portal or tax office.",
         },
       ],
       np: [
         {
-          title: "करदाता पोर्टलमा आवेदन दिनुहोस्",
-          text: "अनलाइन फारममा आफ्नो वा व्यवसायको विवरण भर्नुहोस्।",
+          title: "करदाता पोर्टलमा गई Submission नम्बर बनाउनुहोस्",
+          text: "taxpayerportal.ird.gov.np मा गई व्यक्तिगत वा व्यावसायिक प्यान दर्ता छान्नुहोस्, मोबाइल नम्बर राखी Submission नम्बर सुरक्षित गर्नुहोस्।",
         },
         {
-          title: "कागजात अपलोड गर्नुहोस्",
-          text: "माग भएका कागजातको स्क्यान प्रति जोड्नुहोस्।",
+          title: "व्यक्तिगत, ठेगाना वा व्यवसायको विवरण भर्नुहोस्",
+          text: "नागरिकता वा राहदानी अनुसारको विवरण, स्थायी/अस्थायी ठेगाना र व्यावसायिक प्यान भए व्यवसाय दर्ता तथा कारोबार स्थानको विवरण प्रविष्ट गर्नुहोस्।",
         },
         {
-          title: "कर कार्यालयमा प्रमाणीकरण गर्नुहोस्",
-          text: "आवश्यक परे नजिकको कर कार्यालयमा गई विवरण पुष्टि गर्नुहोस्।",
+          title: "स्पष्ट कागजात र फोटो अपलोड गर्नुहोस्",
+          text: "नागरिकताको प्रमाणपत्र, पासपोर्ट साइज फोटो र व्यावसायिक भए व्यवसाय दर्ता प्रमाणपत्र वा ठेगाना प्रमाण स्क्यान गरी अपलोड गर्नुहोस्।",
         },
         {
-          title: "प्यान प्रमाणपत्र लिनुहोस्",
-          text: "स्वीकृत भएपछि प्यान नम्बर र प्रमाणपत्र पाइन्छ।",
+          title: "आवेदन पेश गरी कर कार्यालयमा प्रमाणीकरण गर्नुहोस्",
+          text: "निःशुल्क (रु. ०) अनलाइन आवेदन पेश गर्नुहोस् र छानिएको कर कार्यालय वा करदाता सेवा कार्यालयले माग गरेमा सक्कल कागजात देखाई रुजु गराउनुहोस्।",
+        },
+        {
+          title: "९ अंकको प्यान प्रमाणपत्र प्राप्त गर्नुहोस्",
+          text: "विवरण स्वीकृत भएपछि तपाईंको ९ अंकको स्थायी लेखा नम्बर (PAN) जारी हुन्छ, जसलाई करदाता पोर्टल वा कार्यालयबाट प्रिन्ट गर्न सकिन्छ।",
         },
       ],
     },
+    categories: [
+      {
+        slug: "personal-pan",
+        icon: "user-plus",
+        title: { en: "Personal PAN Registration (Free)", np: "व्यक्तिगत प्यान (Personal PAN) दर्ता" },
+        summary: {
+          en: "Step-by-step IRD Taxpayer Portal form for individuals and salaried employees (Rs. 0).",
+          np: "व्यक्ति वा जागिरेका लागि आन्तरिक राजस्व विभागको पोर्टलबाट निःशुल्क प्यान दर्ता।",
+        },
+      },
+      {
+        slug: "business-pan",
+        icon: "credit-card",
+        title: { en: "Business / Firm PAN Registration", np: "व्यावसायिक प्यान (Business PAN)" },
+        summary: {
+          en: "Register a PAN for shops, firms, or companies with business registration & office documents.",
+          np: "पसल, फर्म वा कम्पनीका लागि व्यवसाय दर्ता प्रमाणपत्रसहित व्यावसायिक प्यान लिने प्रक्रिया।",
+        },
+      },
+      {
+        slug: "pan-update",
+        icon: "file-pen",
+        title: { en: "Update PAN Details or Address", np: "प्यान विवरण वा ठेगाना संशोधन" },
+        summary: {
+          en: "Correct name, phone number, business address, or office jurisdiction on IRD portal.",
+          np: "प्यानमा नाम, मोबाइल नम्बर, व्यवसायको ठेगाना वा कर कार्यालय सच्याउने प्रक्रिया।",
+        },
+      },
+      {
+        slug: "pan-reprint",
+        icon: "search-check",
+        title: { en: "Check PAN Number & Lost Certificate", np: "प्यान नम्बर जाँच र प्रतिलिपि" },
+        summary: {
+          en: "Look up your existing 9-digit PAN and print a replacement copy of your certificate.",
+          np: "हराएको प्यान नम्बर पत्ता लगाउने र प्यान प्रमाणपत्रको प्रतिलिपि प्रिन्ट गर्ने तरिका।",
+        },
+      },
+    ],
   },
   {
     slug: "police-report",
@@ -428,14 +564,23 @@ export const services = [
       np: "अनलाइन प्रहरी चारित्रिक प्रमाणपत्र आवेदन फारम",
     },
     name: { en: "Police Report", np: "प्रहरी रिपोर्ट" },
+    seoTitle: {
+      en: "Police Clearance Report Nepal (PCC): Online Guide — NagarikPortal",
+      np: "प्रहरी रिपोर्ट / चारित्रिक प्रमाणपत्र: अनलाइन प्रक्रिया — NagarikPortal",
+    },
+    seoDesc: {
+      en: "Apply online for a Nepal Police Clearance Certificate (Police Report): required citizenship & passport documents, fee receipt & portal steps.",
+      np: "नेपाल प्रहरी चारित्रिक प्रमाणपत्र (Police Report) अनलाइन आवेदन: चाहिने नागरिकता र राहदानी, शुल्क र प्रमाणपत्र लिने चरणबद्ध विधि।",
+    },
     office: { en: "Nepal Police", np: "नेपाल प्रहरी" },
     short: {
       en: "Get a police clearance (character certificate) or a report related to a complaint.",
       np: "चारित्रिक प्रमाणपत्र (पुलिस क्लियरेन्स) वा उजुरी सम्बन्धी रिपोर्ट लिने सेवा।",
     },
     keywords: [
-      "police report",
-      "police clearance",
+      "police report nepal",
+      "police clearance certificate nepal",
+      "pcc online nepal police",
       "character certificate",
       "प्रहरी",
       "चारित्रिक",
@@ -458,41 +603,78 @@ export const services = [
     steps: {
       en: [
         {
-          title: "Fill in the application form",
-          text: "Enter your details in the Nepal Police system.",
+          title: "Register on Nepal Police Online PCC Portal",
+          text: "Access the Online Police Clearance Registration System via nepalpolice.gov.np, choose Nepali citizen (or foreign national if applicable), and sign up with email/OTP verification.",
         },
         {
-          title: "Pay the fee",
-          text: "Pay the prescribed fee and keep the receipt.",
+          title: "Fill personal, citizenship & passport details",
+          text: "Enter accurate personal, family, and permanent/current address history; include valid passport details if the clearance certificate is for foreign employment, study, or visa.",
         },
         {
-          title: "Submit your documents",
-          text: "Show your documents at the assigned office.",
+          title: "Upload clear scanned documents & photo",
+          text: "Upload high-resolution scans of your Nepali citizenship (front & back), passport bio page (for abroad), and a clean recent passport-size photograph.",
         },
         {
-          title: "Receive the report",
-          text: "Collect your report or certificate once it is ready.",
+          title: "Pay prescribed fee & track verification status",
+          text: "Submit the form and pay any applicable verification fee as instructed on the portal, then monitor verification status online.",
+        },
+        {
+          title: "Download QR-verified Police Clearance Certificate",
+          text: "Once approved by Nepal Police Criminal Record Verification, download the official digital certificate with QR verification (and follow embassy/MOFA attestation steps if required abroad).",
         },
       ],
       np: [
         {
-          title: "आवेदन फारम भर्नुहोस्",
-          text: "नेपाल प्रहरीको प्रणालीमा आफ्नो विवरण भर्नुहोस्।",
+          title: "नेपाल प्रहरीको अनलाइन PCC पोर्टलमा दर्ता गर्नुहोस्",
+          text: "nepalpolice.gov.np अन्तर्गत अनलाइन पुलिस क्लियरेन्स प्रणालीमा गई इमेल/OTP मार्फत खाता खोल्नुहोस्।",
         },
         {
-          title: "शुल्क बुझाउनुहोस्",
-          text: "तोकिएको शुल्क तिरी रसिद राख्नुहोस्।",
+          title: "नागरिकता, ठेगाना र राहदानी विवरण भर्नुहोस्",
+          text: "नागरिकता अनुसार व्यक्तिगत, पारिवारिक र ठेगाना विवरण भर्नुहोस्; विदेश जाने प्रयोजन भए वैध राहदानी (Passport) को विवरण अनिवार्य लेख्नुहोस्।",
         },
         {
-          title: "कागजात बुझाउनुहोस्",
-          text: "तोकिएको कार्यालयमा कागजात देखाउनुहोस्।",
+          title: "कागजात र पासपोर्ट फोटो अपलोड गर्नुहोस्",
+          text: "नागरिकताको अगाडि-पछाडिको स्पष्ट स्क्यान, राहदानीको फोटो पेज (विदेशका लागि) र हालसालै खिचेको फोटो अपलोड गर्नुहोस्।",
         },
         {
-          title: "रिपोर्ट प्राप्त गर्नुहोस्",
-          text: "प्रक्रिया पुगेपछि रिपोर्ट वा प्रमाणपत्र लिनुहोस्।",
+          title: "आवेदन पेश गरी अवस्था (Status) जाँच गर्नुहोस्",
+          text: "लाग्ने शुल्क वा प्रक्रिया पूरा गरी आवेदन पेश गर्नुहोस् र पोर्टलमा अभिलेख रुजु भएको अवस्था हेर्नुहोस्।",
+        },
+        {
+          title: "QR कोडसहितको डिजिटल प्रमाणपत्र डाउनलोड गर्नुहोस्",
+          text: "प्रहरी अभिलेखबाट स्वीकृत भएपछि पोर्टलबाटै QR कोडसहितको डिजिटल चारित्रिक प्रमाणपत्र डाउनलोड गर्न सकिन्छ।",
         },
       ],
     },
+    categories: [
+      {
+        slug: "abroad-pcc",
+        icon: "user-plus",
+        title: { en: "Police Clearance for Abroad / Visa", np: "विदेश / भिसा प्रयोजन पुलिस रिपोर्ट" },
+        summary: {
+          en: "Online PCC application with Nepali citizenship and valid passport for foreign employment or study.",
+          np: "वैदेशिक रोजगारी, अध्ययन वा भिसाका लागि नागरिकता र राहदानीसहित अनलाइन आवेदन।",
+        },
+      },
+      {
+        slug: "domestic-pcc",
+        icon: "shield-alert",
+        title: { en: "Police Report Inside Nepal", np: "नेपालभित्र कामका लागि पुलिस रिपोर्ट" },
+        summary: {
+          en: "Domestic character certificate guide for jobs, licensing, or institutional verification.",
+          np: "नेपालभित्र जागिर वा संस्थागत प्रमाणीकरणका लागि चारित्रिक प्रमाणपत्र प्रक्रिया।",
+        },
+      },
+      {
+        slug: "pcc-status-download",
+        icon: "search-check",
+        title: { en: "Track PCC Status & Download QR Certificate", np: "अवस्था जाँच र QR प्रमाणपत्र डाउनलोड" },
+        summary: {
+          en: "Check criminal record verification progress and download your QR-verified PDF.",
+          np: "आवेदनको अवस्था हेर्ने र स्वीकृत भएपछि QR कोडसहितको प्रमाणपत्र डाउनलोड गर्ने विधि।",
+        },
+      },
+    ],
   },
 ];
 
@@ -513,6 +695,9 @@ export function localize(s, lang) {
     formName: s.formName ? s.formName[lang] : "",
     name: s.name[lang],
     altName: s.name[other],
+    seoTitle: s.seoTitle ? s.seoTitle[lang] : "",
+    seoDesc: s.seoDesc ? s.seoDesc[lang] : "",
+    helpline: s.helpline || "",
     office: s.office[lang],
     short: s.short[lang],
     documents: s.documents[lang],
@@ -526,6 +711,7 @@ export function localize(s, lang) {
     })),
     quickGuides: (s.quickGuides || []).map((g) => ({
       href: g.href,
+      icon: g.icon,
       badge: g.badge[lang],
       title: g.title[lang],
       desc: g.desc[lang],

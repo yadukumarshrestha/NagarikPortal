@@ -13,8 +13,10 @@ export async function generateMetadata({ params }) {
   return pageMetadata({
     lang: "en",
     path: `/services/${slug}`,
-    title: `${s.name} Nepal: Documents, Steps & Forms — NagarikPortal`,
-    description: `${s.short} Check required documents, application steps, and the official ${s.office} portal.`,
+    title: s.seoTitle || `${s.name} Nepal: Documents, Steps & Forms — NagarikPortal`,
+    description:
+      s.seoDesc ||
+      `${s.short} Check required documents, application steps, and the official ${s.office} portal.`,
     keywords: s.keywords,
   });
 }

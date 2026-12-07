@@ -1,7 +1,6 @@
 import { dict, pages } from "@/lib/i18n";
 import { lp, site } from "@/lib/site";
 import ContactForm from "@/components/ContactForm";
-import AdSlot from "@/components/AdSlot";
 import JsonLd from "@/components/JsonLd";
 import { buildBreadcrumbNode } from "@/lib/seo";
 
@@ -77,7 +76,6 @@ export default function StaticView({ lang, slug }) {
           </section>
         ))}
       </div>
-      <AdSlot lang={lang} />
     </div>
   );
 }

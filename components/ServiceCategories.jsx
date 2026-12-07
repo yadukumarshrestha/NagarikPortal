@@ -70,7 +70,9 @@ export default function ServiceCategories({ categories, lang, labels }) {
               </div>
 
               <div className="subcat-foot">
-                <span className="subcat-more">{labels.categoryCta}</span>
+                <span className="subcat-more">
+                  {cat.href ? labels.categoryCta : labels.categorySoonShort || labels.categorySoonBadge}
+                </span>
                 <span className="subcat-arrow" aria-hidden="true">
                   <ArrowRight size={15} />
                 </span>

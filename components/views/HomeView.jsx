@@ -6,6 +6,7 @@ import AdSlot from "@/components/AdSlot";
 import JsonLd from "@/components/JsonLd";
 import { dict } from "@/lib/i18n";
 import { site, lp } from "@/lib/site";
+import { SITE_PUBLISHED_ISO, SITE_MODIFIED_ISO } from "@/lib/seo";
 import { getServices, popularSlugs } from "@/data/services";
 import { getSearchTopics, GLOBAL_SEO_TAGS } from "@/data/searchIndex";
 
@@ -62,6 +63,12 @@ export default function HomeView({ lang }) {
         name: t.seo.homeTitle,
         description: t.seo.homeDesc,
         inLanguage: t.htmlLang,
+        datePublished: SITE_PUBLISHED_ISO,
+        dateModified: SITE_MODIFIED_ISO,
+        primaryImageOfPage: {
+          "@type": "ImageObject",
+          url: `${site.url}/og-image.png`,
+        },
         isPartOf: { "@id": `${site.url}/#website` },
         about: { "@id": `${site.url}/#org` },
         speakable: {

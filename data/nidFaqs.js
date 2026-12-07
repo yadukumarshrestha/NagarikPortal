@@ -274,8 +274,24 @@ export const serviceFaqs = {
   "national-id": {
     en: [
       {
+        q: "How do I check my National ID (NID) card status and NIN in Nepal?",
+        a: "Visit the official DONIDCR Citizen Portal (citizenportal.donidcr.gov.np) and enter your 16-digit Request Number (RSN) or 10-digit NIN with the captcha. You can also check your NIN via SMS by sending 'N <16-digit-Application-Number>' to 30001.",
+      },
+      {
         q: "What is the official toll-free helpline number for National ID (DONIDCR) in Nepal?",
         a: "The official toll-free helpline number is 1147. You can call 1147 free of charge from any mobile or landline across Nepal during government office hours (Monday to Friday, 9:00 AM to 5:00 PM; Winter Kartik 16 – Magh 15: 9:00 AM to 4:00 PM) for card delay, status, correction, or enrollment queries.",
+      },
+      {
+        q: "What do 'Plan for Production', 'Receive at Delivery Location', and 'Not Approved / Terminated' mean?",
+        a: "'Plan for Production' means your card is queued for printing; 'Receive at Delivery Location' means your printed card is ready for pickup at your DAO or distribution center; 'Not Approved' or 'Terminated' means your application was rejected and requires visiting your DAO with original proof and the Card Rejection Form.",
+      },
+      {
+        q: "How do I download my eNID PDF card and open its password?",
+        a: "Open Download eNID on citizenportal.donidcr.gov.np, verify your details and 6-digit SMS OTP, and download the PDF. Unlock it using the first 4 letters of your first name in UPPERCASE plus your Bikram Sambat birth year (for example, SITA2055).",
+      },
+      {
+        q: "How much is the National ID replacement or reprint fee if my card is lost or damaged?",
+        a: "The official government revenue fee for a National ID card reprint or replacement is NPR 500. You can pay online via the Citizen Portal reprint portal (eSewa, Khalti, ConnectIPS, IME Pay, or card) or at the office's designated bank and submit the A4 Card Replacement Form at your DAO.",
       },
       {
         q: "Is NagarikPortal connected to DONIDCR?",
@@ -288,8 +304,24 @@ export const serviceFaqs = {
     ],
     np: [
       {
+        q: "राष्ट्रिय परिचयपत्र (NID) को अवस्था र परिचयपत्र नम्बर (NIN) कसरी जाँच गर्ने?",
+        a: "आधिकारिक DONIDCR Citizen Portal (citizenportal.donidcr.gov.np) मा १६ अंकको Request Number (RSN) वा १० अंकको NIN र Captcha भरेर अवस्था हेर्न सकिन्छ। साथै मोबाइलबाट 'N <१६ अंकको आवेदन नम्बर>' लेखेर ३०००१ (30001) मा SMS पठाएर पनि NIN जाँच गर्न सकिन्छ।",
+      },
+      {
         q: "राष्ट्रिय परिचयपत्र तथा पञ्जीकरण विभाग (DONIDCR) को आधिकारिक टोल फ्री नम्बर के हो?",
         a: "विभागको आधिकारिक टोल फ्री नम्बर ११४७ (1147) हो। नेपालभित्रका जुनसुकै मोबाइल वा फोनबाट विना कुनै शुल्क (निःशुल्क) कल गरी परिचयपत्रको अवस्था, कार्ड नछापिनुको कारण वा समस्याबारे कार्यालय समय (सोमबार–शुक्रबार बिहान ९:०० देखि बेलुका ५:०० बजे; जाडोयाम कात्तिक १६–माघ १५: बिहान ९:०० देखि ४:०० बजे) मा प्रत्यक्ष बुझ्न सक्नुहुन्छ।",
+      },
+      {
+        q: "स्टाटसमा 'Plan for Production', 'Receive at Delivery Location' वा 'Not Approved / Terminated' देखियो भने के हो?",
+        a: "'Plan for Production' भनेको कार्ड छपाइको लाइनमा छ भन्ने हो; 'Receive at Delivery Location' भनेको कार्ड छापिएर सम्बन्धित कार्यालयमा वितरणका लागि आइसकेको छ भन्ने हो; र 'Not Approved' वा 'Terminated' देखिएमा विवरण नमिलेर अस्वीकृत भएकाले सक्कल प्रमाण र कार्ड परिवर्तन फाराम लिएर जिल्ला प्रशासन कार्यालय जानुपर्छ।",
+      },
+      {
+        q: "डिजिटल eNID कार्ड डाउनलोड गर्ने र PDF पासवर्ड खोल्ने तरिका के हो?",
+        a: "citizenportal.donidcr.gov.np को Download eNID खण्डमा गई विवरण र मोबाइलमा आएको ६ अंकको OTP प्रमाणित गरी PDF डाउनलोड गर्नुहोस्। PDF खोल्न आफ्नो अङ्ग्रेजी पहिलो नामका सुरुका ४ अक्षर CAPITAL र विक्रम संवत् जन्म वर्ष (जस्तै: SITA2055) टाइप गर्नुहोस्।",
+      },
+      {
+        q: "राष्ट्रिय परिचयपत्र हराएमा, बिग्रिएमा वा प्रतिलिपि निकाल्दा कति शुल्क लाग्छ?",
+        a: "प्रतिलिपि (Reprint) वा कार्ड परिवर्तनका लागि सरकारी राजस्व दस्तुर रु. ५०० (NPR 500) लाग्छ। यो शुल्क Citizen Portal को अनलाइन Reprint भुक्तानी पोर्टल (eSewa, Khalti, ConnectIPS) वा कार्यालयले तोकेको बैंक भाउचरबाट तिरेर A4 दरखास्त फाराम बुझाउन सकिन्छ।",
       },
       {
         q: "के NagarikPortal राष्ट्रिय परिचयपत्र विभाग (DONIDCR) को आधिकारिक साइट हो?",
@@ -305,21 +337,37 @@ export const serviceFaqs = {
     en: [
       {
         q: "Where do I submit the online driving licence application in Nepal?",
-        a: "Applications are submitted on the Department of Transport Management (DoTM) online portal at dotm.gov.np before visiting the assigned transport office for biometrics and exams.",
+        a: "Applications are submitted on the Department of Transport Management (DoTM) EDLVRS online portal at dotm.gov.np before visiting the assigned transport office for biometrics and exams.",
       },
       {
         q: "What documents do I carry for biometric verification and trial exam?",
-        a: "Carry your original Nepali citizenship certificate, printed online application slip, fee payment receipt, blood group report, and medical check-up certificate if requested.",
+        a: "Carry your original Nepali citizenship certificate, printed online application slip, fee payment receipt, blood group proof, and medical check-up report if requested (plus your old licence for renewal or category add).",
+      },
+      {
+        q: "What is the driving licence application fee and exam structure in Nepal?",
+        a: "The standard application/exam fee starts at Rs. 500, followed by category-specific licence issuance fees upon passing both the written (likhit) test and practical driving trial.",
+      },
+      {
+        q: "What happens if I fail the driving trial exam?",
+        a: "Under DoTM rules, applicants who fail the practical trial can re-register for retrial attempts (up to prescribed re-trial chances) by paying the re-trial fee without repeating the written exam if passed.",
       },
     ],
     np: [
       {
         q: "नेपालमा सवारी चालक अनुमतिपत्रको अनलाइन फारम कहाँ भर्ने?",
-        a: "यातायात व्यवस्था विभागको आधिकारिक वेबसाइट dotm.gov.np मार्फत अनलाइन आवेदन भरेर तोकिएको यातायात कार्यालयमा बायोमेट्रिक र परीक्षा दिन जानुपर्छ।",
+        a: "यातायात व्यवस्था विभागको आधिकारिक वेबसाइट dotm.gov.np अन्तर्गत EDLVRS प्रणालीमार्फत अनलाइन आवेदन भरेर तोकिएको यातायात कार्यालयमा बायोमेट्रिक र परीक्षा दिन जानुपर्छ।",
       },
       {
         q: "बायोमेट्रिक र ट्रायल जाँचमा जाँदा के-के कागजात लैजानुपर्छ?",
-        a: "सक्कल नेपाली नागरिकता, अनलाइन आवेदन स्लिप, शुल्क तिरेको रसिद, रक्त समूह खुल्ने कागज र स्वास्थ्य परीक्षण प्रमाणपत्र साथमा लैजानुपर्छ।",
+        a: "सक्कल नेपाली नागरिकता, अनलाइन आवेदन स्लिप, शुल्क तिरेको रसिद, रक्त समूह खुल्ने कागज र स्वास्थ्य परीक्षण प्रमाणपत्र (नवीकरण वा वर्ग थप भए पुरानो लाइसेन्स) साथमा लैजानुपर्छ।",
+      },
+      {
+        q: "सवारी चालक अनुमतिपत्रको आवेदन शुल्क र परीक्षा प्रक्रिया के कस्तो हुन्छ?",
+        a: "नयाँ आवेदन/परीक्षाका लागि सामान्यतया रु. ५०० शुल्क लाग्छ र लिखित परीक्षा उत्तीर्ण भएपछि प्रयोगात्मक ट्रायल दिनुपर्छ। ट्रायल पास भएपछि सवारी वर्ग अनुसारको कार्ड शुल्क बुझाउनुपर्छ।",
+      },
+      {
+        q: "ट्रायल परीक्षामा अनुत्तीर्ण (फेल) भएमा के हुन्छ?",
+        a: "लिखित परीक्षा पास गरिसकेका आवेदकले तोकिएको समयभित्र रि-ट्रायल शुल्क तिरेर पुनः ट्रायल परीक्षा दिने अवसर पाउँछन्।",
       },
     ],
   },
@@ -327,21 +375,37 @@ export const serviceFaqs = {
     en: [
       {
         q: "Is Personal PAN registration free on the Inland Revenue Department portal?",
-        a: "Yes, registering for an individual Permanent Account Number (PAN) via taxpayerportal.ird.gov.np has no government registration fee; confirm any office-specific requirements directly with IRD.",
+        a: "Yes, registering for an individual Permanent Account Number (PAN) via taxpayerportal.ird.gov.np has no government registration fee (Rs. 0); confirm any office-specific requirements directly with IRD.",
       },
       {
         q: "Can I apply for a Personal PAN without visiting the tax office?",
         a: "You submit the online form on the Taxpayer Portal and upload scanned copies of citizenship and photo. Depending on verification rules, some offices approve digitally while others verify originals in person.",
       },
+      {
+        q: "What extra documents are needed for a Business PAN Card in Nepal?",
+        a: "For a Business PAN, upload your business/firm registration certificate (from the Office of Company Registrar, Department of Industry, or local ward/municipality), owner citizenship, photo, and office location/rent details.",
+      },
+      {
+        q: "How can I check or print my PAN certificate if I lose the paper copy?",
+        a: "Log in or search using your PAN number and details on taxpayerportal.ird.gov.np, or visit your nearest Inland Revenue Office / Taxpayer Service Office with your original citizenship certificate.",
+      },
     ],
     np: [
       {
         q: "व्यक्तिगत प्यान (Personal PAN) दर्ता गर्न शुल्क लाग्छ?",
-        a: "लाग्दैन। आन्तरिक राजस्व विभागको करदाता पोर्टल (taxpayerportal.ird.gov.np) बाट व्यक्तिगत प्यान दर्ता निःशुल्क हुन्छ।",
+        a: "लाग्दैन। आन्तरिक राजस्व विभागको करदाता पोर्टल (taxpayerportal.ird.gov.np) बाट व्यक्तिगत प्यान दर्ता पूर्ण रूपमा निःशुल्क (रु. ०) हुन्छ।",
       },
       {
         q: "के कर कार्यालय नगई अनलाइनबाटै प्यान प्रमाणपत्र लिन सकिन्छ?",
         a: "करदाता पोर्टलमा विवरण र कागजात स्क्यान गरी पेश गरेपछि कार्यालय अनुसार अनलाइन प्रमाणीकरण वा नजिकको कर कार्यालयमा सक्कल कागजात रुजु भएपछि प्यान प्रमाणपत्र पाइन्छ।",
+      },
+      {
+        q: "व्यावसायिक प्यान (Business PAN) लिन थप के-के कागजात चाहिन्छ?",
+        a: "व्यावसायिक प्यानका लागि कम्पनी, उद्योग वा स्थानीय तहमा दर्ता भएको व्यवसाय दर्ता प्रमाणपत्र, सञ्चालकको नागरिकता, फोटो र कारोबार स्थानको विवरण/भाडा सम्झौता चाहिन्छ।",
+      },
+      {
+        q: "प्यान कार्ड हराएमा वा प्रतिलिपि चाहिएमा के गर्ने?",
+        a: "आफ्नो प्यान नम्बर सहित करदाता पोर्टल (taxpayerportal.ird.gov.np) मा जाँच गर्न वा सक्कल नागरिकता लिएर नजिकको करदाता सेवा कार्यालयबाट प्रतिलिपि लिन सकिन्छ।",
       },
     ],
   },
@@ -353,7 +417,15 @@ export const serviceFaqs = {
       },
       {
         q: "What documents are needed for a Police Clearance Report for abroad?",
-        a: "Prepare scanned copies and originals of your Nepali citizenship certificate, valid passport bio page, a recent passport-size photograph, and fee receipt if applicable.",
+        a: "Prepare clear scanned copies and originals of your Nepali citizenship certificate (front and back), valid passport bio page, a recent passport-size photograph, and fee payment receipt if applicable.",
+      },
+      {
+        q: "How long does it take to receive an online Police Clearance Certificate?",
+        a: "Once your online application is submitted with clear documents and verified by Nepal Police records, approved certificates are typically issued digitally with a QR verification code within a few working days.",
+      },
+      {
+        q: "Do I need a passport if applying for a Police Report for jobs inside Nepal?",
+        a: "For domestic employment or local verification inside Nepal, your valid Nepali citizenship certificate and photo are primarily used; check the portal's domestic option when filling the form.",
       },
     ],
     np: [
@@ -363,7 +435,15 @@ export const serviceFaqs = {
       },
       {
         q: "विदेश जान पुलिस क्लियरेन्स बनाउँदा कुन कागजात चाहिन्छ?",
-        a: "नेपाली नागरिकताको प्रमाणपत्र, वैध राहदानी (Passport), हालसालै खिचेको पासपोर्ट साइज फोटो र आवश्यक परे शुल्क तिरेको रसिद चाहिन्छ।",
+        a: "नेपाली नागरिकताको प्रमाणपत्र (अगाडि र पछाडिको स्पष्ट स्क्यान), वैध राहदानी (Passport), हालसालै खिचेको पासपोर्ट साइज फोटो र आवश्यक परे शुल्क तिरेको रसिद चाहिन्छ।",
+      },
+      {
+        q: "अनलाइन आवेदन दिएपछि पुलिस रिपोर्ट आउन कति दिन लाग्छ?",
+        a: "सबै कागजात स्पष्ट भई अभिलेख रुजु भएपछि सामान्यतया केही कार्यदिनभित्रै प्रणालीबाट QR कोडसहितको डिजिटल चारित्रिक प्रमाणपत्र डाउनलोड गर्न सकिन्छ।",
+      },
+      {
+        q: "नेपालभित्रै जागिर वा कामका लागि पुलिस रिपोर्ट बनाउँदा राहदानी (Passport) चाहिन्छ?",
+        a: "देशभित्रकै प्रयोजनका लागि मुख्य रूपमा सक्कल नागरिकता र फोटोबाटै आवेदन दिन सकिन्छ; तर विदेश वा दूतावास प्रयोजनका लागि वैध राहदानी अनिवार्य हुन्छ।",
       },
     ],
   },

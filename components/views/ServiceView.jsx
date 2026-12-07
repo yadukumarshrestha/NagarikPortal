@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowDown, ArrowRight, Building2, CheckCircle2, Download, FileCheck2 } from "lucide-react";
+import { ArrowLeft, ArrowDown, ArrowRight, Building2, CheckCircle2, Download, ExternalLink, FileCheck2 } from "lucide-react";
 import ServiceImage from "@/components/ServiceImage";
 import ServiceCategories from "@/components/ServiceCategories";
 import InteractiveChecklist from "@/components/InteractiveChecklist";
@@ -57,7 +57,7 @@ export default function ServiceView({ lang, s }) {
         "@id": `${url}#service`,
         name: s.name,
         alternateName: s.altName,
-        description: s.short,
+        description: s.seoDesc || s.short,
         keywords: s.keywords,
         serviceType: "Citizen Documentation & Application Guide",
         areaServed: { "@type": "Country", name: "Nepal" },
@@ -65,9 +65,36 @@ export default function ServiceView({ lang, s }) {
           "@type": "GovernmentOrganization",
           name: s.office,
           url: s.site,
+          ...(s.helpline
+            ? {
+                contactPoint: {
+                  "@type": "ContactPoint",
+                  telephone: `+977-${s.helpline}`,
+                  contactType: "customer support",
+                  contactOption: "TollFree",
+                  areaServed: "NP",
+                  availableLanguage: ["Nepali", "English"],
+                },
+              }
+            : {}),
         },
         url,
       },
+      ...(subParts.length > 0
+        ? [
+            {
+              "@type": "ItemList",
+              "@id": `${url}#subguides`,
+              name: lang === "np" ? `${s.name} — उप-गाइड र फारामहरू` : `${s.name} — Sub-Guides & Forms`,
+              itemListElement: subParts.map((part, idx) => ({
+                "@type": "ListItem",
+                position: idx + 1,
+                name: part.name,
+                url: part.url,
+              })),
+            },
+          ]
+        : []),
       {
         "@type": "HowTo",
         "@id": `${url}#howto`,
@@ -153,6 +180,17 @@ export default function ServiceView({ lang, s }) {
                 <span>{t.detail.exploreGuide}</span>
                 <ArrowDown size={16} aria-hidden="true" />
               </a>
+              {s.formUrl && (
+                <a
+                  href={s.formUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn btn-ghost"
+                >
+                  <span>{s.formName || (lang === "np" ? "आधिकारिक पोर्टल खोल्नुहोस्" : "Open Official Portal")}</span>
+                  <ExternalLink size={15} aria-hidden="true" />
+                </a>
+              )}
             </div>
           </div>
         </div>

@@ -8,6 +8,15 @@ Canonical URL: ${site.url}
 Nepali Edition: ${site.url}/np
 Affiliation Notice: Independent public-interest guide by ${site.owner}. NOT affiliated with the Government of Nepal. Always verify latest rules and fees on the official department portals linked below.
 
+## Quick Facts & Direct Answers (AEO Summary)
+- **National ID Official Portal**: https://donidcr.gov.np & https://citizenportal.donidcr.gov.np
+- **National ID Toll-Free Helpline**: **1147** (Free across Nepal from any mobile or landline)
+- **Standard Nepal Government Office Hours**: Mon–Fri 9:00 AM – 5:00 PM (Winter Kartik 16 – Magh 15: 9:00 AM – 4:00 PM); Closed Saturdays, Sundays & public holidays.
+- **Check National ID / NIN by SMS**: Send \`N <16-digit-Application-Number>\` to **30001**
+- **eNID PDF Unlock Password**: First 4 letters of applicant's first name in UPPERCASE + Birth Year in BS (e.g., \`SITA2055\`)
+- **National ID Card Reprint / Replacement Fee**: **NPR 500** (online via Citizen Portal reprint payment or designated bank voucher)
+- **Core Services Covered**: National ID (7 guides + 4 A4 PDF tools), Driving Licence (DoTM EDLVRS), PAN Card (IRD Free Online), Police Clearance Certificate (Nepal Police PCC)
+
 ---
 
 ## 1. National ID Card (राष्ट्रिय परिचयपत्र / Rastriya Parichayapatra)
