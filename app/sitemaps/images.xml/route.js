@@ -1,5 +1,10 @@
-import { renderImageSitemap, XML_HEADERS } from "@/lib/sitemaps";
+import {
+  renderImageSitemap,
+  resolveRequestBaseUrl,
+  XML_HEADERS,
+} from "@/lib/sitemaps";
 
-export function GET() {
-  return new Response(renderImageSitemap(), { headers: XML_HEADERS });
+export function GET(request) {
+  const baseUrl = resolveRequestBaseUrl(request);
+  return new Response(renderImageSitemap(baseUrl), { headers: XML_HEADERS });
 }

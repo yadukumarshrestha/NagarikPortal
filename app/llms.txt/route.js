@@ -15,7 +15,7 @@ export function GET() {
     `- English Home: ${site.url}/`,
     `- Nepali Home (नेपाली): ${site.url}/np`,
     `- HTML Sitemap Directory: ${site.url}/sitemap | [नेपाली](${site.url}/np/sitemap)`,
-    `- Master XML Sitemap Index: ${site.url}/sitemap.xml`,
+    `- Complete Unified XML Sitemap: ${site.url}/sitemap.xml`,
     `- National ID XML Sitemap: ${site.url}/sitemaps/national-id.xml`,
     `- Services & Image XML Sitemaps: ${site.url}/sitemaps/services.xml | ${site.url}/sitemaps/images.xml`,
     "",

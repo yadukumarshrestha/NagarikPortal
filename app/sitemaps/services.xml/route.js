@@ -1,5 +1,13 @@
-import { SERVICE_PATHS, renderBilingualUrlSet, XML_HEADERS } from "@/lib/sitemaps";
+import {
+  SERVICE_PATHS,
+  renderBilingualUrlSet,
+  resolveRequestBaseUrl,
+  XML_HEADERS,
+} from "@/lib/sitemaps";
 
-export function GET() {
-  return new Response(renderBilingualUrlSet(SERVICE_PATHS), { headers: XML_HEADERS });
+export function GET(request) {
+  const baseUrl = resolveRequestBaseUrl(request);
+  return new Response(renderBilingualUrlSet(SERVICE_PATHS, baseUrl), {
+    headers: XML_HEADERS,
+  });
 }

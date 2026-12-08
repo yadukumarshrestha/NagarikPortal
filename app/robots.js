@@ -34,13 +34,6 @@ export default function robots() {
         allow: "/",
       },
     ],
-    sitemap: [
-      `${site.url}/sitemap.xml`,
-      `${site.url}/sitemaps/national-id.xml`,
-      `${site.url}/sitemaps/services.xml`,
-      `${site.url}/sitemaps/core.xml`,
-      `${site.url}/sitemaps/images.xml`,
-    ],
-    host: site.url,
+    sitemap: `${site.url}/sitemap.xml`,
   };
 }
