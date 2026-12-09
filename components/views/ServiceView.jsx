@@ -53,30 +53,23 @@ export default function ServiceView({ lang, s }) {
         ],
       }),
       {
-        "@type": "GovernmentService",
-        "@id": `${url}#service`,
-        name: s.name,
+        "@type": "Service",
+        "@id": `${url}#guide-service`,
+        name: lang === "np" ? `${s.name} सम्बन्धी नागरिक जानकारी तथा प्रक्रिया गाइड` : `${s.name} — Independent Citizen Guide`,
         alternateName: s.altName,
         description: s.seoDesc || s.short,
         keywords: s.keywords,
-        serviceType: "Citizen Documentation & Application Guide",
+        serviceType: "Independent information and application guide for an official Nepal government service",
         areaServed: { "@type": "Country", name: "Nepal" },
-        serviceOperator: {
+        provider: { "@id": `${site.url}/#org` },
+        audience: {
+          "@type": "Audience",
+          audienceType: "Citizens and residents seeking Nepal government service information",
+        },
+        about: {
           "@type": "GovernmentOrganization",
           name: s.office,
           url: s.site,
-          ...(s.helpline
-            ? {
-                contactPoint: {
-                  "@type": "ContactPoint",
-                  telephone: `+977-${s.helpline}`,
-                  contactType: "customer support",
-                  contactOption: "TollFree",
-                  areaServed: "NP",
-                  availableLanguage: ["Nepali", "English"],
-                },
-              }
-            : {}),
         },
         url,
       },
