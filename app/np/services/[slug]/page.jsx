@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import ServiceView from "@/components/views/ServiceView";
 import { services, getService } from "@/data/services";
 import { pageMetadata } from "@/lib/seo";
+import { getTopicTags } from "@/data/searchIndex";
 
 export const dynamicParams = false;
 export const generateStaticParams = () => services.map((s) => ({ slug: s.slug }));
@@ -17,7 +18,7 @@ export async function generateMetadata({ params }) {
     description:
       s.seoDesc ||
       `${s.short} ${s.office} को आधिकारिक पोर्टल, कागजात सूची र चरणबद्ध प्रक्रिया हेर्नुहोस्।`,
-    keywords: s.keywords,
+    keywords: [...(s.keywords || []), ...getTopicTags(slug === "national-id" ? "nid-hub" : slug)],
   });
 }
 
