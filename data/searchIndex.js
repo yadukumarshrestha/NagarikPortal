@@ -533,6 +533,86 @@ const TOPICS = [
   },
 ];
 
+// Query-language aliases based on common Nepali, Roman Nepali and English search phrasing.
+// These aliases power both the on-site search and page-level metadata without changing URLs.
+const TOPIC_QUERY_ALIASES = {
+  "nid-hub": [
+    "rastriya parichaya patra", "rastriya parichayapatra", "rashtriya parichaya patra",
+    "rastriya pahichan patra", "national identity card nepal", "national id card nepal",
+    "nepal nid card", "nid help in nepal", "राष्ट्रिय परिचय पत्र", "राष्ट्रिय पहिचान पत्र",
+  ],
+  "nid-new-registration": [
+    "nid kasari banaune", "nid banaune tarika", "rastriya parichaya patra kasari banaune",
+    "national id online application nepal", "national id pre enrollment nepal",
+    "nid form online nepal", "nid ko form kasari bharne", "nid banauna k k chaincha",
+    "nid banauna k k chahincha", "पहिलो पटक राष्ट्रिय परिचयपत्र बनाउने",
+    "राष्ट्रिय परिचयपत्र कसरी बनाउने", "राष्ट्रिय परिचयपत्रको अनलाइन फाराम",
+  ],
+  "nid-offline-form": [
+    "nid offline form pdf", "nid application form download nepal", "national id a4 form",
+    "nid form print", "rastriya parichaya patra form download", "nid ko offline form",
+    "nid form bharne tarika", "राष्ट्रिय परिचयपत्रको अफलाइन फाराम",
+  ],
+  "nid-required-docs": [
+    "nid banauna k k kagajat chaincha", "national id documents required nepal",
+    "nid ko lagi k k chaincha", "rastriya parichaya patra required documents",
+    "nid registration documents list", "राष्ट्रिय परिचयपत्र बनाउन के के चाहिन्छ",
+    "राष्ट्रिय परिचयपत्रका लागि आवश्यक कागजात",
+  ],
+  "nid-status-check": [
+    "rastriya parichaya patra status check", "rastriya parichaya patra number kasari herne",
+    "nid number kasari herne", "nin number kasari herne", "nid status kasari check garne",
+    "application number bata nid number kasari herne", "card print vayo ki vayena",
+    "card chhapiyo ki chhaina", "nid card ready status", "national id status by request number",
+    "national identity number lookup nepal", "check nid status online nepal",
+    "राष्ट्रिय परिचयपत्र नम्बर कसरी हेर्ने", "आवेदन नम्बरबाट NIN कसरी हेर्ने",
+    "कार्ड छापियो कि छापिएन", "राष्ट्रिय परिचयपत्रको स्टाटस कसरी हेर्ने",
+  ],
+  "nid-card-collection": [
+    "nid card kaha bata line", "nid card kaha lina jane", "national id card pickup location",
+    "nid card collect kasari garne", "nid card receive process nepal",
+    "rastriya parichaya patra card lina kaha jane", "कार्ड कहाँबाट लिने",
+    "राष्ट्रिय परिचयपत्र लिन कहाँ जाने",
+  ],
+  "nid-card-rejection": [
+    "nid card not printed what to do", "nid card pending for long time",
+    "nid not approved solution", "nid terminated status nepal", "plan for production nid meaning",
+    "receive at delivery location meaning", "nid card chhapiena ke garne",
+    "nid card kina chhapiyena", "nid card reject bhayo", "nid application rejected nepal",
+    "राष्ट्रिय परिचयपत्र कार्ड किन छापिएन", "NID Not Approved समाधान",
+    "NID Terminated देखायो के गर्ने",
+  ],
+  "nid-download-enid": [
+    "enid kasari download garne", "digital nid download nepal", "national id pdf download",
+    "enid pdf password kasari kholne", "nid pdf password nepal", "citizen portal enid download",
+    "ईएनआईडी कसरी डाउनलोड गर्ने", "डिजिटल राष्ट्रिय परिचयपत्र डाउनलोड",
+    "eNID PDF पासवर्ड कसरी खोल्ने",
+  ],
+  "nid-update-before-print": [
+    "nid details correction before printing", "nid correction form schedule 8",
+    "rastriya parichaya patra bibaran sachyaune", "nid name correction before print",
+    "nid date of birth correction nepal", "card chhapinu aghi bibaran sachyaune",
+    "कार्ड छापिनुअघि विवरण सच्याउने", "अनुसूची ८ राष्ट्रिय परिचयपत्र",
+  ],
+  "nid-update-after-card": [
+    "nid details correction after card received", "national id update after printing nepal",
+    "nid card correction fee 500", "nid card reprint payment nepal",
+    "card aayepachi bibaran sachyaune", "राष्ट्रिय परिचयपत्र कार्ड आएपछि विवरण सच्याउने",
+    "कार्ड आएपछि नाम सच्याउने",
+  ],
+  "nid-lost-damaged": [
+    "nid card lost what to do nepal", "national id duplicate card nepal",
+    "nid card damaged replacement", "nid card harayo ke garne",
+    "nid card bigriyo ke garne", "nid card ko pratilipi kasari line",
+    "राष्ट्रिय परिचयपत्र हराएमा", "राष्ट्रिय परिचयपत्र बिग्रिएमा",
+    "राष्ट्रिय परिचयपत्रको प्रतिलिपि",
+  ],
+};
+
+function topicTags(item) {
+  return Array.from(new Set([...(item?.tags || []), ...(TOPIC_QUERY_ALIASES[item?.id] || [])]));
+}
+
 function normalize(str = "") {
   return str
     .toLowerCase()
@@ -582,7 +662,7 @@ export function getSearchTopics(lang) {
     title: isNp ? item.title.np : item.title.en,
     altTitle: isNp ? item.title.en : item.title.np,
     desc: isNp ? item.desc.np : item.desc.en,
-    tags: item.tags,
+    tags: topicTags(item),
   }));
 }
 
@@ -647,5 +727,5 @@ export function searchTopics(topics, rawQuery) {
 
 export function getTopicTags(id) {
   const found = TOPICS.find((item) => item.id === id);
-  return found ? found.tags : [];
+  return found ? topicTags(found) : [];
 }
