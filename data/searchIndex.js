@@ -670,6 +670,49 @@ const TOPIC_QUERY_ALIASES = {
 };
 
 
+const STATIC_PAGE_TAGS = {
+  about: [
+    "about NagarikPortal", "NagarikPortal about Nepal", "Nepal government service guide",
+    "independent citizen guide Nepal", "NagarikPortal services", "public service information Nepal",
+    "government process guide Nepal", "NagarikPortal ke ho", "nagarik portal k ho",
+    "नागरिक पोर्टल परिचय", "नेपाल सरकारी सेवा गाइड", "सरकारी सेवा जानकारी नेपाल",
+    "सरकारी सेवा कसरी लिने", "स्वतन्त्र नागरिक सेवा जानकारी",
+  ],
+  contact: [
+    "contact NagarikPortal", "NagarikPortal contact details", "NagarikPortal email support",
+    "report an error NagarikPortal", "suggest a government service", "NagarikPortal feedback",
+    "website support Nepal", "contact NagarikPortal Nepal", "nagarikportal whatsapp",
+    "नागरिक पोर्टल सम्पर्क", "NagarikPortal email", "गल्ती सच्याउन सम्पर्क",
+    "सेवा थप्न सुझाव", "नागरिक पोर्टलमा सुझाव पठाउने",
+  ],
+  "privacy-policy": [
+    "NagarikPortal privacy policy", "NagarikPortal data privacy", "website privacy notice",
+    "cookies policy Nepal website", "Google AdSense cookies", "personal information policy",
+    "browser local data privacy", "third party advertising cookies", "NagarikPortal information handling",
+    "गोपनीयता नीति", "कुकी नीति", "व्यक्तिगत विवरण सुरक्षा",
+    "वेबसाइटमा डाटा कसरी प्रयोग हुन्छ", "NagarikPortal गोपनीयता",
+  ],
+  terms: [
+    "NagarikPortal terms of use", "NagarikPortal terms and conditions",
+    "website usage policy Nepal", "user responsibilities website", "content accuracy terms",
+    "external links terms of use", "NagarikPortal user agreement", "government guide website terms",
+    "प्रयोगका सर्तहरू", "वेबसाइट प्रयोग नियम", "नागरिक पोर्टल प्रयोग नीति",
+    "जानकारी प्रयोग गर्दा ध्यान दिनुपर्ने कुरा", "वेबसाइटका नियम तथा सर्त",
+  ],
+  disclaimer: [
+    "NagarikPortal disclaimer", "not official government website Nepal",
+    "independent government service guide", "NagarikPortal not affiliated government",
+    "information only notice", "verify official government portal Nepal",
+    "government fees and procedures verification", "independent citizen information website",
+    "अस्वीकरण", "सरकारी वेबसाइट होइन", "स्वतन्त्र जानकारी पोर्टल",
+    "आधिकारिक स्रोतबाट जानकारी पुष्टि", "सरकारी सेवाको जानकारी सम्बन्धी सूचना",
+  ],
+};
+
+export function getStaticPageTags(page) {
+  return STATIC_PAGE_TAGS[page] || [];
+}
+
 function topicTags(item) {
   return Array.from(new Set([...(item?.tags || []), ...(TOPIC_QUERY_ALIASES[item?.id] || [])]));
 }
