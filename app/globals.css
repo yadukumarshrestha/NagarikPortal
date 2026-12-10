@@ -1687,7 +1687,21 @@ img { max-width: 100%; display: block; }
 .nid-nav-wrapper {
   margin-bottom: 24px;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  width: 100%;
+  min-width: 0;
   gap: 12px;
+}
+.nid-nav-wrapper > * {
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+.nid-reg-body {
+  width: min(1180px, calc(100% - 32px));
+  max-width: 1180px;
+  min-width: 0;
+  margin-inline: auto;
 }
 .nid-subnav {
   margin-bottom: 0;
