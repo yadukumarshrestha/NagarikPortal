@@ -5,9 +5,9 @@ import { getTopicTags } from "@/data/searchIndex";
 export const metadata = pageMetadata({
   lang: "np",
   path: "/services/national-id/card-aayapachhi-ferbadal",
-  title: "कार्ड आइसकेपछि विवरण फेरबदल वा प्रतिलिपि (रु. ५०० र A4 फाराम) — NagarikPortal",
+  title: "राष्ट्रिय परिचयपत्र कार्ड आएपछि विवरण सच्याउने (रु. ५००)",
   description:
-    "राष्ट्रिय परिचयपत्र कार्ड आएपछि विवरण सच्याउने, रु. ५०० दस्तुर तिर्ने तरिका, आवश्यक सक्कल कागजात र प्रिन्ट गर्न मिल्ने A4 दरखास्त फाराम।",
+    "कार्ड प्राप्त भएपछि NID विवरण सच्याउने प्रक्रिया, रु. ५०० दस्तुर, भुक्तानी विधि, आवश्यक प्रमाण र A4 दरखास्त फाराम।",
   keywords: getTopicTags("nid-update-after-card"),
 });
 
