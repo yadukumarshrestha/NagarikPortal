@@ -5,9 +5,9 @@ import { getTopicTags } from "@/data/searchIndex";
 export const metadata = pageMetadata({
   lang: "en",
   path: "/services/national-id/naya-darta",
-  title: "National ID New Registration & Offline Form — NagarikPortal",
+  title: "National ID New Enrollment & Registration in Nepal",
   description:
-    "9-step guide to DONIDCR National ID online pre-enrollment in Nepal plus a free printable A4 digital offline NID form with Romanized Nepali typing.",
+    "Start your National ID application in Nepal: DONIDCR pre-enrollment, required documents, biometric registration and a printable A4 offline form.",
   keywords: [...getTopicTags("nid-new-registration"), ...getTopicTags("nid-offline-form")],
 });
 
