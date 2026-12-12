@@ -3277,6 +3277,41 @@ img { max-width: 100%; display: block; }
   background: var(--white);
   color: var(--crimson);
 }
+.sitemap-item-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+.sitemap-item-meta {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: var(--muted);
+}
+.sitemap-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 20px;
+}
+.sitemap-jump a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 13px;
+  border-radius: 8px;
+  border: 1px solid var(--line);
+  background: var(--white);
+  color: var(--navy);
+  font-size: 13.5px;
+  font-weight: 600;
+  transition: border-color .15s ease, color .15s ease, background .15s ease;
+}
+.sitemap-jump a:hover {
+  border-color: var(--crimson);
+  color: var(--crimson);
+  background: var(--snow);
+}
 
 /* ==========================================================================
    Responsive refinement — phones, tablets, laptops and wide desktops

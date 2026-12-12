@@ -1,13 +1,6 @@
-import {
-  getNationalIdSitemapEntries,
-  renderBilingualUrlSet,
-  resolveRequestBaseUrl,
-  XML_HEADERS,
-} from "@/lib/sitemaps";
+import { NextResponse } from "next/server";
+import { site } from "@/lib/site";
 
-export function GET(request) {
-  const baseUrl = resolveRequestBaseUrl(request);
-  return new Response(renderBilingualUrlSet(getNationalIdSitemapEntries(), baseUrl), {
-    headers: XML_HEADERS,
-  });
+export function GET() {
+  return NextResponse.redirect(`${site.url}/sitemap-guides.xml`, 301);
 }

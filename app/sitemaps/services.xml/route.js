@@ -1,13 +1,6 @@
-import {
-  SERVICE_PATHS,
-  renderBilingualUrlSet,
-  resolveRequestBaseUrl,
-  XML_HEADERS,
-} from "@/lib/sitemaps";
+import { NextResponse } from "next/server";
+import { site } from "@/lib/site";
 
-export function GET(request) {
-  const baseUrl = resolveRequestBaseUrl(request);
-  return new Response(renderBilingualUrlSet(SERVICE_PATHS, baseUrl), {
-    headers: XML_HEADERS,
-  });
+export function GET() {
+  return NextResponse.redirect(`${site.url}/sitemap-services.xml`, 301);
 }

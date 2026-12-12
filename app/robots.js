@@ -1,12 +1,13 @@
 import { site } from "@/lib/site";
 
-// Google Search, Bing, and AI discovery / generative search crawlers allowed with complete sitemaps
+// Google Search, AdSense, Bing, and AI discovery crawlers allowed with canonical Sitemap Index
 export default function robots() {
   return {
     rules: [
       {
         userAgent: "*",
         allow: "/",
+        disallow: "/api/",
       },
       {
         userAgent: [
@@ -33,6 +34,7 @@ export default function robots() {
           "Meta-ExternalAgent",
         ],
         allow: "/",
+        disallow: "/api/",
       },
     ],
     sitemap: `${site.url}/sitemap.xml`,

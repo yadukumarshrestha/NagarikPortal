@@ -1,4 +1,5 @@
 import crypto from "node:crypto";
+import { submitIndexNow } from "next-advanced-sitemap";
 import { site } from "@/lib/site";
 import { getAllBilingualUrls } from "@/lib/sitemaps";
 
@@ -42,23 +43,15 @@ export async function POST(request) {
   const urlList = customUrls && customUrls.length > 0 ? customUrls : getAllBilingualUrls();
   const host = new URL(site.url).host;
 
-  const payload = {
+  const result = await submitIndexNow(urlList, {
     host,
     key,
     keyLocation: `${site.url}/indexnow-key.txt`,
-    urlList,
-  };
-
-  const upstream = await fetch("https://api.indexnow.org/indexnow", {
-    method: "POST",
-    headers: { "Content-Type": "application/json; charset=utf-8" },
-    body: JSON.stringify(payload),
   });
 
-  if (!upstream.ok && upstream.status !== 202) {
-    const text = await upstream.text();
+  if (!result.ok && result.status !== 202) {
     return Response.json(
-      { ok: false, status: upstream.status, detail: text.slice(0, 300) },
+      { ok: false, status: result.status, detail: result.statusText },
       { status: 502 }
     );
   }
@@ -66,6 +59,6 @@ export async function POST(request) {
   return Response.json({
     ok: true,
     submitted: urlList.length,
-    status: upstream.status,
+    status: result.status,
   });
 }
