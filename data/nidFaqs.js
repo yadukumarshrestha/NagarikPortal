@@ -17,6 +17,10 @@ export const nidSubFaqs = {
           q: "Can I print a ready-to-submit offline NID form using NagarikPortal?",
           a: "Yes. Open the NID Offline Registration Form page under Forms, type in English (it automatically converts to Nepali Devanagari Unicode), and print or download an exact 2-page A4 PDF ready to sign and submit.",
         },
+        {
+          q: "What does new enrollment mean for a National ID in Nepal?",
+          a: "New enrollment means registering for a National ID for the first time. Start with the DONIDCR Citizen Portal pre-enrollment process where available, then attend the assigned enrollment office for identity checks, photograph and biometrics with your original citizenship and any required supporting documents.",
+        },
       ],
     },
     np: {
@@ -33,6 +37,10 @@ export const nidSubFaqs = {
         {
           q: "के NagarikPortal बाट प्रिन्ट गर्न मिल्ने अफलाइन परिचयपत्र फाराम तयार गर्न सकिन्छ?",
           a: "सकिन्छ। माथि रहेको 'अफलाइन डिजिटल फाराम' ट्याबमा गएर रोमन अंग्रेजीमा टाइप गर्दा स्वतः नेपाली युनिकोड बन्छ र सिधै २ पेजको A4 PDF डाउनलोड वा प्रिन्ट गर्न सकिन्छ।",
+        },
+        {
+          q: "राष्ट्रिय परिचयपत्रको नयाँ दर्ता (New Enrollment) कसरी सुरु गर्ने?",
+          a: "पहिलो पटक परिचयपत्र बनाउन उपलब्ध भए DONIDCR Citizen Portal बाट Pre-Enrollment प्रक्रिया सुरु गर्नुहोस्। त्यसपछि तोकिएको दर्ता केन्द्र वा कार्यालयमा सक्कल नागरिकता र आवश्यक सक्कल प्रमाणसहित उपस्थित भई फोटो तथा बायोमेट्रिक दिनुपर्छ।",
         },
       ],
     },
@@ -223,6 +231,14 @@ export const nidSubFaqs = {
           q: "Which digital wallets work on the DONIDCR NPR 500 online reprint portal?",
           a: "The official DONIDCR Citizen Portal reprint payment gateway supports digital wallets such as eSewa, Khalti, ConnectIPS, IME Pay, and supported banking cards once authorized by your local office.",
         },
+        {
+          q: "If I lose my National ID, can I get another card in Nepal?",
+          a: "Yes. You can apply for a replacement card. First confirm the accepted payment method with your DAO or NID unit, pay the NPR 500 reprint fee as instructed, then submit the A4 Card Replacement Form with your original citizenship and payment receipt. The office may ask for additional proof, such as a police report for a lost or stolen card.",
+        },
+        {
+          q: "What should I do if my National ID card is broken or unreadable?",
+          a: "Contact your concerned DAO or NID unit, confirm whether online payment or a bank voucher is accepted, and follow the NPR 500 replacement process. Bring the damaged card, original citizenship, payment receipt and completed A4 Replacement Form.",
+        },
       ],
     },
     np: {
@@ -235,6 +251,14 @@ export const nidSubFaqs = {
         {
           q: "के कार्ड प्रयोग गर्न नमिल्ने भएमा पनि यही रु. ५०० वाला प्रक्रिया लागू हुन्छ?",
           a: "हो। कार्ड हराएको, चोरी भएको, बिग्रिएको, नष्ट भएको, प्रयोग गर्न नमिल्ने भएको वा कार्ड आएपछि विवरण सच्याउनुपरेको सबै अवस्थामा यही प्रतिलिपि दरखास्त प्रक्रिया लागू हुन्छ।",
+        },
+        {
+          q: "राष्ट्रिय परिचयपत्र हराएपछि अर्को कार्ड पाउन सकिन्छ?",
+          a: "सकिन्छ। सम्बन्धित जिल्ला प्रशासन कार्यालय वा NID एकाइमा सम्पर्क गरी प्रतिलिपि प्रक्रियाको माध्यम बुझ्नुहोस्, निर्देशनअनुसार रु. ५०० दस्तुर तिरेर रसिद लिनुहोस् र सक्कल नागरिकतासहित A4 प्रतिलिपि फाराम बुझाउनुहोस्। हराएको वा चोरी भएको अवस्थामा कार्यालयले प्रहरी रिपोर्ट वा थप प्रमाण माग्न सक्छ।",
+        },
+        {
+          q: "राष्ट्रिय परिचयपत्रको कार्ड फुटेमा वा बिग्रिएर पढ्न नमिल्ने भएमा के गर्ने?",
+          a: "सम्बन्धित कार्यालयमा अनलाइन भुक्तानी वा बैंक भौचरमध्ये कुन माध्यम स्वीकार हुन्छ बुझ्नुहोस्। बिग्रिएको कार्ड, सक्कल नागरिकता, रु. ५०० तिरेको रसिद र भरिएको प्रतिलिपि फारामसहित कार्यालयमा निवेदन दिनुहोस्।",
         },
       ],
     },
