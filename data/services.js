@@ -16,12 +16,12 @@ export const services = [
     },
     name: { en: "National ID", np: "राष्ट्रिय परिचयपत्र" },
     seoTitle: {
-      en: "National ID Nepal (NID): Status, eNID & Forms — NagarikPortal",
-      np: "राष्ट्रिय परिचयपत्र (NID): अवस्था जाँच, eNID र फाराम — NagarikPortal",
+      en: "National ID Nepal: Registration, Status & eNID",
+      np: "राष्ट्रिय परिचयपत्र: दर्ता, अवस्था जाँच र eNID",
     },
     seoDesc: {
-      en: "Complete Nepal National ID guide: DONIDCR status check, SMS 30001, eNID download & password, card collection, 1147 helpline & A4 PDF forms.",
-      np: "राष्ट्रिय परिचयपत्र (NID) गाइड: अवस्था जाँच, SMS 30001, eNID डाउनलोड र पासवर्ड, कार्ड लिने तरिका, ११४७ टोल फ्री र A4 PDF फाराम।",
+      en: "Nepal NID guide: new registration, required documents, status check, eNID download, card collection and NPR 500 replacement.",
+      np: "राष्ट्रिय परिचयपत्र दर्ता, आवश्यक कागजात, अवस्था जाँच, eNID डाउनलोड, कार्ड संकलन र रु. ५०० प्रतिलिपि प्रक्रियाको गाइड।",
     },
     helpline: "1147",
     office: {
@@ -277,12 +277,12 @@ export const services = [
     },
     name: { en: "Driving Licence", np: "सवारी चालक अनुमतिपत्र" },
     seoTitle: {
-      en: "Driving Licence Nepal (DoTM): Documents & EDLVRS — NagarikPortal",
-      np: "सवारी चालक अनुमतिपत्र (लाइसेन्स): कागजात र अनलाइन फाराम — NagarikPortal",
+      en: "Driving Licence Nepal: Apply, Renew & Trial",
+      np: "सवारी चालक अनुमतिपत्र: आवेदन, ट्रायल र नवीकरण",
     },
     seoDesc: {
-      en: "Apply or renew a Nepal driving licence via DoTM EDLVRS: required documents, blood group, Rs. 500 application fee, written & trial exam steps.",
-      np: "यातायात व्यवस्था विभाग (EDLVRS) बाट सवारी लाइसेन्स नयाँ दर्ता र नवीकरण: आवश्यक कागजात, रक्त समूह, शुल्क र लिखित/ट्रायल परीक्षा प्रक्रिया।",
+      en: "Apply for or renew a Nepal driving licence: DoTM EDLVRS steps, required documents, written exam, trial process and fees.",
+      np: "नेपालमा सवारी चालक अनुमतिपत्रको नयाँ आवेदन वा नवीकरण: EDLVRS प्रक्रिया, आवश्यक कागजात, लिखित परीक्षा, ट्रायल र शुल्कको जानकारी।",
     },
     office: {
       en: "Department of Transport Management",
@@ -555,12 +555,12 @@ export const services = [
     },
     name: { en: "PAN Card", np: "स्थायी लेखा नम्बर (प्यान)" },
     seoTitle: {
-      en: "PAN Card Nepal (IRD): Free Online Registration — NagarikPortal",
-      np: "प्यान कार्ड (PAN) दर्ता: निःशुल्क अनलाइन प्रक्रिया — NagarikPortal",
+      en: "PAN Card Nepal: Personal & Business Registration",
+      np: "नेपालमा PAN दर्ता: व्यक्तिगत तथा व्यावसायिक प्यान",
     },
     seoDesc: {
-      en: "Register free for a Personal or Business PAN Card on IRD Taxpayer Portal: citizenship, photo, address documents & 4-step online guide.",
-      np: "आन्तरिक राजस्व विभागको करदाता पोर्टलबाट निःशुल्क व्यक्तिगत वा व्यावसायिक प्यान (PAN) दर्ता: आवश्यक कागजात र चरणबद्ध अनलाइन प्रक्रिया।",
+      en: "Apply for Personal or Business PAN through the IRD Taxpayer Portal. Check required documents, online registration, PAN search and certificate printing.",
+      np: "IRD करदाता पोर्टलबाट व्यक्तिगत वा व्यावसायिक PAN दर्ता गर्ने तरिका, चाहिने कागजात, PAN नम्बर खोजी र प्रमाणपत्र प्रिन्ट गर्ने जानकारी।",
     },
     office: { en: "Inland Revenue Department", np: "आन्तरिक राजस्व विभाग" },
     short: {
@@ -781,12 +781,12 @@ export const services = [
     },
     name: { en: "Police Report", np: "प्रहरी रिपोर्ट" },
     seoTitle: {
-      en: "Police Clearance Report Nepal (PCC): Online Guide — NagarikPortal",
-      np: "प्रहरी रिपोर्ट / चारित्रिक प्रमाणपत्र: अनलाइन प्रक्रिया — NagarikPortal",
+      en: "Police Clearance Certificate Nepal: Online Apply",
+      np: "नेपाल Police Clearance: अनलाइन आवेदन र प्रमाणपत्र",
     },
     seoDesc: {
-      en: "Apply online for a Nepal Police Clearance Certificate (Police Report): required citizenship & passport documents, fee receipt & portal steps.",
-      np: "नेपाल प्रहरी चारित्रिक प्रमाणपत्र (Police Report) अनलाइन आवेदन: चाहिने नागरिकता र राहदानी, शुल्क र प्रमाणपत्र लिने चरणबद्ध विधि।",
+      en: "Apply for a Nepal Police Clearance Certificate (PCC) online. See required documents, foreign-use guidance, application status and QR certificate download.",
+      np: "नेपाल प्रहरीको Police Clearance (PCC) अनलाइन आवेदन, आवश्यक नागरिकता र राहदानी, विदेश प्रयोजन, आवेदन अवस्था र QR प्रमाणपत्र डाउनलोड गर्ने गाइड।",
     },
     office: { en: "Nepal Police", np: "नेपाल प्रहरी" },
     short: {
