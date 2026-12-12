@@ -67,6 +67,12 @@ export const forms = [
       "राष्ट्रिय परिचयपत्र प्रतिलिपि फाराम",
       "प्रतिलिपि दरखास्त फाराम",
       "कार्ड हराएको फाराम",
+      "NID replacement form printable PDF Nepal",
+      "National ID lost or damaged card replacement application",
+      "if i lost my national id can i get another one",
+      "what happens when i lose my id",
+      "broken National ID card replacement form",
+      "राष्ट्रिय परिचयपत्र हराएमा प्रतिलिपि फाराम",
     ],
     guide: {
       whenToUse: {
@@ -163,6 +169,10 @@ export const forms = [
       "राष्ट्रिय परिचयपत्र अफलाइन फाराम",
       "राष्ट्रिय परिचयपत्र निवेदन फाराम",
       "नयाँ दर्ता फाराम",
+      "National ID new enrollment offline form Nepal",
+      "first time NID registration form A4 PDF",
+      "National ID offline application form printable",
+      "नयाँ राष्ट्रिय परिचयपत्र दर्ता अफलाइन फाराम",
     ],
     guide: {
       whenToUse: {
@@ -252,6 +262,10 @@ export const forms = [
       "nid correction form not printed",
       "राष्ट्रिय परिचयपत्र कार्ड परिवर्तन फाराम",
       "अस्वीकृत परिचयपत्र फाराम",
+      "National ID Not Approved application form",
+      "NID Terminated card correction form PDF",
+      "National ID card not printed correction application",
+      "कार्ड नछापिएको परिचयपत्र परिवर्तन फाराम",
     ],
     guide: {
       whenToUse: {
@@ -340,6 +354,10 @@ export const forms = [
       "अनुसूची ८ फाराम",
       "विवरण अद्यावधिक फाराम",
       "राष्ट्रिय परिचयपत्र अनुसूची ८",
+      "Schedule 8 National ID correction form A4 PDF",
+      "NID details correction before printing form Nepal",
+      "National ID Rule 12(2) application form",
+      "कार्ड छापिनुअघि विवरण सच्याउने अनुसूची ८ फाराम",
     ],
     guide: {
       whenToUse: {
@@ -427,6 +445,10 @@ export const forms = [
       "सवारी चालक स्वास्थ्य परीक्षण फाराम",
       "लाइसेन्स मेडिकल फाराम",
       "रक्त समूह प्रमाणपत्र फाराम",
+      "DoTM driving licence medical fitness form A4",
+      "driving licence eyesight test certificate Nepal",
+      "driving licence blood group form printable PDF",
+      "सवारी चालक अनुमतिपत्र मेडिकल फाराम A4",
     ],
     guide: {
       whenToUse: {
@@ -514,6 +536,10 @@ export const forms = [
       "लाइसेन्स नवीकरण फाराम",
       "सवारी वर्ग थप निवेदन",
       "लाइसेन्स प्रतिलिपि फाराम",
+      "driving licence renewal application form PDF Nepal",
+      "duplicate driving licence application form Nepal",
+      "driving licence category addition form printable",
+      "सवारी लाइसेन्स नवीकरण र वर्ग थप निवेदन फाराम",
     ],
     guide: {
       whenToUse: {
