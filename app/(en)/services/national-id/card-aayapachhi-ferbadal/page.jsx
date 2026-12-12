@@ -5,9 +5,9 @@ import { getTopicTags } from "@/data/searchIndex";
 export const metadata = pageMetadata({
   lang: "en",
   path: "/services/national-id/card-aayapachhi-ferbadal",
-  title: "Update National ID After Receiving Card (NPR 500) — NagarikPortal",
+  title: "Update NID After Card Delivery: NPR 500",
   description:
-    "Amend details after receiving your Nepal National ID card: NPR 500 online/bank payment steps, supporting documents, and printable A4 Replacement Form.",
+    "Need to change NID details after card delivery? See the NPR 500 fee, payment steps, required proofs and how to submit the A4 update form.",
   keywords: getTopicTags("nid-update-after-card"),
 });
 
