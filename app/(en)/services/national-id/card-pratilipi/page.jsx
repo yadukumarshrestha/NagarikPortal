@@ -5,9 +5,9 @@ import { getTopicTags } from "@/data/searchIndex";
 export const metadata = pageMetadata({
   lang: "en",
   path: "/services/national-id/card-pratilipi",
-  title: "Lost or Damaged National ID Card Replacement — NagarikPortal",
+  title: "NID Card Replacement in Nepal: Lost or Damaged",
   description:
-    "Replace a lost, stolen, damaged, or unusable Nepal National ID card: NPR 500 online/voucher payment, documents, and printable A4 Replacement Form.",
+    "Lost, stolen or broken National ID card? Learn the replacement steps, NPR 500 reprint fee, required documents and printable A4 form in Nepal.",
   keywords: getTopicTags("nid-lost-damaged"),
 });
 
