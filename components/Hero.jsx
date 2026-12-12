@@ -187,9 +187,9 @@ export default function Hero({ lang, items, popular, topics = [] }) {
               <span className="quick-num tabular-nums">04</span>
               <span>{lang === "np" ? "प्रहरी रिपोर्ट (PCC)" : "Police Clearance"}</span>
             </Link>
-            <Link href={lp(lang, "/sitemap")} className="quick-link">
+            <Link href={lp(lang, "/forms")} className="quick-link">
               <span className="quick-num tabular-nums">05</span>
-              <span>{lang === "np" ? "सबै गाइड र A4 फाराम" : "All Guides & A4 Forms"}</span>
+              <span>{lang === "np" ? "प्रिन्ट मिल्ने A4 फाराम" : "Printable A4 Forms"}</span>
             </Link>
           </div>
         </div>

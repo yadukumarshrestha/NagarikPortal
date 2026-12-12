@@ -109,6 +109,7 @@ export const nidCardReplacementContent = {
         marriageBullets: [
           "सक्कल विवाह दर्ता प्रमाणपत्र (Marriage Certificate)",
           "पति वा पत्नीको नाम समावेश भएको अद्यावधिक नागरिकता प्रमाणपत्र (वा पति/पत्नीको सक्कल नागरिकता)",
+          "श्रीमान् वा श्रीमतीको मृत्यु भइसकेको भए सक्कल मृत्यु दर्ता प्रमाणपत्र (Death Certificate) र विवाह दर्ता प्रमाणपत्र",
         ],
         marriageNote:
           "यसरी अन्य विवरण सच्याउँदा पनि आफूले अद्यावधिक गर्न चाहेको विवरण पुष्टि गर्ने आधिकारिक सक्कल प्रमाणपत्र साथमा लैजानुहोस्। सम्बन्धित कार्यालयले आवश्यकताअनुसार थप कागजातसमेत माग गर्न सक्छ।",
@@ -116,8 +117,8 @@ export const nidCardReplacementContent = {
         tableHeaders: ["कुन विवरण अद्यावधिक / कारण छ?", "चाहिने सक्कल कागजात (Original Document)"],
         rows: [
           {
-            field: "वैवाहिक स्थिति / पति वा पत्नीको नाम थप्ने वा सच्याउने",
-            docs: "सक्कल विवाह दर्ता प्रमाणपत्र वा पति/पत्नीको नाम खुलेको अद्यावधिक नागरिकता, सक्कल पुरानो कार्ड र रु. ५०० रसिद।",
+            field: "वैवाहिक स्थिति / पति वा पत्नीको नाम वा मृत्यु विवरण अद्यावधिक",
+            docs: "सक्कल विवाह दर्ता प्रमाणपत्र वा पति/पत्नीको नाम खुलेको अद्यावधिक नागरिकता (श्रीमान्/श्रीमतीको मृत्यु भएको भए सक्कल मृत्यु दर्ता प्रमाणपत्रसमेत), सक्कल पुरानो कार्ड र रु. ५०० रसिद।",
           },
           {
             field: "स्थायी ठेगाना अद्यावधिक / बसाइँसराइ",
@@ -282,6 +283,7 @@ export const nidCardReplacementContent = {
         marriageBullets: [
           "Original Marriage Registration Certificate (विवाह दर्ता प्रमाणपत्र)",
           "Updated Citizenship Certificate showing your spouse's name (or spouse's Original Citizenship)",
+          "If husband or wife has passed away: Original Death Certificate (मृत्यु दर्ता प्रमाणपत्र) along with Marriage Registration",
         ],
         marriageNote:
           "Similarly, for any other update, always carry the official original document proving the requested change. Offices may request additional verification records if necessary.",
@@ -289,8 +291,8 @@ export const nidCardReplacementContent = {
         tableHeaders: ["Detail to Update / Situation", "Required Original Document"],
         rows: [
           {
-            field: "Marital status or Spouse's name after marriage",
-            docs: "Original Marriage Registration Certificate or updated Citizenship listing spouse + old NID card + NPR 500 receipt.",
+            field: "Marital status, Spouse's name, or widow/widower status update",
+            docs: "Original Marriage Registration Certificate or updated Citizenship listing spouse (plus Spouse's Original Death Certificate if deceased) + old NID card + NPR 500 receipt.",
           },
           {
             field: "Permanent address update (Migration)",

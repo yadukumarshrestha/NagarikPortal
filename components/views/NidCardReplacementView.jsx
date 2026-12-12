@@ -1,7 +1,6 @@
 import Link from "next/link";
 import {
   AlertTriangle,
-  ArrowLeft,
   ArrowRight,
   CheckCircle2,
   CreditCard,
@@ -11,6 +10,7 @@ import {
   ShieldCheck,
 } from "lucide-react";
 import NidCardReplacementForm from "@/components/NidCardReplacementForm";
+import GuideFormLaunchCard from "@/components/GuideFormLaunchCard";
 import NidSubNav from "@/components/NidSubNav";
 import NidFaqSection from "@/components/NidFaqSection";
 import AdSlot from "@/components/AdSlot";
@@ -113,15 +113,17 @@ export default function NidCardReplacementView({ lang, variant = "after-card" })
       <div className="container">
         {/* Guide Content (hidden during window.print so ONLY the exact A4 Card Replacement Form prints) */}
         <div className="no-print">
-          <Link href={parentHref} className="back">
-            <ArrowLeft size={17} aria-hidden="true" />
-            <span>{data.backLabel}</span>
-          </Link>
+          <nav className="forms-breadcrumb" aria-label={lang === "np" ? "ब्रेडक्रम्ब" : "Breadcrumb"}>
+            <Link href={lp(lang, "/")}>{lang === "np" ? "गृहपृष्ठ" : "Home"}</Link>
+            <span aria-hidden="true">/</span>
+            <Link href={parentHref}>{data.backLabel}</Link>
+            <span aria-hidden="true">/</span>
+            <span>{hero.title}</span>
+          </nav>
 
           <NidSubNav lang={lang} currentPath={currentPath} />
 
           <header className="nid-hero-head">
-            <p className="nid-eyebrow">{hero.eyebrow}</p>
             <h1>{hero.title}</h1>
             <p className="nid-subtitle">{hero.subtitle}</p>
 
@@ -129,20 +131,6 @@ export default function NidCardReplacementView({ lang, variant = "after-card" })
               <AlertTriangle size={16} aria-hidden="true" />
               <span>{data.feeHighlight}</span>
             </p>
-
-            <ol className="nid-flow" aria-label="Post-Card Update and Replacement Flow">
-              {data.flowSteps.map((step, idx) => (
-                <li key={step} className="nid-flow-item">
-                  <span className="nid-flow-step">
-                    <span className="nid-flow-num tabular-nums">0{idx + 1}</span>
-                    <span>{step}</span>
-                  </span>
-                  {idx < data.flowSteps.length - 1 && (
-                    <ArrowRight size={15} className="nid-flow-sep" aria-hidden="true" />
-                  )}
-                </li>
-              ))}
-            </ol>
           </header>
 
           <div className="nid-online-layout">
@@ -291,10 +279,11 @@ export default function NidCardReplacementView({ lang, variant = "after-card" })
                 </div>
                 <p className="notprinted-prose">{s.fillForm.desc}</p>
                 <div className="collect-action-row">
-                  <a href={`#${s.replacementForm.id}`} className="btn btn-primary">
+                  <Link href={lp(lang, "/forms/nid-replacement-form")} className="btn btn-primary">
                     <FilePenLine size={16} aria-hidden="true" />
                     <span>{s.fillForm.ctaLabel}</span>
-                  </a>
+                    <ArrowRight size={15} aria-hidden="true" />
+                  </Link>
                 </div>
               </section>
 
@@ -405,17 +394,18 @@ export default function NidCardReplacementView({ lang, variant = "after-card" })
           </div>
         </div>
 
-        {/* 07. Interactive A4 Card Replacement Form */}
+        {/* 07. Dedicated Printable A4 Card Replacement Form Launcher */}
         <section className="notprinted-form-section" id={s.replacementForm.id}>
-          <div className="guide-sec-head notprinted-form-head no-print">
-            <span className="guide-num tabular-nums">{s.replacementForm.num}</span>
-            <div>
-              <h2>{s.replacementForm.title}</h2>
-              <p>{s.replacementForm.subtitle}</p>
-            </div>
-          </div>
-
-          <NidCardReplacementForm lang={lang} formBasePath={currentPath} />
+          <GuideFormLaunchCard
+            lang={lang}
+            formSlug="nid-replacement-form"
+            num={s.replacementForm.num}
+            title={s.replacementForm.title}
+            subtitle={s.replacementForm.subtitle}
+            metaLine={lang === "np" ? "१ पेज A4 · रु. ५०० दस्तुर रसिद आवश्यक · रोमन नेपाली सपोर्ट" : "1 Page A4 · Rs. 500 Fee Receipt Required · Roman-to-Nepali Support"}
+          >
+            <NidCardReplacementForm lang={lang} formBasePath="/forms/nid-replacement-form" />
+          </GuideFormLaunchCard>
         </section>
 
         {/* Interconnected Bottom Links */}

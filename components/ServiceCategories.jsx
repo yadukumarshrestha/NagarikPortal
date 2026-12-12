@@ -10,6 +10,7 @@ import {
   RefreshCw,
   ShieldAlert,
   ArrowRight,
+  CheckCircle2,
   X,
 } from "lucide-react";
 import { lp } from "@/lib/site";
@@ -70,9 +71,7 @@ export default function ServiceCategories({ categories, lang, labels }) {
               </div>
 
               <div className="subcat-foot">
-                <span className="subcat-more">
-                  {cat.href ? labels.categoryCta : labels.categorySoonShort || labels.categorySoonBadge}
-                </span>
+                <span className="subcat-more">{labels.categoryCta}</span>
                 <span className="subcat-arrow" aria-hidden="true">
                   <ArrowRight size={15} />
                 </span>
@@ -106,7 +105,9 @@ export default function ServiceCategories({ categories, lang, labels }) {
         <div className="subcat-preview" role="region" aria-label={activeCategory.title}>
           <div className="subcat-preview-head">
             <div>
-              <p className="subcat-preview-kicker">{labels.categorySoonBadge}</p>
+              {activeCategory.details?.fee && (
+                <p className="subcat-preview-kicker tabular-nums">{activeCategory.details.fee}</p>
+              )}
               <h3>{activeCategory.title}</h3>
             </div>
             <button
@@ -119,9 +120,29 @@ export default function ServiceCategories({ categories, lang, labels }) {
             </button>
           </div>
           <p className="subcat-preview-text">{activeCategory.summary}</p>
-          <p className="subcat-preview-note">{labels.categoryPreviewNote}</p>
+
+          {activeCategory.details?.bullets?.length > 0 && (
+            <ul className="subcat-preview-list">
+              {activeCategory.details.bullets.map((bullet) => (
+                <li key={bullet}>
+                  <CheckCircle2 size={16} aria-hidden="true" />
+                  <span>{bullet}</span>
+                </li>
+              ))}
+            </ul>
+          )}
+
           <div className="subcat-preview-actions">
-            <a href="#docs-heading" className="btn btn-primary">
+            {activeCategory.details?.formHref && (
+              <Link href={lp(lang, activeCategory.details.formHref)} className="btn btn-primary">
+                <span>{activeCategory.details.formLabel}</span>
+                <ArrowRight size={15} aria-hidden="true" />
+              </Link>
+            )}
+            <a
+              href="#docs-heading"
+              className={activeCategory.details?.formHref ? "btn btn-ghost" : "btn btn-primary"}
+            >
               {labels.docs}
             </a>
             <a href="#steps-heading" className="btn btn-ghost">

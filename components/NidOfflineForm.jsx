@@ -38,7 +38,7 @@ const OFFICIAL_PDF_DOCS = [
   "(ग) नागरिकताको प्रमाणपत्रमा जन्ममिति नखुलेको हकमा सो खुल्ने प्रमाण पत्र वा गाउँपालिका/नगरपालिकाको सिफारिस ।",
   "(घ) राहदानी लिएको भए सोको सक्कल वा प्रतिलिपि ।",
   "(ङ) बसाइँ-सराइ गरेकाहरूको हकमा बसाइसराई प्रमाणपत्र ।",
-  "(च) विवाहितको हकमा नागरिकतामा पति/पत्नीको नाम उल्लेख नभएमा विवाह दर्ता प्रमाणपत्र अनिवार्य ।",
+  "(च) विवाहितको हकमा नागरिकतामा पति/पत्नीको नाम उल्लेख नभएमा विवाह दर्ता प्रमाणपत्र (र पति/पत्नीको मृत्यु भएको भए मृत्यु दर्ता प्रमाणपत्र) अनिवार्य ।",
 ];
 
 const DATE_LABELS = ["Y", "Y", "Y", "Y", "M", "M", "D", "D"];
@@ -380,7 +380,7 @@ function DateBoxes({ value = "", onChange, ariaLabel }) {
   );
 }
 
-export default function NidOfflineForm({ lang }) {
+export default function NidOfflineForm({ lang, formBasePath = "/services/national-id/naya-darta" }) {
   const [form, setForm] = useState(initialForm);
   const [copiedAddr, setCopiedAddr] = useState(false);
   const [romanEnabled, setRomanEnabled] = useState(true);
@@ -406,7 +406,9 @@ export default function NidOfflineForm({ lang }) {
     try {
       const params = new URLSearchParams(window.location.search);
       if (params.get("autoprint") === "1" && window.self === window.top) {
-        const cleanUrl = `${window.location.pathname}?tab=offline`;
+        const cleanUrl = formBasePath.startsWith("/forms/")
+          ? window.location.pathname
+          : `${window.location.pathname}?tab=offline`;
         window.history.replaceState({}, "", cleanUrl);
         timerId = window.setTimeout(async () => {
           if (document.fonts?.ready) {
@@ -775,7 +777,12 @@ export default function NidOfflineForm({ lang }) {
                     : `प्रिभ्यू विन्डोभित्र ब्राउजरको Print डायलग ब्लक हुने भएकाले तपाईंको Print-Ready PDF (${printNoteFile}) डाउनलोड गरिएको छ — त्यो खोलेर प्रिन्ट गर्नुहोस्, वा नयाँ ट्याबमा खोली सिधै Print गर्नुहोस्:`}
                 </p>
                 <a
-                  href={lp(lang, "/services/national-id/naya-darta?tab=offline&autoprint=1")}
+                  href={lp(
+                    lang,
+                    formBasePath.startsWith("/forms/")
+                      ? `${formBasePath}?autoprint=1`
+                      : `${formBasePath}?tab=offline&autoprint=1`
+                  )}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-primary"

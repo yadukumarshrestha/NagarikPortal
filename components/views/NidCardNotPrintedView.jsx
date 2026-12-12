@@ -1,13 +1,13 @@
 import Link from "next/link";
 import {
   AlertTriangle,
-  ArrowLeft,
   ArrowRight,
   CheckCircle2,
   ExternalLink,
   FilePenLine,
 } from "lucide-react";
 import NidCardRejectionForm from "@/components/NidCardRejectionForm";
+import GuideFormLaunchCard from "@/components/GuideFormLaunchCard";
 import NidSubNav from "@/components/NidSubNav";
 import NidFaqSection from "@/components/NidFaqSection";
 import AdSlot from "@/components/AdSlot";
@@ -96,31 +96,19 @@ export default function NidCardNotPrintedView({ lang }) {
       <div className="container">
         {/* Guide Content (hidden during window.print so ONLY the exact A4 form prints) */}
         <div className="no-print">
-          <Link href={parentHref} className="back">
-            <ArrowLeft size={17} aria-hidden="true" />
-            <span>{data.backLabel}</span>
-          </Link>
+          <nav className="forms-breadcrumb" aria-label={lang === "np" ? "ब्रेडक्रम्ब" : "Breadcrumb"}>
+            <Link href={lp(lang, "/")}>{lang === "np" ? "गृहपृष्ठ" : "Home"}</Link>
+            <span aria-hidden="true">/</span>
+            <Link href={parentHref}>{data.backLabel}</Link>
+            <span aria-hidden="true">/</span>
+            <span>{data.title}</span>
+          </nav>
 
           <NidSubNav lang={lang} currentPath="/services/national-id/card-na-chhapiyema" />
 
           <header className="nid-hero-head">
-            <p className="nid-eyebrow">{data.eyebrow}</p>
             <h1>{data.title}</h1>
             <p className="nid-subtitle">{data.subtitle}</p>
-
-            <ol className="nid-flow" aria-label="Not Printed Resolution Flow">
-              {data.flowSteps.map((step, idx) => (
-                <li key={step} className="nid-flow-item">
-                  <span className="nid-flow-step">
-                    <span className="nid-flow-num tabular-nums">0{idx + 1}</span>
-                    <span>{step}</span>
-                  </span>
-                  {idx < data.flowSteps.length - 1 && (
-                    <ArrowRight size={15} className="nid-flow-sep" aria-hidden="true" />
-                  )}
-                </li>
-              ))}
-            </ol>
           </header>
 
           <div className="nid-online-layout">
@@ -239,10 +227,13 @@ export default function NidCardNotPrintedView({ lang }) {
                         <div className="notprinted-case-foot">
                           {item.actionType === "form" ? (
                             <>
-                              <a href={actionHref} className="btn btn-primary notprinted-case-btn">
+                              <Link
+                                href={lp(lang, "/forms/nid-card-rejection-form")}
+                                className="btn btn-primary notprinted-case-btn"
+                              >
                                 <FilePenLine size={15} aria-hidden="true" />
                                 <span>{item.actionLabel}</span>
-                              </a>
+                              </Link>
                               {item.secondaryActionHref && (
                                 <a
                                   href={item.secondaryActionHref}
@@ -329,17 +320,18 @@ export default function NidCardNotPrintedView({ lang }) {
           </div>
         </div>
 
-        {/* 04. Interactive A4 Card Rejection / Correction Form */}
+        {/* 05. Dedicated Printable A4 Card Rejection Form Launcher */}
         <section className="notprinted-form-section" id={s.rejectionForm.id}>
-          <div className="guide-sec-head notprinted-form-head no-print">
-            <span className="guide-num tabular-nums">{s.rejectionForm.num}</span>
-            <div>
-              <h2>{s.rejectionForm.title}</h2>
-              <p>{s.rejectionForm.subtitle}</p>
-            </div>
-          </div>
-
-          <NidCardRejectionForm lang={lang} />
+          <GuideFormLaunchCard
+            lang={lang}
+            formSlug="nid-card-rejection-form"
+            num={s.rejectionForm.num}
+            title={s.rejectionForm.title}
+            subtitle={s.rejectionForm.subtitle}
+            metaLine={lang === "np" ? "१ पेज A4 · निःशुल्क (रु. ०) · रोमन नेपाली सपोर्ट" : "1 Page A4 · Free (Rs. 0) · Roman-to-Nepali Support"}
+          >
+            <NidCardRejectionForm lang={lang} formBasePath="/forms/nid-card-rejection-form" />
+          </GuideFormLaunchCard>
         </section>
 
         {/* Interconnected Bottom Links */}

@@ -11,11 +11,11 @@ export const nidSubFaqs = {
         },
         {
           q: "What documents are required for a new National ID card in Nepal?",
-          a: "Your original Nepali citizenship certificate is mandatory. Conditional original proofs are required if updating unrecorded details—such as a marriage registration certificate and spouse citizenship, migration certificate, or academic transcript/birth registration for an exact birth date.",
+          a: "Your original Nepali citizenship certificate is mandatory. Conditional original proofs are required for unrecorded details—such as a marriage registration certificate and spouse citizenship (or spouse's death certificate if deceased), migration certificate, or academic transcript/birth registration for an exact birth date.",
         },
         {
           q: "Can I print a ready-to-submit offline NID form using NagarikPortal?",
-          a: "Yes. Switch to the Digital Offline Application Form tab above, type in English (it automatically converts to Nepali Devanagari Unicode), and print or download an exact 2-page A4 PDF ready to sign and submit.",
+          a: "Yes. Open the NID Offline Registration Form page under Forms, type in English (it automatically converts to Nepali Devanagari Unicode), and print or download an exact 2-page A4 PDF ready to sign and submit.",
         },
       ],
     },
@@ -28,7 +28,7 @@ export const nidSubFaqs = {
         },
         {
           q: "नयाँ राष्ट्रिय परिचयपत्र बनाउँदा कुन-कुन कागजात चाहिन्छ?",
-          a: "आफ्नो सक्कल नेपाली नागरिकता प्रमाणपत्र अनिवार्य चाहिन्छ। विवाह, बसाइँसराइ वा जन्म मिति प्रमाणित गर्नुपर्ने अवस्थामा सक्कल विवाह दर्ता, बसाइँसराइ दर्ता वा शैक्षिक/जन्म दर्ता प्रमाणपत्र पनि साथमा लैजानुपर्छ।",
+          a: "आफ्नो सक्कल नेपाली नागरिकता प्रमाणपत्र अनिवार्य चाहिन्छ। विवाह (श्रीमान् वा श्रीमतीको मृत्यु भएको भए मृत्यु दर्ता प्रमाणपत्रसमेत), बसाइँसराइ वा जन्म मिति प्रमाणित गर्नुपर्ने अवस्थामा सोही अनुसारका सक्कल प्रमाणपत्र साथमा लैजानुपर्छ।",
         },
         {
           q: "के NagarikPortal बाट प्रिन्ट गर्न मिल्ने अफलाइन परिचयपत्र फाराम तयार गर्न सकिन्छ?",
@@ -191,8 +191,8 @@ export const nidSubFaqs = {
           a: "The government reprint/replacement revenue fee is NPR 500, payable online via the DONIDCR Citizen Portal (nid-card-reprint) or at a designated bank via an offline revenue voucher.",
         },
         {
-          q: "What documents are needed to add or change spouse name after receiving the card?",
-          a: "You need your original citizenship certificate, old National ID card, original marriage registration certificate, spouse's original citizenship certificate, the NPR 500 payment receipt/voucher, and the A4 Card Replacement Form.",
+          q: "What documents are needed to update spouse details (or widow/widower status) after receiving the card?",
+          a: "You need your original citizenship certificate, old National ID card, original marriage registration certificate, spouse's original citizenship (or spouse's original Death Certificate if deceased), the NPR 500 payment receipt/voucher, and the A4 Card Replacement Form.",
         },
       ],
     },
@@ -204,8 +204,8 @@ export const nidSubFaqs = {
           a: "कार्ड प्राप्त गरिसकेपछि विवरण सच्याएर नयाँ कार्ड निकाल्दा रु. ५०० राजस्व दस्तुर लाग्छ, जुन अनलाइन भुक्तानी पोर्टल वा कार्यालयले तोकेको बैंक भौचरमार्फत तिर्न सकिन्छ।",
         },
         {
-          q: "कार्ड आएपछि पत्नी वा पतिको नाम सच्याउन वा थप्न के-के चाहिन्छ?",
-          a: "आफ्नो सक्कल नागरिकता, पुरानो परिचयपत्र कार्ड, सक्कल विवाह दर्ता प्रमाणपत्र, पति वा पत्नीको सक्कल नागरिकता, रु. ५०० तिरेको रसिद/भौचर र प्रतिलिपि दरखास्त फाराम चाहिन्छ।",
+          q: "कार्ड आएपछि पति/पत्नीको नाम थप्न, सच्याउन वा मृत्यु विवरण अद्यावधिक गर्न के-के चाहिन्छ?",
+          a: "आफ्नो सक्कल नागरिकता, पुरानो परिचयपत्र कार्ड, सक्कल विवाह दर्ता प्रमाणपत्र, पति/पत्नीको सक्कल नागरिकता (र श्रीमान् वा श्रीमतीको मृत्यु भएको भए सक्कल मृत्यु दर्ता प्रमाणपत्रसमेत), रु. ५०० तिरेको रसिद र प्रतिलिपि दरखास्त फाराम चाहिन्छ।",
         },
       ],
     },

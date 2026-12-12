@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowLeft, ArrowDown, ArrowRight, Building2, CheckCircle2, Download, ExternalLink, FileCheck2 } from "lucide-react";
+import { ArrowDown, ArrowRight, Building2, Download, ExternalLink, FileCheck2 } from "lucide-react";
 import ServiceImage from "@/components/ServiceImage";
 import ServiceCategories from "@/components/ServiceCategories";
 import InteractiveChecklist from "@/components/InteractiveChecklist";
@@ -111,10 +111,13 @@ export default function ServiceView({ lang, s }) {
     <div className="detail">
       <JsonLd data={schema} />
       <div className="container">
-        <Link href={lp(lang, "/", "services")} className="back">
-          <ArrowLeft size={17} aria-hidden="true" />
-          <span>{t.detail.back}</span>
-        </Link>
+        <nav className="forms-breadcrumb" aria-label={lang === "np" ? "ब्रेडक्रम्ब" : "Breadcrumb"}>
+          <Link href={lp(lang, "/")}>{t.nav.home}</Link>
+          <span aria-hidden="true">/</span>
+          <Link href={lp(lang, "/", "services")}>{t.nav.services}</Link>
+          <span aria-hidden="true">/</span>
+          <span>{s.name}</span>
+        </nav>
 
         {s.slug === "national-id" && (
           <NidSubNav lang={lang} currentPath="/services/national-id" />
@@ -137,35 +140,34 @@ export default function ServiceView({ lang, s }) {
             <h1>{s.name}</h1>
             <p className="detail-lead">{s.short}</p>
 
-            <div className="detail-guide-box">
-              <div className="detail-guide-head">
-                <CheckCircle2 size={17} aria-hidden="true" />
-                <strong>{t.detail.guideNoteTitle}</strong>
-              </div>
-              <p>{t.detail.guideNoteText}</p>
-              <div className="detail-guide-meta tabular-nums">
-                {s.slug === "national-id" ? (
-                  <>
-                    <span>{s.categories.length} {t.detail.categoriesCountLabel}</span>
-                    <span aria-hidden="true">·</span>
-                    <span>4 {lang === "np" ? "डिजिटल A4 फाराम" : "digital A4 forms"}</span>
-                    <span aria-hidden="true">·</span>
-                    <span>{s.quickGuides.length} {lang === "np" ? "मुख्य गाइड" : "key guides"}</span>
-                  </>
-                ) : (
-                  <>
-                    {hasCategories && (
-                      <>
-                        <span>{s.categories.length} {t.detail.categoriesCountLabel}</span>
-                        <span aria-hidden="true">·</span>
-                      </>
-                    )}
-                    <span>{s.documents.length} {t.detail.docsCountLabel}</span>
-                    <span aria-hidden="true">·</span>
-                    <span>{s.steps.length} {t.detail.stepsCountLabel}</span>
-                  </>
-                )}
-              </div>
+            <div className="detail-guide-meta tabular-nums">
+              {s.slug === "national-id" ? (
+                <>
+                  <span>{s.categories.length} {t.detail.categoriesCountLabel}</span>
+                  <span aria-hidden="true">·</span>
+                  <span>4 {lang === "np" ? "डिजिटल A4 फाराम" : "digital A4 forms"}</span>
+                  <span aria-hidden="true">·</span>
+                  <span>{s.quickGuides.length} {lang === "np" ? "मुख्य गाइड" : "key guides"}</span>
+                </>
+              ) : (
+                <>
+                  {hasCategories && (
+                    <>
+                      <span>{s.categories.length} {t.detail.categoriesCountLabel}</span>
+                      <span aria-hidden="true">·</span>
+                    </>
+                  )}
+                  <span>{s.documents.length} {t.detail.docsCountLabel}</span>
+                  <span aria-hidden="true">·</span>
+                  <span>{s.steps.length} {t.detail.stepsCountLabel}</span>
+                  {s.slug === "driving-licence" && (
+                    <>
+                      <span aria-hidden="true">·</span>
+                      <span>2 {lang === "np" ? "डिजिटल A4 फाराम" : "digital A4 forms"}</span>
+                    </>
+                  )}
+                </>
+              )}
             </div>
 
             <div className="detail-actions">

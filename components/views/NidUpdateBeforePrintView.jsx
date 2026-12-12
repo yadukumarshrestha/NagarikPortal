@@ -1,12 +1,12 @@
 import Link from "next/link";
 import {
   AlertTriangle,
-  ArrowLeft,
   ArrowRight,
   CheckCircle2,
   ExternalLink,
 } from "lucide-react";
 import NidUpdateBeforePrintForm from "@/components/NidUpdateBeforePrintForm";
+import GuideFormLaunchCard from "@/components/GuideFormLaunchCard";
 import NidSubNav from "@/components/NidSubNav";
 import NidFaqSection from "@/components/NidFaqSection";
 import AdSlot from "@/components/AdSlot";
@@ -93,31 +93,19 @@ export default function NidUpdateBeforePrintView({ lang }) {
       <div className="container">
         {/* Guide Content (hidden during window.print so ONLY the exact A4 Schedule-8 form prints) */}
         <div className="no-print">
-          <Link href={parentHref} className="back">
-            <ArrowLeft size={17} aria-hidden="true" />
-            <span>{data.backLabel}</span>
-          </Link>
+          <nav className="forms-breadcrumb" aria-label={lang === "np" ? "ब्रेडक्रम्ब" : "Breadcrumb"}>
+            <Link href={lp(lang, "/")}>{lang === "np" ? "गृहपृष्ठ" : "Home"}</Link>
+            <span aria-hidden="true">/</span>
+            <Link href={parentHref}>{data.backLabel}</Link>
+            <span aria-hidden="true">/</span>
+            <span>{data.title}</span>
+          </nav>
 
           <NidSubNav lang={lang} currentPath="/services/national-id/chhapinu-aghi-ferbadal" />
 
           <header className="nid-hero-head">
-            <p className="nid-eyebrow">{data.eyebrow}</p>
             <h1>{data.title}</h1>
             <p className="nid-subtitle">{data.subtitle}</p>
-
-            <ol className="nid-flow" aria-label="Pre-Print Update Flow">
-              {data.flowSteps.map((step, idx) => (
-                <li key={step} className="nid-flow-item">
-                  <span className="nid-flow-step">
-                    <span className="nid-flow-num tabular-nums">0{idx + 1}</span>
-                    <span>{step}</span>
-                  </span>
-                  {idx < data.flowSteps.length - 1 && (
-                    <ArrowRight size={15} className="nid-flow-sep" aria-hidden="true" />
-                  )}
-                </li>
-              ))}
-            </ol>
           </header>
 
           <div className="nid-online-layout">
@@ -265,17 +253,18 @@ export default function NidUpdateBeforePrintView({ lang }) {
           </div>
         </div>
 
-        {/* 04. Interactive A4 Anusuchi-8 Form */}
+        {/* 04. Dedicated Printable A4 Anusuchi-8 Form Launcher */}
         <section className="notprinted-form-section" id={s.anusuchiForm.id}>
-          <div className="guide-sec-head notprinted-form-head no-print">
-            <span className="guide-num tabular-nums">{s.anusuchiForm.num}</span>
-            <div>
-              <h2>{s.anusuchiForm.title}</h2>
-              <p>{s.anusuchiForm.subtitle}</p>
-            </div>
-          </div>
-
-          <NidUpdateBeforePrintForm lang={lang} />
+          <GuideFormLaunchCard
+            lang={lang}
+            formSlug="nid-schedule-8-form"
+            num={s.anusuchiForm.num}
+            title={s.anusuchiForm.title}
+            subtitle={s.anusuchiForm.subtitle}
+            metaLine={lang === "np" ? "अनुसूची–८ (नियम १२(२)) · १ पेज A4 · निःशुल्क" : "Schedule-8 (Rule 12(2)) · 1 Page A4 · Free"}
+          >
+            <NidUpdateBeforePrintForm lang={lang} formBasePath="/forms/nid-schedule-8-form" />
+          </GuideFormLaunchCard>
         </section>
 
         {/* Interconnected Bottom Links */}

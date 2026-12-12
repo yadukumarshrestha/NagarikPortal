@@ -15,13 +15,14 @@ export default function Header({ lang }) {
   const switchHref =
     lang === "np" ? pathname.replace(/^\/np/, "") || "/" : pathname === "/" ? "/np" : `/np${pathname}`;
 
+  const cleanPath = lang === "np" ? pathname.replace(/^\/np/, "") || "/" : pathname;
   const close = () => setOpen(false);
   const links = [
-    { href: lp(lang, "/"), label: t.nav.home },
-    { href: lp(lang, "/", "services"), label: t.nav.services },
-    { href: lp(lang, "/", "how"), label: t.nav.how },
-    { href: lp(lang, "/", "faq"), label: t.nav.faq },
-    { href: lp(lang, "/contact"), label: t.nav.contact },
+    { href: lp(lang, "/"), label: t.nav.home, active: cleanPath === "/" },
+    { href: lp(lang, "/", "services"), label: t.nav.services, active: cleanPath.startsWith("/services") },
+    { href: lp(lang, "/forms"), label: t.nav.forms, active: cleanPath.startsWith("/forms") },
+    { href: lp(lang, "/", "faq"), label: t.nav.faq, active: false },
+    { href: lp(lang, "/contact"), label: t.nav.contact, active: cleanPath === "/contact" },
   ];
 
   return (
@@ -34,7 +35,13 @@ export default function Header({ lang }) {
         <nav className={`nav ${open ? "nav-open" : ""}`} aria-label={lang === "np" ? "मुख्य मेनु" : "Main menu"}>
           <div className="nav-links">
             {links.map((l) => (
-              <Link key={l.label} href={l.href} className="nav-link" onClick={close}>
+              <Link
+                key={l.label}
+                href={l.href}
+                className={`nav-link ${l.active ? "is-active" : ""}`}
+                aria-current={l.active ? "page" : undefined}
+                onClick={close}
+              >
                 {l.label}
               </Link>
             ))}

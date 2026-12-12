@@ -1,6 +1,5 @@
 import Link from "next/link";
 import {
-  ArrowLeft,
   ArrowRight,
   CheckCircle2,
   ExternalLink,
@@ -54,20 +53,19 @@ export default function NidRequiredDocsView({ lang }) {
     <div className="detail nid-page">
       <JsonLd data={schema} />
       <div className="container">
-        <div className="nid-breadcrumbs">
-          <Link href={newRegHref} className="back">
-            <ArrowLeft size={17} aria-hidden="true" />
-            <span>{page.backToNewRegLabel}</span>
-          </Link>
-          <Link href={nidHref} className="nid-crumb-secondary">
-            <span>{page.backToNidLabel}</span>
-          </Link>
-        </div>
+        <nav className="forms-breadcrumb" aria-label={lang === "np" ? "ब्रेडक्रम्ब" : "Breadcrumb"}>
+          <Link href={lp(lang, "/")}>{lang === "np" ? "गृहपृष्ठ" : "Home"}</Link>
+          <span aria-hidden="true">/</span>
+          <Link href={nidHref}>{page.backToNidLabel}</Link>
+          <span aria-hidden="true">/</span>
+          <Link href={newRegHref}>{page.backToNewRegLabel}</Link>
+          <span aria-hidden="true">/</span>
+          <span>{page.title}</span>
+        </nav>
 
         <NidSubNav lang={lang} currentPath="/services/national-id/naya-darta/required-documents" />
 
         <header className="nid-hero-head">
-          <p className="nid-eyebrow">{page.eyebrow}</p>
           <h1>{page.title}</h1>
           <p className="nid-subtitle">{page.subtitle}</p>
         </header>

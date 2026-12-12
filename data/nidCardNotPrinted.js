@@ -101,8 +101,8 @@ export const nidCardNotPrintedContent = {
         tableHeaders: ["कुन विवरण सच्याउन / Edit गर्न परेको हो?", "चाहिने सक्कल प्रमाणपत्र / कागजात (Original Document)"],
         editRows: [
           {
-            field: "श्रीमती / श्रीमान्को नाम बिग्रिएको वा सच्याउनुपर्ने भएमा",
-            docs: "श्रीमती (वा श्रीमान्) को सक्कल नागरिकता प्रमाणपत्र र सक्कल विवाह दर्ता प्रमाणपत्र (Marriage Registration Certificate) वा आधिकारिक नाता प्रमाणित।",
+            field: "श्रीमती / श्रीमान्को नाम वा मृत्यु विवरण सच्याउनुपर्ने भएमा",
+            docs: "श्रीमती (वा श्रीमान्) को सक्कल नागरिकता प्रमाणपत्र र सक्कल विवाह दर्ता प्रमाणपत्र (वा नाता प्रमाणित)। श्रीमान् वा श्रीमतीको मृत्यु भइसकेको भए सक्कल मृत्यु दर्ता प्रमाणपत्र (Death Certificate) र विवाह दर्ता अनिवार्य।",
           },
           {
             field: "आफ्नो नाम, थर वा हिज्जे (Spelling) फरक परेमा",
@@ -241,8 +241,8 @@ export const nidCardNotPrintedContent = {
         tableHeaders: ["Detail Being Edited / Corrected", "Required Original Supporting Document"],
         editRows: [
           {
-            field: "Spouse's (Wife's / Husband's) name error",
-            docs: "Spouse's Original Citizenship Certificate + Original Marriage Registration Certificate (विवाह दर्ता) or official relationship verification.",
+            field: "Spouse's (Wife's / Husband's) name or widow/widower status error",
+            docs: "Spouse's Original Citizenship Certificate + Original Marriage Registration Certificate (विवाह दर्ता) or relationship verification. If spouse has passed away, carry Original Death Certificate and Marriage Registration.",
           },
           {
             field: "Applicant's own name or English spelling mismatch",

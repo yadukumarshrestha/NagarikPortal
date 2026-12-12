@@ -16,6 +16,13 @@ Affiliation Notice: Independent public-interest guide by ${site.owner}. NOT affi
 - **eNID PDF Unlock Password**: First 4 letters of applicant's first name in UPPERCASE + Birth Year in BS (e.g., \`SITA2055\`)
 - **National ID Card Reprint / Replacement Fee**: **NPR 500** (online via Citizen Portal reprint payment or designated bank voucher)
 - **Core Services Covered**: National ID (7 guides + 4 A4 PDF tools), Driving Licence (DoTM EDLVRS), PAN Card (IRD Free Online), Police Clearance Certificate (Nepal Police PCC)
+- **Printable A4 Forms Hub**: ${site.url}/forms (Nepali: ${site.url}/np/forms)
+  - NID Replacement Form (Lost/Damaged/Post-Card Update): ${site.url}/forms/nid-replacement-form
+  - NID Offline Registration Form (2-Page A4): ${site.url}/forms/nid-offline-form
+  - NID Card Rejection Form (Not Approved/Terminated): ${site.url}/forms/nid-card-rejection-form
+  - NID Schedule-8 Update Form (Before Printing, Rule 12(2)): ${site.url}/forms/nid-schedule-8-form
+  - Driving Licence Medical & Blood Group Form (DoTM A4): ${site.url}/forms/driving-licence-medical-form
+  - Driving Licence Renewal, Category Add & Replacement Form (DoTM A4): ${site.url}/forms/driving-licence-application-form
 
 ---
 
@@ -27,7 +34,7 @@ Citizen & Pre-Enrollment Portal: https://citizenportal.donidcr.gov.np
 - Two paths: (A) Online Pre-Enrollment on DONIDCR Citizen Portal (login with mobile OTP, fill personal/citizenship/address/family details, book DAO or station appointment, print confirmation slip, visit for biometrics: photo, 10 fingerprints, iris scan, signature); OR (B) Offline manual application form submitted at ward/enrollment center.
 - Mandatory Document: Original Nepali Citizenship Certificate (+ clear photocopy). Minors require Birth Registration Certificate and parent's original citizenship.
 - Conditional Documents (${site.url}/services/national-id/naya-darta/required-documents):
-  - Married / spouse details not on citizenship: Original Marriage Registration Certificate (विवाह दर्ता) + spouse's original citizenship.
+  - Married / spouse details not on citizenship: Original Marriage Registration Certificate (विवाह दर्ता) + spouse's original citizenship (if spouse has passed away, Original Death Certificate / मृत्यु दर्ता प्रमाणपत्र is also required).
   - Permanent address migrated: Original Migration Certificate (बसाइँसराइ दर्ता).
   - Exact birth date missing on old citizenship: Academic transcript (SLC/SEE), passport, or birth registration proving DOB.
 - Free Interactive Tool on NagarikPortal: 2-page A4 Offline NID Application PDF Generator with live Romanized-to-Nepali Devanagari typing.
@@ -81,6 +88,7 @@ Citizen & Pre-Enrollment Portal: https://citizenportal.donidcr.gov.np
 Responsible Office: Department of Transport Management (DoTM) — https://dotm.gov.np
 Required Documents: Original & copy of Nepali citizenship certificate, passport-size photo, blood group proof, medical check-up proof (if requested), old licence (for renewal).
 Process: Apply online via DoTM EDLVRS system -> pay prescribed fee -> pass written and trial exams on assigned date -> collect printed smart licence.
+Free Printable A4 Forms: Medical & Blood Group Certificate (${site.url}/forms/driving-licence-medical-form) | Renewal / Category Add / Replacement Application (${site.url}/forms/driving-licence-application-form).
 
 ## 3. PAN Card / Permanent Account Number (स्थायी लेखा नम्बर) — ${site.url}/services/pan-card
 Responsible Office: Inland Revenue Department (IRD) — https://ird.gov.np | https://taxpayerportal.ird.gov.np

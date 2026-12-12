@@ -107,7 +107,7 @@ function NinDigitBoxes({ value = "", onChange, ariaLabel }) {
   );
 }
 
-export default function NidUpdateBeforePrintForm({ lang }) {
+export default function NidUpdateBeforePrintForm({ lang, formBasePath = "/services/national-id/chhapinu-aghi-ferbadal" }) {
   const [form, setForm] = useState(initialForm);
   const [romanEnabled, setRomanEnabled] = useState(true);
   const [activeRoman, setActiveRoman] = useState(null);
@@ -446,7 +446,7 @@ export default function NidUpdateBeforePrintForm({ lang }) {
                     : `प्रिभ्यू विन्डोभित्र ब्राउजरको Print डायलग ब्लक हुने भएकाले तपाईंको Print-Ready PDF (${printNoteFile}) डाउनलोड गरिएको छ — त्यो खोलेर प्रिन्ट गर्नुहोस्, वा नयाँ ट्याबमा खोली सिधै Print गर्नुहोस्:`}
                 </p>
                 <a
-                  href={lp(lang, "/services/national-id/chhapinu-aghi-ferbadal?autoprint=1#anusuchi-8-form")}
+                  href={lp(lang, `${formBasePath}?autoprint=1#anusuchi-8-form`)}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn btn-primary"

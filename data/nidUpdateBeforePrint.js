@@ -65,8 +65,8 @@ export const nidUpdateBeforePrintContent = {
         tableHeaders: ["कुन विवरण अद्यावधिक / फेरबदल गर्ने हो?", "चाहिने सक्कल कागजात (Original Document)"],
         rows: [
           {
-            field: "विवाह भई श्रीमती / श्रीमान्को नाम थप्ने वा सच्याउने",
-            docs: "श्रीमती/पति को सक्कल नागरिकता प्रमाणपत्र र सक्कल विवाह दर्ता प्रमाणपत्र (Marriage Certificate)।",
+            field: "विवाह भई पति/पत्नीको नाम थप्ने, सच्याउने वा मृत्यु विवरण अद्यावधिक",
+            docs: "श्रीमती/पति को सक्कल नागरिकता प्रमाणपत्र र सक्कल विवाह दर्ता प्रमाणपत्र; श्रीमान् वा श्रीमतीको मृत्यु भएको भए सक्कल मृत्यु दर्ता प्रमाणपत्र (Death Certificate) अनिवार्य।",
           },
           {
             field: "स्थायी ठेगाना अद्यावधिक / परिवर्तन (बसाइँसराइ)",
@@ -166,8 +166,8 @@ export const nidUpdateBeforePrintContent = {
         tableHeaders: ["Detail to Update / Add", "Required Original Supporting Document"],
         rows: [
           {
-            field: "Add or correct Spouse's name after marriage",
-            docs: "Spouse's Original Citizenship Certificate + Original Marriage Registration Certificate (विवाह दर्ता)।",
+            field: "Add, correct Spouse's name, or update deceased spouse status",
+            docs: "Spouse's Original Citizenship Certificate + Original Marriage Registration Certificate (विवाह दर्ता); if spouse has passed away, Original Death Certificate (मृत्यु दर्ता प्रमाणपत्र) is required.",
           },
           {
             field: "Update permanent address (Migration)",

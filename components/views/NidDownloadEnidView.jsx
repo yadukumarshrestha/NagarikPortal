@@ -1,6 +1,5 @@
 import Link from "next/link";
 import {
-  ArrowLeft,
   ArrowRight,
   AlertTriangle,
   CheckCircle2,
@@ -82,31 +81,19 @@ export default function NidDownloadEnidView({ lang }) {
     <div className="detail nid-page">
       <JsonLd data={schema} />
       <div className="container">
-        <Link href={parentHref} className="back">
-          <ArrowLeft size={17} aria-hidden="true" />
-          <span>{data.backLabel}</span>
-        </Link>
+        <nav className="forms-breadcrumb" aria-label={lang === "np" ? "ब्रेडक्रम्ब" : "Breadcrumb"}>
+          <Link href={lp(lang, "/")}>{lang === "np" ? "गृहपृष्ठ" : "Home"}</Link>
+          <span aria-hidden="true">/</span>
+          <Link href={parentHref}>{data.backLabel}</Link>
+          <span aria-hidden="true">/</span>
+          <span>{data.title}</span>
+        </nav>
 
         <NidSubNav lang={lang} currentPath="/services/national-id/download-enid" />
 
         <header className="nid-hero-head">
-          <p className="nid-eyebrow">{data.eyebrow}</p>
           <h1>{data.title}</h1>
           <p className="nid-subtitle">{data.subtitle}</p>
-
-          <ol className="nid-flow" aria-label="eNID Download Process">
-            {data.flowSteps.map((step, idx) => (
-              <li key={step} className="nid-flow-item">
-                <span className="nid-flow-step">
-                  <span className="nid-flow-num tabular-nums">0{idx + 1}</span>
-                  <span>{step}</span>
-                </span>
-                {idx < data.flowSteps.length - 1 && (
-                  <ArrowRight size={15} className="nid-flow-sep" aria-hidden="true" />
-                )}
-              </li>
-            ))}
-          </ol>
         </header>
 
         <div className="nid-online-layout">

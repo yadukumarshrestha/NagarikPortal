@@ -21,9 +21,72 @@ export default function NidHelplineBar({ lang = "np", compact = false }) {
     }
   };
 
+  if (compact) {
+    return (
+      <aside
+        className="nid-helpline-strip no-print"
+        aria-label={
+          isNp
+            ? "राष्ट्रिय परिचयपत्र विभाग टोल फ्री हेल्पलाइन ११४७"
+            : "DONIDCR National ID Toll-Free Helpline 1147"
+        }
+      >
+        <div className="nid-helpline-strip-info">
+          <span className="nid-helpline-strip-badge" aria-hidden="true">
+            <PhoneCall size={15} />
+          </span>
+          <p className="nid-helpline-strip-text">
+            <strong>
+              {isNp ? "DONIDCR हेल्पलाइन:" : "DONIDCR Helpline:"}{" "}
+              <a href="tel:1147" className="nid-helpline-strip-num tabular-nums">
+                1147
+              </a>
+            </strong>
+            <span className="nid-helpline-strip-meta tabular-nums">
+              {isNp
+                ? "निःशुल्क · SMS: ३०००१ · सोम–शुक्र ९:००–१७:००"
+                : "Toll-free · SMS: 30001 · Mon–Fri 9 AM–5 PM"}
+            </span>
+          </p>
+        </div>
+
+        <div className="nid-helpline-strip-actions">
+          <a
+            href="tel:1147"
+            className="nid-strip-call-btn"
+            title={isNp ? "११४७ मा सिधै फोन गर्नुहोस्" : "Direct call to 1147"}
+          >
+            <PhoneCall size={14} aria-hidden="true" />
+            <span>{isNp ? "कल ११४७" : "Call 1147"}</span>
+          </a>
+          <button
+            type="button"
+            onClick={handleCopy}
+            className="nid-strip-copy-btn"
+            aria-label={isNp ? "टोल फ्री नम्बर ११४७ कपी गर्नुहोस्" : "Copy 1147 toll-free number"}
+          >
+            {copied ? (
+              <>
+                <Check size={14} className="text-emerald-600" aria-hidden="true" />
+                <span className="text-emerald-700 font-semibold">
+                  {isNp ? "कपी भयो" : "Copied"}
+                </span>
+              </>
+            ) : (
+              <>
+                <Copy size={14} aria-hidden="true" />
+                <span>{isNp ? "कपी" : "Copy"}</span>
+              </>
+            )}
+          </button>
+        </div>
+      </aside>
+    );
+  }
+
   return (
     <aside
-      className={`nid-helpline-card no-print ${compact ? "is-compact" : ""}`}
+      className="nid-helpline-card no-print"
       aria-label={
         isNp
           ? "राष्ट्रिय परिचयपत्र विभाग टोल फ्री हेल्पलाइन ११४७"

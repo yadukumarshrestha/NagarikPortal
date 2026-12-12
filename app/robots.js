@@ -10,6 +10,7 @@ export default function robots() {
       },
       {
         userAgent: [
+          "Mediapartners-Google",
           "Googlebot",
           "Googlebot-Image",
           "Google-Extended",

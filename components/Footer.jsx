@@ -26,6 +26,11 @@ export default function Footer({ lang }) {
                 <Link href={lp(lang, `/services/${s.slug}`)}>{s.name[lang]}</Link>
               </li>
             ))}
+            <li>
+              <Link href={lp(lang, "/forms")}>
+                {isNp ? "प्रिन्ट गर्न मिल्ने A4 फारामहरू" : "Printable A4 Forms"}
+              </Link>
+            </li>
           </ul>
         </div>
 

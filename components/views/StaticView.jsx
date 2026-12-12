@@ -1,3 +1,4 @@
+import Link from "next/link";
 import { dict, pages } from "@/lib/i18n";
 import { lp, site } from "@/lib/site";
 import ContactForm from "@/components/ContactForm";
@@ -38,6 +39,11 @@ export default function StaticView({ lang, slug }) {
       <div className="detail">
         <JsonLd data={schema} />
         <div className="container">
+          <nav className="forms-breadcrumb" aria-label={lang === "np" ? "ब्रेडक्रम्ब" : "Breadcrumb"}>
+            <Link href={lp(lang, "/")}>{t.nav.home}</Link>
+            <span aria-hidden="true">/</span>
+            <span>{p.title}</span>
+          </nav>
           <h1 className="page-title">{p.title}</h1>
           <p className="detail-lead">{p.lead}</p>
           <div className="contact-grid">
@@ -68,6 +74,11 @@ export default function StaticView({ lang, slug }) {
     <div className="detail">
       <JsonLd data={schema} />
       <div className="container prose">
+        <nav className="forms-breadcrumb" aria-label={lang === "np" ? "ब्रेडक्रम्ब" : "Breadcrumb"}>
+          <Link href={lp(lang, "/")}>{t.nav.home}</Link>
+          <span aria-hidden="true">/</span>
+          <span>{p.title}</span>
+        </nav>
         <h1 className="page-title">{p.title}</h1>
         {p.sections.map((s) => (
           <section key={s.h}>

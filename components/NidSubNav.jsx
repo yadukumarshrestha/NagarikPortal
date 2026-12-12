@@ -5,52 +5,52 @@ import NidHelplineBar from "@/components/NidHelplineBar";
 const NID_LINKS = [
   {
     path: "/services/national-id",
-    np: "परिचयपत्र सेवा मुख्य",
-    en: "NID Hub",
+    np: "परिचयपत्र मुख्य",
+    en: "Overview",
   },
   {
     path: "/services/national-id/naya-darta",
-    np: "१. नयाँ दर्ता",
-    en: "1. New Registration",
+    np: "नयाँ दर्ता",
+    en: "New Registration",
   },
   {
     path: "/services/national-id/naya-darta/required-documents",
     np: "आवश्यक कागजात",
-    en: "Required Documents",
+    en: "Documents",
   },
   {
     path: "/services/national-id/awastha-jach",
-    np: "२. अवस्था जाँच (Status)",
-    en: "2. Check Status",
+    np: "अवस्था जाँच",
+    en: "Check Status",
   },
   {
     path: "/services/national-id/card-line-prakriya",
-    np: "३. कार्ड लिने प्रक्रिया",
-    en: "3. Card Collection",
+    np: "कार्ड सङ्कलन",
+    en: "Collect Card",
   },
   {
     path: "/services/national-id/card-na-chhapiyema",
-    np: "४. कार्ड नछापिएमा",
-    en: "4. Not Printed",
+    np: "नछापिएमा",
+    en: "Not Printed",
   },
   {
     path: "/services/national-id/chhapinu-aghi-ferbadal",
-    np: "५. छापिनुअघि फेरबदल",
-    en: "5. Update Before Print",
+    np: "छापिनुअघि सुधार",
+    en: "Update Pre-Print",
   },
   {
     path: "/services/national-id/card-aayapachhi-ferbadal",
-    np: "६. कार्ड आएपछि फेरबदल",
-    en: "6. After Card / Replace",
+    np: "कार्ड आएपछि सुधार",
+    en: "After Card Update",
   },
   {
     path: "/services/national-id/card-pratilipi",
-    np: "७. हरायो / बिग्रियो / प्रतिलिपि",
-    en: "7. Lost / Damaged Card",
+    np: "हराएमा / प्रतिलिपि",
+    en: "Lost / Replace",
   },
   {
     path: "/services/national-id/download-enid",
-    np: "Download eNID",
+    np: "eNID डाउनलोड",
     en: "Download eNID",
   },
 ];
@@ -80,7 +80,7 @@ export default function NidSubNav({ lang, currentPath, showHelpline = true }) {
         </div>
       </nav>
 
-      {showHelpline && <NidHelplineBar lang={lang} />}
+      {showHelpline && <NidHelplineBar lang={lang} compact />}
     </div>
   );
 }

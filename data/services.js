@@ -93,13 +93,13 @@ export const services = [
       en: [
         "Original Nepali citizenship certificate",
         "Migration certificate (if migrated from district of citizenship)",
-        "Marriage certificate (if updating marital status or spouse name)",
+        "Marriage certificate (and spouse's death certificate if husband or wife has passed away)",
         "Academic certificate or passport (if citizenship shows year only without full DOB)",
       ],
       np: [
         "सक्कल नेपाली नागरिकताको प्रमाणपत्र",
         "बसाइँसराइ दर्ता प्रमाणपत्र (नागरिकता जारी जिल्ला भन्दा बाहिर बसाइँसराइ गरेको भए)",
-        "विवाह दर्ता प्रमाणपत्र (विवाहित र नागरिकतामा पति/पत्नीको नाम नखुलेको भए)",
+        "विवाह दर्ता प्रमाणपत्र (श्रीमान् वा श्रीमतीको मृत्यु भएको भए सक्कल मृत्यु दर्ता प्रमाणपत्रसमेत अनिवार्य)",
         "शैक्षिक प्रमाणपत्र वा राहदानी (नागरिकतामा जन्ममिति पूरा नखुलेको भए)",
       ],
     },
@@ -244,20 +244,8 @@ export const services = [
           np: "नयाँ राष्ट्रिय परिचयपत्र बनाउन आवश्यक कागजात (पूरा सूची)",
         },
         desc: {
-          en: "Mandatory citizenship rules & conditional documents (migration, marriage certificate, DOB proof) for both online & offline applications.",
-          np: "अनलाइन र अफलाइन दुवै दर्ताका लागि अनिवार्य नागरिकता तथा बसाइँसराइ, विवाह दर्ता र जन्ममिति सम्बन्धी सम्पूर्ण कागजात।",
-        },
-      },
-      {
-        href: "/services/national-id/naya-darta",
-        badge: { en: "Online & Offline Forms", np: "अनलाइन र अफलाइन फाराम" },
-        title: {
-          en: "New Registration — 9-Step Pre-Enrollment Guide & Digital Form",
-          np: "नयाँ दर्ता — Pre-Enrollment गाइड र डिजिटल अफलाइन निवेदन फाराम",
-        },
-        desc: {
-          en: "Step-by-step online form walkthrough plus printable digital offline NID application form.",
-          np: "चरणबद्ध अनलाइन फाराम भर्ने तरिका तथा प्रिन्ट गर्न मिल्ने डिजिटल अफलाइन फाराम।",
+          en: "Mandatory citizenship rules & conditional documents (migration, marriage/death certificate, DOB proof) for both online & offline applications.",
+          np: "अनलाइन र अफलाइन दुवै दर्ताका लागि अनिवार्य नागरिकता तथा बसाइँसराइ, विवाह/मृत्यु दर्ता र जन्ममिति सम्बन्धी सम्पूर्ण कागजात।",
         },
       },
       {
@@ -403,6 +391,29 @@ export const services = [
           en: "Online EDLVRS registration, biometrics, written (Likhit), and trial guide for bike/scooter & car.",
           np: "बाइक, स्कुटर वा कारको नयाँ लाइसेन्सका लागि EDLVRS दर्ता, लिखित र ट्रायल प्रक्रिया।",
         },
+        details: {
+          fee: {
+            en: "Application & Exam Fee: Rs. 500 · Card Issuance: Rs. 1,500 (Bike/Scooter A/K) / Rs. 2,000 (Car B)",
+            np: "आवेदन/परीक्षा शुल्क: रु. ५०० · स्मार्ट कार्ड शुल्क: रु. १,५०० (A/K बाइक/स्कुटर) / रु. २,००० (B कार)",
+          },
+          bullets: {
+            en: [
+              "Apply on dotm.gov.np EDLVRS portal and print your biometric appointment slip.",
+              "Bring original Nepali citizenship, blood group card, and medical/vision fitness certificate.",
+              "Pass the 25-question traffic & road rules written test (Likhit) before your practical trial.",
+            ],
+            np: [
+              "dotm.gov.np को EDLVRS पोर्टलमा अनलाइन फाराम भरी बायोमेट्रिक मिति स्लिप प्रिन्ट गर्नुहोस्।",
+              "सक्कल नागरिकता, रक्त समूह प्रमाण र स्वास्थ्य परीक्षण (मेडिकल) प्रमाणपत्र साथमा लैजानुहोस्।",
+              "२५ प्रश्नको लिखित परीक्षा पास गरेपछि तोकिएको मितिमा प्रयोगात्मक ट्रायल परीक्षा दिनुपर्छ।",
+            ],
+          },
+          formHref: "/forms/driving-licence-medical-form",
+          formLabel: {
+            en: "Print Medical & Blood Group Form (A4)",
+            np: "स्वास्थ्य तथा रक्त समूह फाराम (A4) खोल्नुहोस्",
+          },
+        },
       },
       {
         slug: "category-add",
@@ -411,6 +422,29 @@ export const services = [
         summary: {
           en: "Add a new vehicle class (e.g. Car/B on top of Bike/A) to an existing valid licence.",
           np: "पहिले नै भएको लाइसेन्समा अर्को सवारी वर्ग (जस्तै बाइकपछि कार) थप्ने प्रक्रिया।",
+        },
+        details: {
+          fee: {
+            en: "Application Fee: Rs. 500 · Category Add Card Fee upon passing trial",
+            np: "दर्ता/परीक्षा शुल्क: रु. ५०० · ट्रायल पास भएपछि वर्ग अनुसारको कार्ड शुल्क",
+          },
+          bullets: {
+            en: [
+              "Must hold an active, unexpired Nepal smart driving licence (written test is waived for eligible existing category add; direct practical trial applies).",
+              "Submit online category-add request via EDLVRS along with citizenship copy, existing licence, and medical fitness form.",
+              "Attach the printable DoTM application form if requested at your Transport Management Office counter.",
+            ],
+            np: [
+              "हालको स्मार्ट लाइसेन्स बहाल हुनुपर्छ; मान्य लाइसेन्स भएकाले वर्ग थप गर्दा प्रायः लिखित नदिई सिधै ट्रायल दिन पाइन्छ।",
+              "EDLVRS बाट वर्ग थप आवेदन दिई सक्कल नागरिकता, पुरानो लाइसेन्स र मेडिकल प्रमाणपत्र पेश गर्नुहोस्।",
+              "यातायात कार्यालय काउन्टरमा माग भएमा प्रिन्ट गर्न मिल्ने वर्ग थप दरखास्त फाराम संलग्न गर्नुहोस्।",
+            ],
+          },
+          formHref: "/forms/driving-licence-application-form",
+          formLabel: {
+            en: "Print Category Add Application Form (A4)",
+            np: "वर्ग थप निवेदन फाराम (A4) खोल्नुहोस्",
+          },
         },
       },
       {
@@ -421,6 +455,29 @@ export const services = [
           en: "Renew an expired or expiring smart licence, medical check-up, and late fee rules.",
           np: "म्याद सकिएको वा सकिन लागेको लाइसेन्स नवीकरण, स्वास्थ्य जाँच र जरिवाना नियम।",
         },
+        details: {
+          fee: {
+            en: "Renewal Fee: Rs. 1,500 (A/K) / Rs. 2,000 (B) · Penalty starts 3 months after expiry (100% up to 1 yr, +100% per extra year, cancelled after 5 yrs)",
+            np: "नवीकरण शुल्क: रु. १,५०० (A/K) / रु. २,००० (B) · म्याद सकिएको ३ महिनापछि जरिवाना लाग्ने र ५ वर्ष नाघेमा लाइसेन्स स्वतः खारेज हुने",
+          },
+          bullets: {
+            en: [
+              "Smart licences remain valid for 5 years (10 years under updated rules where applicable); renew within 3 months of expiry to avoid penalty.",
+              "Complete eye/medical verification on the Transport Office form and bring your original smart licence + citizenship.",
+              "Keep the revenue payment receipt safely — it serves as your valid temporary permit until the renewed smart card arrives.",
+            ],
+            np: [
+              "लाइसेन्सको म्याद सकिएको ३ महिना (९० दिन) भित्र नवीकरण गरे जरिवाना लाग्दैन।",
+              "कार्यालय वा चिकित्सकबाट आँखा र स्वास्थ्य परीक्षण प्रमाणित गराई सक्कल लाइसेन्स र नागरिकता पेश गर्नुहोस्।",
+              "राजस्व बुझाएको रसिद सुरक्षित राख्नुहोस् — नयाँ स्मार्ट कार्ड नआउञ्जेल त्यही रसिदले काम गर्छ।",
+            ],
+          },
+          formHref: "/forms/driving-licence-application-form",
+          formLabel: {
+            en: "Print Renewal Application Form (A4)",
+            np: "लाइसेन्स नवीकरण फाराम (A4) खोल्नुहोस्",
+          },
+        },
       },
       {
         slug: "retrial-and-status",
@@ -429,6 +486,57 @@ export const services = [
         summary: {
           en: "Re-apply after failing trial, check smart card printing status, or replace a lost licence.",
           np: "ट्रायल फेल भएपछि रि-ट्रायल भर्ने, कार्ड प्रिन्ट अवस्था हेर्ने र प्रतिलिपि लिने तरिका।",
+        },
+        details: {
+          fee: {
+            en: "Re-Trial Fee: Rs. 500 per attempt (within 18 months of passing written test) · Lost Card Duplicate Fee: Rs. 500",
+            np: "रि-ट्रायल शुल्क: रु. ५०० (लिखित पास भएको १८ महिनाभित्र) · प्रतिलिपि शुल्क: रु. ५००",
+          },
+          bullets: {
+            en: [
+              "Written test results stay valid for 18 months with up to 3 practical trial opportunities without re-taking the written exam.",
+              "Track smart card printing progress via official DoTM SMS updates or the EDLVRS status portal.",
+              "For lost or damaged licences, obtain a traffic police recommendation if lost and submit the DoTM duplicate application form.",
+            ],
+            np: [
+              "एकपटक लिखित पास भएपछि १८ महिनाभित्र तोकिएका मौकाहरूमा रु. ५०० शुल्क तिरी रि-ट्रायल दिन सकिन्छ।",
+              "स्मार्ट कार्ड छापिएको छ कि छैन भन्ने EDLVRS पोर्टल वा आधिकारिक SMS बाट जाँच गर्न सकिन्छ।",
+              "लाइसेन्स हराएमा ट्राफिक प्रहरीको सिफारिससहित प्रतिलिपि दरखास्त फाराम बुझाउनुपर्छ।",
+            ],
+          },
+          formHref: "/forms/driving-licence-application-form",
+          formLabel: {
+            en: "Print Duplicate / Replacement Form (A4)",
+            np: "प्रतिलिपि दरखास्त फाराम (A4) खोल्नुहोस्",
+          },
+        },
+      },
+    ],
+    quickGuides: [
+      {
+        href: "/forms/driving-licence-medical-form",
+        icon: "file-check",
+        badge: { en: "Printable A4 Form · Free", np: "प्रिन्ट A4 फाराम · निःशुल्क" },
+        title: {
+          en: "Driving Licence Medical & Blood Group Certificate Form",
+          np: "सवारी चालक स्वास्थ्य परीक्षण तथा रक्त समूह प्रमाणपत्र फाराम",
+        },
+        desc: {
+          en: "Fill applicant details, vehicle category (A/K/B/Heavy), and blood group in Romanized Nepali and print a clean A4 doctor check-up sheet.",
+          np: "आवेदक विवरण, सवारी वर्ग र रक्त समूह रोमन नेपालीमा भरेर सिधै चिकित्सक प्रमाणित A4 फाराम प्रिन्ट गर्नुहोस्।",
+        },
+      },
+      {
+        href: "/forms/driving-licence-application-form",
+        icon: "file-check",
+        badge: { en: "Printable A4 Form · DoTM", np: "प्रिन्ट A4 फाराम · यातायात" },
+        title: {
+          en: "Licence Renewal, Category Add & Lost Replacement Form",
+          np: "लाइसेन्स नवीकरण, वर्ग थप र प्रतिलिपि दरखास्त फाराम",
+        },
+        desc: {
+          en: "Official Transport Management Office application format with EDLVRS token field, document checklist, and office verification box.",
+          np: "यातायात व्यवस्था कार्यालयमा नवीकरण, वर्ग थप र प्रतिलिपिका लागि बुझाउने पूरा A4 निवेदन ढाँचा।",
         },
       },
     ],
@@ -557,6 +665,24 @@ export const services = [
           en: "Step-by-step IRD Taxpayer Portal form for individuals and salaried employees (Rs. 0).",
           np: "व्यक्ति वा जागिरेका लागि आन्तरिक राजस्व विभागको पोर्टलबाट निःशुल्क प्यान दर्ता।",
         },
+        details: {
+          fee: {
+            en: "Government Fee: Rs. 0 (100% Free Online)",
+            np: "सरकारी दस्तुर: रु. ० (पूर्ण रूपमा निःशुल्क)",
+          },
+          bullets: {
+            en: [
+              "Apply via taxpayerportal.ird.gov.np -> PAN Registration -> Application for PAN using mobile OTP.",
+              "Required uploads: clear Nepali citizenship front/back scan and passport-size photograph.",
+              "Once verified by your selected Inland Revenue Office (or online), download your 9-digit PAN card immediately.",
+            ],
+            np: [
+              "taxpayerportal.ird.gov.np मा गई Application for PAN छान्नुहोस् र मोबाइल नम्बरबाट Submission नं. लिनुहोस्।",
+              "नेपाली नागरिकताको अगाडि/पछाडि स्क्यान र हालसालै खिचेको फोटो अपलोड गर्नुहोस्।",
+              "कर कार्यालयबाट रुजु भएपछि ९ अंकको व्यक्तिगत प्यान प्रमाणपत्र पोर्टलबाटै प्रिन्ट गर्न सकिन्छ।",
+            ],
+          },
+        },
       },
       {
         slug: "business-pan",
@@ -565,6 +691,24 @@ export const services = [
         summary: {
           en: "Register a PAN for shops, firms, or companies with business registration & office documents.",
           np: "पसल, फर्म वा कम्पनीका लागि व्यवसाय दर्ता प्रमाणपत्रसहित व्यावसायिक प्यान लिने प्रक्रिया।",
+        },
+        details: {
+          fee: {
+            en: "Government Fee: Rs. 0 (VAT threshold check applies depending on turnover)",
+            np: "दर्ता दस्तुर: रु. ० (कारोबार सीमाअनुसार मूल्य अभिवृद्धि कर VAT नियम लागू हुन सक्छ)",
+          },
+          bullets: {
+            en: [
+              "Register your firm first at the Ward/Municipality, Cottage & Small Industries Office, or Office of the Company Registrar.",
+              "Keep house rent agreement (घर बहाल सम्झौता), map/location sketch, proprietor citizenship, and company stamp ready.",
+              "Submit Business PAN online on Taxpayer Portal and present originals at the assigned IRO office for physical verification.",
+            ],
+            np: [
+              "पहिले वडा/स्थानीय तह, घरेलु वा कम्पनी रजिस्ट्रार कार्यालयबाट व्यवसाय दर्ता प्रमाणपत्र बनाउनुहोस्।",
+              "घर बहाल सम्झौता, व्यवसाय स्थलको नक्सा, सञ्चालकको नागरिकता र संस्थाको छाप तयार राख्नुहोस्।",
+              "करदाता पोर्टलमा व्यावसायिक प्यान आवेदन पेश गरी सम्बन्धित आन्तरिक राजस्व कार्यालयमा सक्कल कागजात रुजु गराउनुहोस्।",
+            ],
+          },
         },
       },
       {
@@ -575,6 +719,24 @@ export const services = [
           en: "Correct name, phone number, business address, or office jurisdiction on IRD portal.",
           np: "प्यानमा नाम, मोबाइल नम्बर, व्यवसायको ठेगाना वा कर कार्यालय सच्याउने प्रक्रिया।",
         },
+        details: {
+          fee: {
+            en: "Government Fee: Rs. 0",
+            np: "संशोधन दस्तुर: रु. ०",
+          },
+          bullets: {
+            en: [
+              "Log in to Taxpayer Portal using your existing PAN number, username, and password (or request credentials at IRO).",
+              "Submit Taxpayer Profile Amendment with updated citizenship, phone number, or business registration amendment.",
+              "Jurisdiction/office transfer requires tax clearance and approval from the existing Inland Revenue Office.",
+            ],
+            np: [
+              "आफ्नो PAN नम्बर र युजरनेम/पासवर्ड प्रयोग गरी करदाता पोर्टलमा लग-इन गर्नुहोस्।",
+              "नाम, ठेगाना, फोन वा व्यवसाय विवरण परिवर्तनको प्रमाण (नागरिकता/नयाँ दर्ता) संलग्न गरी संशोधन अनुरोध पठाउनुहोस्।",
+              "कर कार्यालय सार्नुपर्ने अवस्थामा पुरानो कर कार्यालयबाट कर चुक्ता वा सहमति रुजु गराउनुपर्छ।",
+            ],
+          },
+        },
       },
       {
         slug: "pan-reprint",
@@ -583,6 +745,24 @@ export const services = [
         summary: {
           en: "Look up your existing 9-digit PAN and print a replacement copy of your certificate.",
           np: "हराएको प्यान नम्बर पत्ता लगाउने र प्यान प्रमाणपत्रको प्रतिलिपि प्रिन्ट गर्ने तरिका।",
+        },
+        details: {
+          fee: {
+            en: "Online Lookup & Certificate Print: Free (Rs. 0)",
+            np: "अनलाइन जाँच र प्रमाणपत्र प्रिन्ट: निःशुल्क (रु. ०)",
+          },
+          bullets: {
+            en: [
+              "Never apply for a duplicate Personal PAN — each Nepali citizen can legally hold only one 9-digit PAN.",
+              "Check your existing PAN on ird.gov.np (PAN Search) or recover login credentials at the nearest Inland Revenue Office with original citizenship.",
+              "Log in to Taxpayer Portal to download and colour-print your PAN certificate anytime.",
+            ],
+            np: [
+              "प्यान हराएमा दोस्रो प्यान नम्बर नबनाउनुहोस् — एक व्यक्तिले जीवनभर एउटै मात्र ९ अंकको प्यान राख्न पाउँछ।",
+              "ird.gov.np मा रहेको PAN Search बाट वा सक्कल नागरिकता लिएर नजिकको कर कार्यालयबाट पुरानो प्यान र लग-इन लिन सकिन्छ।",
+              "करदाता पोर्टलमा लग-इन गरेपछि जतिबेला पनि प्यान प्रमाणपत्र डाउनलोड र प्रिन्ट गर्न सकिन्छ।",
+            ],
+          },
         },
       },
     ],
@@ -708,6 +888,24 @@ export const services = [
           en: "Online PCC application with Nepali citizenship and valid passport for foreign employment or study.",
           np: "वैदेशिक रोजगारी, अध्ययन वा भिसाका लागि नागरिकता र राहदानीसहित अनलाइन आवेदन।",
         },
+        details: {
+          fee: {
+            en: "Online Application: Free (Rs. 0) · Only Consular Attestation fee at MOFA if required by destination embassy",
+            np: "अनलाइन पुलिस क्लियरेन्स: निःशुल्क (रु. ०) · दूतावासले मागेमा कन्सुलर विभागको प्रमाणीकरण शुल्क मात्र",
+          },
+          bullets: {
+            en: [
+              "Apply online via nepalpolice.gov.np (OPCR portal) using your personal email and OTP verification.",
+              "Upload front & back scans of citizenship, valid passport bio page, and passport-size photo.",
+              "Once verified, download your QR-signed PCC PDF and submit at Department of Consular Services (Tripureshwor) if MOFA stamp is required.",
+            ],
+            np: [
+              "nepalpolice.gov.np अन्तर्गत अनलाइन पुलिस क्लियरेन्स (OPCR) पोर्टलमा व्यक्तिगत इमेलबाट खाता खोल्नुहोस्।",
+              "नागरिकताको दुवै पाटो, वैध राहदानी (Passport) को फोटो पेज र स्पष्ट पासपोर्ट फोटो अपलोड गर्नुहोस्।",
+              "स्वीकृत भएपछि QR कोडसहितको PDF डाउनलोड गर्नुहोस्; विदेशको दूतावासले मागेमा कन्सुलर विभागबाट छाप लगाउनुहोस्।",
+            ],
+          },
+        },
       },
       {
         slug: "domestic-pcc",
@@ -717,6 +915,24 @@ export const services = [
           en: "Domestic character certificate guide for jobs, licensing, or institutional verification.",
           np: "नेपालभित्र जागिर वा संस्थागत प्रमाणीकरणका लागि चारित्रिक प्रमाणपत्र प्रक्रिया।",
         },
+        details: {
+          fee: {
+            en: "Government Fee: Rs. 0 (Online OPCR Verification)",
+            np: "सरकारी दस्तुर: रु. ० (अनलाइन प्रणालीबाट निःशुल्क)",
+          },
+          bullets: {
+            en: [
+              "Select purpose as domestic/Nepal employment or institutional requirement inside the OPCR portal.",
+              "Nepali citizenship certificate (front and back) plus recent photograph are mandatory; passport is optional for domestic use.",
+              "Processing normally completes within a few working days unless local police verification is requested.",
+            ],
+            np: [
+              "OPCR पोर्टलमा नेपालभित्रको रोजगारी वा संस्थागत प्रयोजन छान्नुहोस्।",
+              "नेपाली नागरिकताको दुवै पाटो र हालसालै खिचेको फोटो अनिवार्य छ; नेपालभित्रका लागि राहदानी नभए पनि हुन्छ।",
+              "प्रहरी अभिलेखमा कैफियत नदेखिए केही कार्यदिनभित्रै अनलाइन प्रमाणपत्र स्वीकृत हुन्छ।",
+            ],
+          },
+        },
       },
       {
         slug: "pcc-status-download",
@@ -725,6 +941,24 @@ export const services = [
         summary: {
           en: "Check criminal record verification progress and download your QR-verified PDF.",
           np: "आवेदनको अवस्था हेर्ने र स्वीकृत भएपछि QR कोडसहितको प्रमाणपत्र डाउनलोड गर्ने विधि।",
+        },
+        details: {
+          fee: {
+            en: "QR Digital Verification & Download: Free (Rs. 0)",
+            np: "QR प्रमाणपत्र डाउनलोड र रुजु: निःशुल्क (रु. ०)",
+          },
+          bullets: {
+            en: [
+              "Log back into your OPCR account anytime with your registered email to check whether status is 'Under Process', 'Verified', or 'Issued'.",
+              "If rejected for blurry documents, re-upload clear non-cropped citizenship/passport photos and resubmit.",
+              "Employers and embassies verify authenticity directly by scanning the QR code printed on your downloaded PDF.",
+            ],
+            np: [
+              "दर्ता गरेको इमेलबाट पोर्टलमा लग-इन गरी आवेदनको अवस्था (Under Process / Issued) हेर्न सकिन्छ।",
+              "कागजात धमिलो भई अस्वीकृत भएमा सोही खाताबाट स्पष्ट र पूरा कागजात पुनः अपलोड गर्नुहोस्।",
+              "डाउनलोड गरिएको PDF मा भएको QR कोड स्क्यान गरेर जुनसुकै निकायले प्रमाणपत्रको सत्यता जाँच गर्न सक्छ।",
+            ],
+          },
         },
       },
     ],
@@ -761,6 +995,14 @@ export function localize(s, lang) {
       href: c.href,
       title: c.title[lang],
       summary: c.summary[lang],
+      details: c.details
+        ? {
+            fee: c.details.fee ? c.details.fee[lang] : "",
+            bullets: c.details.bullets ? c.details.bullets[lang] : [],
+            formHref: c.details.formHref || null,
+            formLabel: c.details.formLabel ? c.details.formLabel[lang] : "",
+          }
+        : null,
     })),
     quickGuides: (s.quickGuides || []).map((g) => ({
       href: g.href,

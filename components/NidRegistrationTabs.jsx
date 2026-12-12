@@ -134,14 +134,10 @@ export default function NidRegistrationTabs({ lang, data }) {
                   <span>{data.portalCard.cta}</span>
                   <ExternalLink size={16} aria-hidden="true" />
                 </a>
-                <button
-                  type="button"
-                  className="btn btn-ghost"
-                  onClick={() => setMode("offline")}
-                >
+                <Link href={lp(lang, "/forms/nid-offline-form")} className="btn btn-ghost">
                   <FileText size={16} aria-hidden="true" />
                   <span>{data.portalCard.secondaryCta}</span>
-                </button>
+                </Link>
               </div>
             </div>
 

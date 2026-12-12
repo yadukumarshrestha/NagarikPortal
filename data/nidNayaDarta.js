@@ -44,6 +44,10 @@ export const nayaDartaContent = {
           "विवाहित, नागरिकतामा पति/पत्नीको नाम उल्लेख छैन",
           "विवाह दर्ता प्रमाणपत्र वा विवाह प्रमाणित/नाता प्रमाणितको सक्कल प्रमाणपत्र",
         ],
+        [
+          "विवाहित, तर श्रीमान् वा श्रीमतीको मृत्यु भएको भए",
+          "सक्कल विवाह दर्ता प्रमाणपत्र र पति/पत्नीको मृत्यु दर्ताको सक्कल प्रमाणपत्र (Death Certificate)",
+        ],
         ["नागरिकतामा जन्ममिति उल्लेख छैन", "जन्ममिति खुल्ने आधिकारिक प्रमाण"],
         ["जन्ममिति पुष्टि गर्नुपर्ने", "जन्मदर्ता, शैक्षिक प्रमाणपत्र, राहदानी वा पेन्सन पट्टा"],
         ["अन्य विवरण पुष्टि गर्नुपर्ने अवस्था", "सम्बन्धित विवरण खुल्ने आधिकारिक कागजात"],
@@ -303,7 +307,7 @@ export const nayaDartaContent = {
       checklistItems: [
         "नेपाली नागरिकताको सक्कल प्रमाणपत्र (विवरण स्पष्ट देखिने र केरमेट नभएको)",
         "स्थायी ठेगाना परिवर्तन भएको भए बसाइँसराइको सक्कल प्रमाणपत्र",
-        "विवाहित भए र नागरिकतामा पति/पत्नीको नाम नभए विवाह दर्ता वा विवाह/नाता प्रमाणितको सक्कल प्रमाणपत्र",
+        "विवाहित भए र नागरिकतामा पति/पत्नीको नाम नभए विवाह दर्ता वा विवाह/नाता प्रमाणितको सक्कल प्रमाणपत्र (श्रीमान् वा श्रीमतीको मृत्यु भएको भए मृत्यु दर्ताको सक्कल प्रमाणपत्रसमेत)",
         "नागरिकतामा जन्ममिति नखुलेको वा पुष्टि गर्नुपर्ने भए जन्मदर्ता, शैक्षिक प्रमाणपत्र, राहदानी वा पेन्सन पट्टा",
         "अनलाइन फारम भरेको भए Application ID / QR Receipt (वा अफलाइन निवेदन फाराम)",
       ],
@@ -318,8 +322,8 @@ export const nayaDartaContent = {
           a: "नागरिकतामा भएको विवरण स्पष्ट देखिने र केरमेट नभएको हुनुपर्छ। विवरण नबुझिने भएमा पहिले सम्बन्धित जिल्ला प्रशासन कार्यालयबाट नागरिकताको प्रतिलिपि बनाउनु उपयुक्त हुन्छ।",
         },
         {
-          q: "विवाहित आवेदकको नागरिकतामा पति वा पत्नीको नाम उल्लेख नभए के कागजात चाहिन्छ?",
-          a: "विवाह दर्ता प्रमाणपत्र वा आधिकारिक विवाह प्रमाणित/नाता प्रमाणितको सक्कल प्रमाणपत्र पेश गर्नुपर्छ।",
+          q: "विवाहित आवेदकको नागरिकतामा पति वा पत्नीको नाम उल्लेख नभए वा पति/पत्नीको मृत्यु भएको भए के कागजात चाहिन्छ?",
+          a: "विवाह दर्ता प्रमाणपत्र वा आधिकारिक विवाह प्रमाणित/नाता प्रमाणितको सक्कल प्रमाणपत्र पेश गर्नुपर्छ। यदि श्रीमान् वा श्रीमतीको मृत्यु भइसकेको भए विवाह दर्तासँगै सक्कल मृत्यु दर्ता प्रमाणपत्र (Death Certificate) पनि अनिवार्य पेश गर्नुपर्छ।",
         },
         {
           q: "नागरिकतामा जन्ममिति उल्लेख नभएको वा जन्ममिति पुष्टि गर्नुपरेमा के लैजाने?",
@@ -375,6 +379,10 @@ export const nayaDartaContent = {
         [
           "Married, and spouse's name is NOT on citizenship",
           "Original Marriage Registration Certificate or official Marriage/Relationship Verification Certificate",
+        ],
+        [
+          "Married, and spouse has passed away",
+          "Original Marriage Registration Certificate and Spouse's Original Death Certificate (मृत्यु दर्ता प्रमाणपत्र)",
         ],
         ["Date of birth is not mentioned on citizenship", "Official document showing date of birth"],
         [
@@ -638,7 +646,7 @@ export const nayaDartaContent = {
       checklistItems: [
         "Original Nepali Citizenship Certificate (clear text, no overwriting or tampering)",
         "Original Migration Certificate (Basai Sarai) if permanent address has changed",
-        "Original Marriage Registration or Marriage/Relationship Verification if married and spouse's name is not on citizenship",
+        "Original Marriage Registration or Marriage/Relationship Verification if married and spouse's name is not on citizenship (plus Spouse's Original Death Certificate if deceased)",
         "Birth Registration, Academic Certificate, Passport, or Pension Patta if date of birth is missing or needs verification",
         "Online Pre-Enrollment Application ID / QR Receipt (or printed Offline Application Form)",
       ],
@@ -653,8 +661,8 @@ export const nayaDartaContent = {
           a: "Your citizenship certificate must be clearly readable with no overwriting. Obtain a clean citizenship copy from the District Administration Office first if details are illegible.",
         },
         {
-          q: "What extra document is needed if I am married and my spouse's name is not on my citizenship?",
-          a: "Carry your original Marriage Registration Certificate or an official Marriage/Relationship Verification Certificate.",
+          q: "What extra document is needed if I am married and my spouse's name is not on citizenship (or spouse has passed away)?",
+          a: "Carry your original Marriage Registration Certificate or official Marriage/Relationship Verification. If your husband or wife has passed away, you must also bring their original Death Certificate.",
         },
         {
           q: "What documents prove date of birth if it is missing on my citizenship certificate?",

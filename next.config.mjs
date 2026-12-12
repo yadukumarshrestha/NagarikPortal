@@ -5,5 +5,24 @@ export default function nextConfig(phase) {
   return {
     output: 'standalone',
     distDir: phase === PHASE_DEVELOPMENT_SERVER ? '.next-dev' : '.next',
+    async headers() {
+      return [
+        {
+          source: '/ads.txt',
+          headers: [
+            { key: 'Content-Type', value: 'text/plain; charset=utf-8' },
+            { key: 'X-Robots-Tag', value: 'all' },
+            { key: 'X-Content-Type-Options', value: 'nosniff' },
+          ],
+        },
+        {
+          source: '/:path*',
+          headers: [
+            { key: 'X-Content-Type-Options', value: 'nosniff' },
+            { key: 'Referrer-Policy', value: 'origin-when-cross-origin' },
+          ],
+        },
+      ];
+    },
   };
 }

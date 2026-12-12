@@ -8,12 +8,14 @@ import { dict } from "@/lib/i18n";
 import { site, lp } from "@/lib/site";
 import { SITE_PUBLISHED_ISO, SITE_MODIFIED_ISO } from "@/lib/seo";
 import { getServices, popularSlugs } from "@/data/services";
+import { getForms } from "@/data/forms";
 import { getSearchTopics, GLOBAL_SEO_TAGS } from "@/data/searchIndex";
 
 export default function HomeView({ lang }) {
   const isNp = lang === "np";
   const t = dict[lang];
   const items = getServices(lang);
+  const formItems = getForms(lang);
   const topics = getSearchTopics(lang);
   const popular = popularSlugs.map((s) => items.find((i) => i.slug === s)).filter(Boolean);
   const homeUrl = site.url + lp(lang, "/");
@@ -97,6 +99,16 @@ export default function HomeView({ lang }) {
             name: s.name,
             url: site.url + lp(lang, `/services/${s.slug}`),
           })),
+          {
+            "@type": "WebPage",
+            name: isNp ? "प्रिन्ट गर्न मिल्ने A4 फारामहरू" : "Printable A4 Forms",
+            url: site.url + lp(lang, "/forms"),
+          },
+          ...formItems.map((f) => ({
+            "@type": "WebPage",
+            name: f.name,
+            url: site.url + lp(lang, `/forms/${f.slug}`),
+          })),
           ...nidTopics.map((item) => ({
             "@type": "WebPage",
             name: item.title,
@@ -128,10 +140,16 @@ export default function HomeView({ lang }) {
               <h2 className="section-title" id="svc-title">{t.services.title}</h2>
               <p className="section-sub">{t.services.sub}</p>
             </div>
-            <Link href={lp(lang, "/sitemap")} className="btn btn-ghost">
-              <span>{isNp ? "सबै गाइड र फाराम सूची" : "Browse Full Directory"}</span>
-              <ArrowRight size={16} aria-hidden="true" />
-            </Link>
+            <div className="home-sec-actions">
+              <Link href={lp(lang, "/forms")} className="btn btn-primary">
+                <span>{isNp ? "A4 फारामहरू (Forms)" : "Printable A4 Forms"}</span>
+                <ArrowRight size={16} aria-hidden="true" />
+              </Link>
+              <Link href={lp(lang, "/sitemap")} className="btn btn-ghost">
+                <span>{isNp ? "सबै गाइड र फाराम सूची" : "Browse Full Directory"}</span>
+                <ArrowRight size={16} aria-hidden="true" />
+              </Link>
+            </div>
           </div>
           <div className="grid">
             {items.map((s) => (
