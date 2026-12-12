@@ -5,9 +5,9 @@ import { getTopicTags } from "@/data/searchIndex";
 export const metadata = pageMetadata({
   lang: "np",
   path: "/services/national-id/naya-darta",
-  title: "राष्ट्रिय परिचयपत्र नयाँ दर्ता: अनलाइन र A4 अफलाइन फारम — NagarikPortal",
+  title: "राष्ट्रिय परिचयपत्र नयाँ दर्ता: अनलाइन र अफलाइन फाराम",
   description:
-    "राष्ट्रिय परिचयपत्र (NID) नयाँ दर्ताका लागि अनलाइन Pre-Enrollment भर्ने ९ चरणको गाइड तथा प्रिन्ट गर्न मिल्ने डिजिटल A4 अफलाइन निवेदन फाराम।",
+    "पहिलो पटक राष्ट्रिय परिचयपत्र दर्ता गर्ने प्रक्रिया: DONIDCR Pre-Enrollment, आवश्यक कागजात, बायोमेट्रिक र प्रिन्ट गर्न मिल्ने A4 फाराम।",
   keywords: [...getTopicTags("nid-new-registration"), ...getTopicTags("nid-offline-form")],
 });
 
