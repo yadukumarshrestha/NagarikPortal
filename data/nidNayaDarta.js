@@ -293,8 +293,8 @@ export const nayaDartaContent = {
       },
     },
     requiredDocsPage: {
-      eyebrow: "राष्ट्रिय परिचयपत्र (NID) · नयाँ दर्ता · आवश्यक कागजात",
-      title: "राष्ट्रिय परिचयपत्र बनाउन आवश्यक कागजात (नयाँ दर्ता)",
+      eyebrow: "राष्ट्रिय परिचयपत्र (NID) · आवश्यक कागजात",
+      title: "राष्ट्रिय परिचयपत्र बनाउन आवश्यक कागजात",
       subtitle:
         "नयाँ राष्ट्रिय परिचयपत्र बनाउँदा अनलाइन Pre-Enrollment र अफलाइन निवेदन फाराम दुवै प्रक्रियाका लागि एउटै आवश्यक कागजात लागू हुन्छ। दर्ता केन्द्र जानुअघि निम्न सक्कल कागजात तयार राख्नुहोस्।",
       backToNidLabel: "राष्ट्रिय परिचयपत्र सेवाहरू",
@@ -632,10 +632,10 @@ export const nayaDartaContent = {
       },
     },
     requiredDocsPage: {
-      eyebrow: "National ID (NID) · New Registration · Required Documents",
-      title: "Required Documents for New National ID Registration in Nepal",
+      eyebrow: "National ID (NID) · Required Documents",
+      title: "National ID Required Documents in Nepal",
       subtitle:
-        "Whether you apply via Online Pre-Enrollment or submit the Offline paper form, the exact same set of original documents is required for biometric verification.",
+        "Check what to bring for National ID registration in Nepal. The original citizenship certificate is mandatory; extra documents depend on your marriage, address and date-of-birth details.",
       backToNidLabel: "National ID Services",
       backToNewRegLabel: "New Registration (Online / Offline Form)",
       dedicatedLinkLabel: "Open Dedicated Documents Page",

@@ -14,7 +14,7 @@ const NID_LINKS = [
     en: "New Registration",
   },
   {
-    path: "/services/national-id/naya-darta/required-documents",
+    path: "/services/national-id/required-documents",
     np: "आवश्यक कागजात",
     en: "Documents",
   },

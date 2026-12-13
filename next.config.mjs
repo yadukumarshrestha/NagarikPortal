@@ -5,6 +5,20 @@ export default function nextConfig(phase) {
   return {
     output: 'standalone',
     distDir: phase === PHASE_DEVELOPMENT_SERVER ? '.next-dev' : '.next',
+    async redirects() {
+      return [
+        {
+          source: '/services/national-id/naya-darta/required-documents',
+          destination: '/services/national-id/required-documents',
+          permanent: true,
+        },
+        {
+          source: '/np/services/national-id/naya-darta/required-documents',
+          destination: '/np/services/national-id/required-documents',
+          permanent: true,
+        },
+      ];
+    },
     async headers() {
       return [
         {

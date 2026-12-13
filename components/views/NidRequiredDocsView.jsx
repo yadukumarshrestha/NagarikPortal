@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import {
   ArrowRight,
   CheckCircle2,
@@ -22,7 +23,8 @@ export default function NidRequiredDocsView({ lang }) {
 
   const nidHref = lp(lang, "/services/national-id");
   const newRegHref = lp(lang, "/services/national-id/naya-darta");
-  const url = site.url + lp(lang, "/services/national-id/naya-darta/required-documents");
+  const url = site.url + lp(lang, "/services/national-id/required-documents");
+  const pageImageUrl = site.url + "/services/national-id/required-documents/opengraph-image";
 
   const schema = {
     "@context": "https://schema.org",
@@ -35,13 +37,13 @@ export default function NidRequiredDocsView({ lang }) {
         breadcrumbId: `${url}#breadcrumb`,
         mainEntityId: `${url}#faq`,
         keywords: getTopicTags("nid-required-docs"),
+        image: pageImageUrl,
       }),
       buildBreadcrumbNode({
         id: `${url}#breadcrumb`,
         items: [
           { name: lang === "np" ? "गृहपृष्ठ" : "Home", url: site.url + lp(lang, "/") },
           { name: page.backToNidLabel, url: site.url + nidHref },
-          { name: page.backToNewRegLabel, url: site.url + newRegHref },
           { name: page.title, url },
         ],
       }),
@@ -63,11 +65,27 @@ export default function NidRequiredDocsView({ lang }) {
           <span>{page.title}</span>
         </nav>
 
-        <NidSubNav lang={lang} currentPath="/services/national-id/naya-darta/required-documents" />
+        <NidSubNav lang={lang} currentPath="/services/national-id/required-documents" />
 
         <header className="nid-hero-head">
           <h1>{page.title}</h1>
           <p className="nid-subtitle">{page.subtitle}</p>
+          <Image
+            src="/services/national-id/required-documents/opengraph-image"
+            alt="National ID required documents in Nepal: citizenship, marriage, migration and date-of-birth proof checklist"
+            width={1200}
+            height={630}
+            priority
+            unoptimized
+            style={{
+              display: "block",
+              width: "100%",
+              height: "auto",
+              borderRadius: "20px",
+              marginTop: "22px",
+              boxShadow: "0 16px 38px rgba(14, 42, 71, 0.12)",
+            }}
+          />
         </header>
 
         {/* Full Mandatory & Conditional Documents Card */}
