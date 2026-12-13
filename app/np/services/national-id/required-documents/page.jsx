@@ -8,7 +8,7 @@ export const metadata = pageMetadata({
   title: "राष्ट्रिय परिचयपत्र बनाउन आवश्यक कागजात (पूरा सूची) — NagarikPortal",
   description:
     "राष्ट्रिय परिचयपत्र दर्ताका लागि चाहिने नागरिकता, विवाह दर्ता, बसाइँसराइ र जन्ममिति प्रमाणका कागजातको सूची हेर्नुहोस्।",
-  image: "/services/national-id/required-documents/opengraph-image",
+  image: "/services/national-id/required-documents/og-image",
   keywords: getTopicTags("nid-required-docs"),
 });
 

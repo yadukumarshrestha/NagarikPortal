@@ -1,18 +1,16 @@
 import { ImageResponse } from "next/og";
 
-export const alt =
-  "National ID required documents in Nepal: citizenship, marriage, migration and date-of-birth proof checklist";
-export const size = { width: 1200, height: 630 };
-export const contentType = "image/png";
+export const runtime = "edge";
 
+const size = { width: 1200, height: 630 };
 const documentCards = [
   { icon: "ID", title: "Citizenship", detail: "Original certificate", tint: "#E8F0FF" },
-  { icon: "MR", title: "Marriage", detail: "If your status requires it", tint: "#FFF0E8" },
+  { icon: "MR", title: "Marriage", detail: "When your details require it", tint: "#FFF0E8" },
   { icon: "MS", title: "Migration", detail: "If your address changed", tint: "#E7F7F3" },
   { icon: "DOB", title: "Date of birth", detail: "If proof is needed", tint: "#FFF7DF" },
 ];
 
-export default function Image() {
+export async function GET() {
   return new ImageResponse(
     (
       <div
@@ -71,10 +69,8 @@ export default function Image() {
           <div style={{ fontSize: 54, lineHeight: 1.08, fontWeight: 800, color: "#0E2A47" }}>
             National ID Required
           </div>
-          <div style={{ display: "flex", alignItems: "center", gap: 14, marginTop: 6 }}>
-            <div style={{ fontSize: 54, lineHeight: 1.08, fontWeight: 800, color: "#0F766E" }}>
-              Documents in Nepal
-            </div>
+          <div style={{ fontSize: 54, lineHeight: 1.08, fontWeight: 800, color: "#0F766E", marginTop: 6 }}>
+            Documents in Nepal
           </div>
           <div style={{ fontSize: 22, color: "#49657B", marginTop: 12 }}>
             Know what to prepare before your registration visit.
@@ -142,6 +138,6 @@ export default function Image() {
         </div>
       </div>
     ),
-    { ...size }
+    size
   );
 }

@@ -24,7 +24,7 @@ export default function NidRequiredDocsView({ lang }) {
   const nidHref = lp(lang, "/services/national-id");
   const newRegHref = lp(lang, "/services/national-id/naya-darta");
   const url = site.url + lp(lang, "/services/national-id/required-documents");
-  const pageImageUrl = site.url + "/services/national-id/required-documents/opengraph-image";
+  const pageImageUrl = site.url + "/services/national-id/required-documents/og-image";
 
   const schema = {
     "@context": "https://schema.org",
@@ -60,8 +60,6 @@ export default function NidRequiredDocsView({ lang }) {
           <span aria-hidden="true">/</span>
           <Link href={nidHref}>{page.backToNidLabel}</Link>
           <span aria-hidden="true">/</span>
-          <Link href={newRegHref}>{page.backToNewRegLabel}</Link>
-          <span aria-hidden="true">/</span>
           <span>{page.title}</span>
         </nav>
 
@@ -71,7 +69,7 @@ export default function NidRequiredDocsView({ lang }) {
           <h1>{page.title}</h1>
           <p className="nid-subtitle">{page.subtitle}</p>
           <Image
-            src="/services/national-id/required-documents/opengraph-image"
+            src="/services/national-id/required-documents/og-image"
             alt="National ID required documents in Nepal: citizenship, marriage, migration and date-of-birth proof checklist"
             width={1200}
             height={630}

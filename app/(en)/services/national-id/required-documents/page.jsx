@@ -8,7 +8,7 @@ export const metadata = pageMetadata({
   title: "National ID Required Documents in Nepal (Checklist)",
   description:
     "Check the documents required for National ID registration in Nepal, including citizenship and extra proof for marriage, migration, and date-of-birth verification.",
-  image: "/services/national-id/required-documents/opengraph-image",
+  image: "/services/national-id/required-documents/og-image",
   keywords: getTopicTags("nid-required-docs"),
 });
 

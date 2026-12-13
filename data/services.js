@@ -237,14 +237,14 @@ export const services = [
     ],
     quickGuides: [
       {
-        href: "/services/national-id/naya-darta/required-documents",
+        href: "/services/national-id/required-documents",
         badge: { en: "Required Documents", np: "आवश्यक कागजात" },
         title: {
-          en: "Required Documents for New National ID Registration",
+          en: "National ID Required Documents in Nepal",
           np: "नयाँ राष्ट्रिय परिचयपत्र बनाउन आवश्यक कागजात (पूरा सूची)",
         },
         desc: {
-          en: "Mandatory citizenship rules & conditional documents (migration, marriage/death certificate, DOB proof) for both online & offline applications.",
+          en: "Checklist of citizenship and conditional marriage, migration and date-of-birth documents for National ID registration in Nepal.",
           np: "अनलाइन र अफलाइन दुवै दर्ताका लागि अनिवार्य नागरिकता तथा बसाइँसराइ, विवाह/मृत्यु दर्ता र जन्ममिति सम्बन्धी सम्पूर्ण कागजात।",
         },
       },
