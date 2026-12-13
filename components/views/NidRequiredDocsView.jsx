@@ -38,6 +38,7 @@ export default function NidRequiredDocsView({ lang }) {
         mainEntityId: `${url}#faq`,
         keywords: getTopicTags("nid-required-docs"),
         image: pageImageUrl,
+        modifiedTime: "2026-12-13T00:00:00.000Z",
       }),
       buildBreadcrumbNode({
         id: `${url}#breadcrumb`,
