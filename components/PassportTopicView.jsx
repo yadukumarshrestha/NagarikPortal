@@ -125,8 +125,9 @@ export default function PassportTopicView({ lang, category }) {
     "inLanguage": np ? "ne-NP" : "en",
     "step": [
       { "@type": "HowToStep", "position": 1, "name": np ? "आधिकारिक पोर्टल खोल्नुहोस्" : "Open the official portal", "text": np ? "राहदानी विभागको वेबसाइटबाट Apply for Passport खोल्नुहोस्।" : "Open Apply for Passport from the Department of Passports website." },
-      ...d.form.map((item, i) => ({ "@type": "HowToStep", "position": i + 2, "name": stepTitle(i), "text": item, "url": `${pageUrl}#passport-step-${i + 1}` })),
-      { "@type": "HowToStep", "position": d.form.length + 2, "name": np ? "दर्ता केन्द्रमा उपस्थित हुनुहोस्" : "Attend the enrolment centre", "text": d.visit.join(" ") }
+      ...commonPortalSteps.map((item, i) => ({ "@type": "HowToStep", "position": i + 2, "name": stepTitle(i), "text": item })),
+      ...d.form.map((item, i) => ({ "@type": "HowToStep", "position": i + commonPortalSteps.length + 2, "name": stepTitle(i + commonPortalSteps.length), "text": item, "url": `${pageUrl}#passport-step-${i + 1}` })),
+      { "@type": "HowToStep", "position": commonPortalSteps.length + d.form.length + 2, "name": np ? "दर्ता केन्द्रमा उपस्थित हुनुहोस्" : "Attend the enrolment centre", "text": d.visit.join(" ") }
     ]
   };
   return (
