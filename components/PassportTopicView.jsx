@@ -89,6 +89,16 @@ export default function PassportTopicView({ lang, category }) {
   const t = labels[lang];
   const list = (items) => <ol>{items.map((item, i) => <li key={i}>{item}</li>)}</ol>;
   const bullets = (items) => <ul>{items.map((item, i) => <li key={i}>{item}</li>)}</ul>;
+  const navItems = [
+    ["applies", t.applies],
+    ["documents", t.docs],
+    ["video", np ? "भिडियो गाइड" : "Video walkthrough"],
+    ["online-steps", t.form],
+    ["enrolment-centre", t.visit],
+    ["fees", t.fees],
+    ["important-notes", t.note],
+  ];
+  const stepTitle = (i) => np ? `चरण ${String(i + 1).padStart(2, "०")}` : `Step ${String(i + 1).padStart(2, "0")}`;
   return (
     <div className="detail">
       <div className="container">
@@ -101,9 +111,13 @@ export default function PassportTopicView({ lang, category }) {
           <p className="detail-office">{np ? "राहदानी आवेदनको विस्तृत नागरिक मार्गदर्शन" : "Detailed citizen guide to passport application"}</p>
           <h1>{category.title}</h1>
           <p className="detail-lead">{category.summary}</p>
-          <section><h2>{t.applies}</h2>{bullets(d.applies)}</section>
-          <section><h2>{t.docs}</h2>{bullets(d.docs)}</section>
-          <section className="passport-video-guide">
+          <div className="passport-guide-toc" aria-label={np ? "छिटो नेभिगेसन" : "Quick navigation"}>
+            <strong>{np ? "यस पृष्ठमा" : "On this page"}</strong>
+            <nav>{navItems.map(([id, label]) => <a key={id} href={`#${id}`}>{label}</a>)}</nav>
+          </div>
+          <section id="applies"><h2>{t.applies}</h2>{bullets(d.applies)}</section>
+          <section id="documents"><h2>{t.docs}</h2>{bullets(d.docs)}</section>
+          <section className="passport-video-guide" id="video">
             <h2>{np ? "भिडियोबाट फाराम भर्ने तरिका सिक्नुहोस्" : "Watch the application walkthrough"}</h2>
             <p>{np ? "तलको भिडियोले अनलाइन Pre-enrollment, व्यक्तिगत विवरण, कागजात Upload, Appointment र Submit गर्ने प्रक्रिया देखाउँछ। भिडियोमा देखिएका पुराना विकल्प Live Portal भन्दा फरक भए हालको Portal लाई प्राथमिकता दिनुहोस्।" : "This walkthrough covers online pre-enrollment, personal details, document uploads, appointment booking and submission. If an older video differs from the live portal, follow the current portal."}</p>
             <div className="video-embed" style={{ position: "relative", paddingBottom: "56.25%", height: 0, overflow: "hidden", borderRadius: "14px" }}>
@@ -112,9 +126,9 @@ export default function PassportTopicView({ lang, category }) {
             <p><a href="https://www.youtube.com/watch?v=tqN83o9CaKQ" target="_blank" rel="noopener noreferrer">{np ? "अर्को २०२६ को चरणबद्ध भिडियो हेर्नुहोस्" : "Watch another 2026 step-by-step tutorial"} <ExternalLink size={14} /></a></p>
             <p><a href="https://youtu.be/lM2eb1rq1lY" target="_blank" rel="noopener noreferrer">{np ? "जिल्ला प्रशासन कार्यालयले सिफारिस गरेको पुरानो फाराम भर्ने भिडियो" : "Older form-filling video linked by a District Administration Office"} <ExternalLink size={14} /></a></p>
           </section>
-                    <section><h2>{t.form}</h2>
+                    <section id="online-steps"><h2>{t.form}</h2>
             <p>{np ? "आधिकारिक Pre-enrollment पोर्टलमा गएर तलका चरण पालना गर्नुहोस्। स्क्रिनमा देखिएका field/विकल्प समयअनुसार बदलिन सक्छन्; पोर्टलले मागेको विवरणलाई प्राथमिकता दिनुहोस्।" : "Open the official pre-enrollment portal and follow these steps. Field labels and available choices can change; follow the live portal where it differs."}</p>
-            {list(d.form)}
+            <div className="passport-step-list">{d.form.map((item, i) => <article className="passport-step-card" id={`passport-step-${i + 1}`} key={i}><span className="passport-step-number">{stepTitle(i)}</span><p>{item}</p></article>)}</div>
             <h3>{np ? "फारामका मुख्य विवरण कसरी लेख्ने?" : "How to fill the main personal-detail fields"}</h3>
             {bullets(np ? [
               "Given Name: नागरिकता/नाबालक परिचयपत्रमा भएको नाममध्ये थरबाहेकको पहिलो र बीचका नाम लेख्नुहोस्। Mr./Ms./Dr. जस्ता उपाधि वा विशेष चिन्ह नराख्नुहोस्।",
@@ -144,8 +158,8 @@ export default function PassportTopicView({ lang, category }) {
               "Father’s Full Name / Mother’s Full Name: Enter both parents’ full names as shown on your citizenship certificate."
             ])}
           </section>
-          <section><h2>{t.visit}</h2>{list(d.visit)}</section>
-          <section><h2>{t.fees}</h2>
+          <section id="enrolment-centre"><h2>{t.visit}</h2>{list(d.visit)}</section>
+          <section id="fees"><h2>{t.fees}</h2>
             <p>{np ? "तलका दर राहदानी विभागको प्रकाशित शुल्क तालिकाअनुसार हुन्। उमेरको गणना र सेवा प्रकार आवेदनको दिनको आधिकारिक नियमअनुसार पुष्टि गर्नुहोस्।" : "The following amounts are from the Department’s published fee table. Confirm age category and service type under the rules in force on the application date."}</p>
             <div className="table-wrap"><table><thead><tr><th>{t.pages}</th><th>{t.p34}</th><th>{t.p66}</th></tr></thead><tbody>
               <tr><td>{t.normal} ({t.age10})</td><td>NPR 12,000</td><td>NPR 20,000</td></tr>
@@ -155,7 +169,7 @@ export default function PassportTopicView({ lang, category }) {
               <tr><td>{t.error}</td><td>{np ? "निःशुल्क" : "Free"}</td><td>{np ? "निःशुल्क" : "Free"}</td></tr>
             </tbody></table></div>
           </section>
-          <section><h2>{t.note}</h2>
+          <section id="important-notes"><h2>{t.note}</h2>
             <h3>{t.contact}</h3><p>{t.contactText}</p><p>{t.urgency}</p>
             <h3>{t.upload}</h3><p>{t.uploadText}</p>
             <h3>{t.timeline}</h3><p>{t.timelineText}</p>
