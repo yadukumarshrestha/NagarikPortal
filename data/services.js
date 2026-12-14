@@ -1108,8 +1108,8 @@ export const services = [
         summary: { en: "A correction guide, not a fifth application type in current online instructions. Request correction before the photo/form is approved.", np: "यो हालको अनलाइन निर्देशनमा छुट्टै पाँचौँ आवेदन प्रकार होइन। फोटो/फाराम स्वीकृत हुनुअघि दर्ता केन्द्रमा सच्याउन अनुरोध गर्नुहोस्।" },
         details: {
           bullets: {
-            en: ["If an error is found after submission, request correction at the enrollment centre before the photo is taken and the form is approved.", "For an issuing-office error, select the same application option used for the incorrect passport and follow the official-error procedure.", "If an error is noticed after submission, ask the enrollment office about correction before the photograph/form approval."],
-            np: ["Submit पछि गल्ती भेटिए फोटो खिच्ने र फाराम स्वीकृत गर्ने चरणअघि दर्ता केन्द्रमा सच्याउन अनुरोध गर्नुहोस्।", "जारी गर्ने कार्यालयको गल्ती भए पहिले गलत राहदानी बनाउँदा प्रयोग भएको उही आवेदन विकल्प र Official Error प्रक्रिया अपनाउनुहोस्।", "Submit पछि गल्ती भेटिए फोटो/फाराम स्वीकृत हुनुअघि दर्ता केन्द्रमा सच्याउनेबारे अनुरोध गर्नुहोस्।"],
+            en: ["If an error is found after submission, request correction at the enrollment centre before the photo is taken and the form is approved.", "For an issuing-office error, select the same application option used for the incorrect passport and follow the official-error procedure.", "If an error is noticed after submission, request correction at the enrolment office before the photograph is taken and the form is approved."],
+            np: ["Submit पछि गल्ती भेटिए फोटो खिच्ने र फाराम स्वीकृत गर्ने चरणअघि दर्ता केन्द्रमा सच्याउन अनुरोध गर्नुहोस्।", "जारी गर्ने कार्यालयको गल्ती भए पहिले गलत राहदानी बनाउँदा प्रयोग भएको उही आवेदन विकल्प र Official Error प्रक्रिया अपनाउनुहोस्।", "Submit पछि गल्ती भेटिए फोटो खिच्ने र फाराम स्वीकृत गर्ने चरणअघि दर्ता केन्द्रमा सच्याउन अनुरोध गर्नुहोस्।"],
           },
         },
       },
