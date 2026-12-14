@@ -4571,3 +4571,16 @@ img { max-width: 100%; display: block; }
 
 
 
+
+
+/* Passport topic guide: quick navigation and numbered application steps */
+.passport-guide-toc{position:sticky;top:76px;z-index:5;margin:22px 0 28px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;background:var(--surface,#fff);box-shadow:0 8px 24px rgba(15,23,42,.06)}
+.passport-guide-toc>strong{display:block;margin-bottom:9px;color:var(--navy);font-size:13px}
+.passport-guide-toc nav{display:flex;flex-wrap:wrap;gap:8px}
+.passport-guide-toc a{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;padding:6px 11px;color:var(--ink);font-size:12.5px;text-decoration:none}
+.passport-guide-toc a:hover{border-color:var(--crimson);color:var(--crimson)}
+.passport-step-list{display:grid;gap:12px;margin:18px 0 24px}
+.passport-step-card{display:grid;grid-template-columns:92px minmax(0,1fr);align-items:start;gap:14px;padding:16px 18px;border:1px solid var(--line);border-radius:12px;background:var(--surface,#fff)}
+.passport-step-card p{margin:0;line-height:1.7}
+.passport-step-number{display:inline-flex;width:fit-content;padding:5px 9px;border-radius:7px;background:rgba(15,118,110,.09);color:var(--navy);font-size:12px;font-weight:750}
+@media(max-width:640px){.passport-guide-toc{top:58px;padding:12px}.passport-guide-toc nav{gap:6px}.passport-guide-toc a{font-size:11.5px;padding:6px 9px}.passport-step-card{grid-template-columns:minmax(0,1fr);gap:8px;padding:14px}}
