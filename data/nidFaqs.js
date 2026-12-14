@@ -471,4 +471,26 @@ export const serviceFaqs = {
       },
     ],
   },
+
+  passport: {
+    en: [
+      { q: "Where should I apply for a Nepali e-Passport inside Nepal?", a: "For regular service, apply at the District Administration Office or Area Administration Office from where your citizenship certificate or Minor Identity Card was issued. For urgent service, the Department of Passports in Tripureshwor, Kathmandu offers expedited service. DAO/AAO offices do not offer fast-track service." },
+      { q: "Is the National Identity Number mandatory for an e-Passport?", a: "A National Identity Number is mandatory for applicants aged 16 or above who apply in Nepal. It is not mandatory for applicants under 16 or applicants applying through Nepali missions abroad." },
+      { q: "Which option should I choose if I previously had a handwritten passport?", a: "Choose First Issuance – New if you previously held only a handwritten passport. Choose Renewal if you previously held an MRP or e-Passport and do not need to change the details." },
+      { q: "Do I need a police report or newspaper notice if my passport is lost?", a: "The Department of Passports FAQ says a newspaper notice or police report is not required solely to apply for a replacement passport after loss or theft. Follow the Lost/Stolen replacement option and the current portal instructions." },
+      { q: "Can I correct a mistake after submitting the online form?", a: "You cannot edit the submitted form yourself. Contact the enrollment office and request correction when you attend. The Department says corrections can be requested before the photograph/form is approved; after approval, correction is not available through the same form." },
+      { q: "How long does it take to receive an e-Passport?", a: "The Department says regular applications through DAO/AAO typically take about 10–30 days, depending on distance and transport. The Department’s expedited service is typically issued within two working days after enrollment. Actual timing can vary." },
+      { q: "Does a 66-page passport increase the chance of getting a visa?", a: "No. The Department says 34-page and 66-page passports have the same validity; the 66-page booklet simply provides more pages for frequent travel." },
+    ],
+    np: [
+      { q: "नेपालभित्र e-Passport बनाउन कहाँ आवेदन दिने?", a: "नियमित सेवाका लागि नागरिकता वा नाबालक परिचयपत्र जारी भएको जिल्ला/इलाका प्रशासन कार्यालयमा आवेदन दिनुपर्छ। तत्काल सेवा चाहिने भए राहदानी विभाग, त्रिपुरेश्वर, काठमाडौंमा द्रुत सेवाका लागि आवेदन दिन सकिन्छ। जिल्ला/इलाका प्रशासन कार्यालयमा द्रुत सेवा उपलब्ध हुँदैन।" },
+      { q: "e-Passport बनाउन राष्ट्रिय परिचय नम्बर (NIN) अनिवार्य छ?", a: "नेपालभित्र आवेदन दिने १६ वर्ष वा सोभन्दा माथिका आवेदकका लागि NIN अनिवार्य छ। १६ वर्षमुनिका नाबालक र विदेशस्थित नेपाली नियोगबाट आवेदन दिनेमा NIN अनिवार्य छैन।" },
+      { q: "पहिले हस्तलिखित राहदानी लिएको भए कुन विकल्प छान्ने?", a: "पहिले हस्तलिखित राहदानी मात्र लिएको भए First Issuance – New छान्नुहोस्। पहिले MRP वा e-Passport लिइसकेको र विवरण परिवर्तन गर्नुपर्ने नभए Renewal छान्नुहोस्।" },
+      { q: "राहदानी हराउँदा प्रहरी रिपोर्ट वा पत्रिकामा सूचना चाहिन्छ?", a: "राहदानी विभागको FAQ अनुसार हराएको वा चोरी भएको राहदानीको प्रतिस्थापन आवेदन दिन मात्र पत्रिकामा सूचना वा प्रहरी रिपोर्ट अनिवार्य छैन। Lost/Stolen विकल्प छानी हालको पोर्टल निर्देशन पालना गर्नुहोस्।" },
+      { q: "अनलाइन फाराम Submit गरेपछि गल्ती सच्याउन मिल्छ?", a: "Submit गरेपछि आवेदकले आफैं फाराम Edit गर्न पाउँदैन। दर्ता केन्द्रमा उपस्थित हुँदा फोटो/फाराम स्वीकृत हुनुअघि सच्याउन अनुरोध गर्न सकिन्छ। स्वीकृत भएपछि सोही फारामबाट सच्याउन मिल्दैन।" },
+      { q: "राहदानी आउन कति समय लाग्छ?", a: "विभागका अनुसार जिल्ला/इलाका प्रशासन कार्यालयको नियमित सेवामा सामान्यतया १० देखि ३० दिन लाग्न सक्छ। त्रिपुरेश्वरस्थित विभागको द्रुत सेवामा दर्तापछि सामान्यतया दुई कार्यदिन लाग्छ। वास्तविक समय फरक पर्न सक्छ।" },
+      { q: "६६ पृष्ठको राहदानी लिए भिसा लाग्ने सम्भावना बढी हुन्छ?", a: "हुँदैन। विभागका अनुसार ३४ र ६६ पृष्ठ दुवै राहदानीको वैधता समान हुन्छ। ६६ पृष्ठको पुस्तिकामा धेरै यात्रा गर्नेका लागि थप पृष्ठ मात्र उपलब्ध हुन्छ।" },
+    ],
+  },
+
 };
