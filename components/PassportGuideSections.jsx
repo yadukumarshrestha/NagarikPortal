@@ -6,6 +6,8 @@ const official = {
     ["Required documents / where to apply", "https://nepalpassport.gov.np/en/process/process-20"],
     ["Passport revenue / fees", "https://nepalpassport.gov.np/en/process/process-25"],
     ["Frequently asked questions", "https://nepalpassport.gov.np/en/process/process-26"],
+    ["Passport photo guidance", "https://nepalpassport.gov.np/en/process/what-kind-of-photo-is-required-for-the-passport"],
+    ["National Identity Number requirement", "https://nepalpassport.gov.np/en/process/is-national-identity-card-mandatory-for-passport"],
   ],
   np: [
     ["राहदानी विभाग", "https://nepalpassport.gov.np/"],
@@ -14,6 +16,8 @@ const official = {
     ["नेपालभित्र आवेदन र आवश्यक कागजात", "https://nepalpassport.gov.np/process/-1"],
     ["राहदानी दस्तुर", "https://nepalpassport.gov.np/process/-41"],
     ["आधिकारिक FAQ", "https://nepalpassport.gov.np/process/-27"],
+    ["राहदानीको फोटो सम्बन्धी निर्देशन", "https://nepalpassport.gov.np/process/process-47"],
+    ["राष्ट्रिय परिचय नम्बर (NIN) सम्बन्धी निर्देशन", "https://nepalpassport.gov.np/process/process-46"],
   ],
 };
 
@@ -29,7 +33,7 @@ export default function PassportGuideSections({ lang }) {
           <li>{np ? "द्रुत सेवा: तत्काल आवश्यक भए राहदानी विभाग, त्रिपुरेश्वर, काठमाडौंमा आवेदन दिन सकिन्छ। DAO/AAO र विदेशस्थित नेपाली नियोगमा द्रुत सेवा उपलब्ध हुँदैन।" : "Expedited service: apply directly at the Department of Passports in Tripureshwor, Kathmandu. DAOs/AAOs and Nepali missions abroad do not offer fast-track service."}</li>
           <li>{np ? "विदेशमा रहेका नेपालीले सम्बन्धित नेपाली दूतावास/नियोगको निर्देशनअनुसार आवेदन दिनुपर्छ।" : "Nepali citizens abroad should follow the instructions of the relevant Nepali embassy or mission."}</li>
         </ul>
-        <p className="notice">{np ? "विभागका अनुसार नियमित सेवामा सामान्यतया १०–३० दिन र विभागको द्रुत सेवामा दर्तापछि सामान्यतया दुई कार्यदिन लाग्न सक्छ। यो अनुमानित अवधि हो; वास्तविक समय फरक हुन सक्छ।" : "The Department indicates around 10–30 days for regular DAO/AAO service and typically two working days after enrollment for its expedited service. These are estimates and may vary."}</p>
+        <p className="notice">{np ? "विभागका आधिकारिक पृष्ठहरूमा नियमित सेवाको अवधि १०–३० दिन र FAQ मा १५–४५ दिन उल्लेख भएकाले निश्चित मिति ग्यारेन्टी गर्न मिल्दैन। द्रुत सेवाका लागि विभागले सामान्यतया दर्तापछि दुई कार्यदिन उल्लेख गरेको छ।" : "The Department’s official pages differ on regular-service timing: one says 10–30 days and its FAQ says 15–45 days. Do not treat either as a guaranteed date. The Department states around two working days after enrollment for expedited service."}</p>
       </section>
 
       <section className="panel">
@@ -60,14 +64,14 @@ export default function PassportGuideSections({ lang }) {
         <ol>
           <li>{np ? "आधिकारिक e-Passport Pre-enrollment Portal खोल्नुहोस्।" : "Open the official e-Passport Pre-enrollment Portal."}</li>
           <li>{np ? "निर्देशन पढेर नयाँ आवेदन सुरु गर्नुहोस्।" : "Read the instructions and start a new application."}</li>
-          <li>{np ? "First Issuance, Renewal, Lost/Stolen, Damaged वा Modification मध्ये सही विकल्प छान्नुहोस्।" : "Choose the correct option: First Issuance, Renewal, Lost/Stolen, Damaged or Modification."}</li>
+          <li>{np ? "First Issuance, Renewal, Lost/Stolen वा Damaged मध्ये सही विकल्प छान्नुहोस्।" : "Choose the correct option: First Issuance, Renewal, Lost/Stolen or Damaged."}</li>
           <li>{np ? "३४ वा ६६ पृष्ठ छानी आवेदन गर्ने स्थान र Appointment मिति/समय छान्नुहोस्।" : "Choose 34 or 66 pages, then select the application location and appointment date/time."}</li>
           <li>{np ? "व्यक्तिगत, पारिवारिक, नागरिकता/NIN र राहदानीसम्बन्धी विवरण कागजातसँग मिलाएर भर्नुहोस्।" : "Enter personal, family, citizenship/NIN and passport details exactly as shown on your documents."}</li>
           <li>{np ? "मागिएका कागजात स्पष्ट स्क्यान गरी पोर्टलले स्वीकार गर्ने ढाँचा र आकारमा अपलोड गर्नुहोस्।" : "Upload clear scans in the file format and size accepted by the portal."}</li>
           <li>{np ? "सबै विवरण फेरि जाँचेर Save/Submit गर्नुहोस्।" : "Review all details carefully and Save/Submit the form."}</li>
           <li>{np ? "डाउनलोड भएको पूरा PDF सुरक्षित राख्नुहोस् र तोकिएको समयमा दर्ता केन्द्र जानुहोस्।" : "Save the complete downloaded PDF and attend the enrollment centre at the booked time."}</li>
         </ol>
-        <p className="notice">{np ? "फाइल आकारबारे विभागका वेबपृष्ठमा ३०० KB र १ MB दुवै सीमा उल्लेख भएका छन्। त्यसैले फाराममा अहिले देखाइएको वास्तविक Upload Limit नै पालना गर्नुहोस्।" : "The Department’s web pages currently show both 300 KB and 1 MB limits in different instructions. Follow the actual upload limit displayed by the live application form."}</p>
+        <p className="notice">{np ? "विभागको हाल उपलब्ध आवेदन निर्देशनमा स्क्यान फाइल ३०० KB वा सोभन्दा कम र JPEG/PNG ढाँचामा हुनुपर्ने उल्लेख छ। Submit अघि Live Portal मा देखिएको सीमा पुनः जाँच गर्नुहोस्।" : "The Department’s current application instructions specify scanned files of 300 KB or less in JPEG/PNG format. Recheck the live portal’s displayed limit before submission."}</p>
       </section>
 
       <section className="panel">
@@ -94,7 +98,7 @@ export default function PassportGuideSections({ lang }) {
             </tbody>
           </table>
         </div>
-        <p className="notice">{np ? "द्रुत सेवाको थप शुल्कबारे विभागका फरक निर्देशन पृष्ठमा विवरण फरक देखिएकाले यहाँ छुट्टै कुल रकम गणना गरिएको छैन। भुक्तानी स्क्रिनमा देखिएको हालको रकम र विभागको ताजा सूचना नै अन्तिम मान्नुहोस्।" : "Different Department instruction pages describe expedited-service surcharges differently, so no extra amount is calculated here. Treat the current payment screen and latest Department notice as authoritative."}</p>
+        <p className="notice">{np ? "द्रुत सेवाको थप दस्तुरबारे विभागको नेपाली र अंग्रेजी पृष्ठमा ६६ पृष्ठको राहदानीका लागि फरक रकम उल्लेख छ। कुल रकम यहाँ अनुमान गरिएको छैन; भुक्तानीअघि विभागको हालको सूचना र आधिकारिक भुक्तानी स्क्रिन जाँच गर्नुहोस्।" : "The Department’s Nepali and English pages show different 66-page expedited surcharges. No total is calculated here; verify the latest Department notice and official payment screen before paying."}</p>
       </section>
 
       <section className="panel">
@@ -105,7 +109,7 @@ export default function PassportGuideSections({ lang }) {
           <li>{np ? "फोटो, औंठाछाप तथा आवश्यक जैविक विवरण संकलन गरिन्छ।" : "The photograph, fingerprints and required biometric details are captured."}</li>
           <li>{np ? "फाराममा भएको नाम, जन्ममिति र अन्य विवरण अन्तिम पटक जाँच गरी स्वीकृति दिनुहोस्।" : "Review the name, date of birth and all other details one final time before approving/signing the form."}</li>
         </ol>
-        <p>{np ? "राहदानीका लागि छुट्टै फोटो सामान्यतया आवश्यक पर्दैन; दर्ता केन्द्रमै फोटो खिचिन्छ।" : "A separate passport-size photo is generally not required; the photograph is taken at the enrollment centre."}</p>
+        <p>{np ? "सामान्यतया फोटो Enrollment Center मै खिचिन्छ। तर फोटो खिच्दा शान्त बस्न नसक्ने पाँच वर्षमुनिका बालबालिका तथा नवजात शिशुका लागि ३५ × ४५ मि.मी. को सेतो पृष्ठभूमि भएको फोटो ल्याउनुपर्ने विभागको निर्देशन छ।" : "The photograph is normally captured at the Enrollment Center. Newborns and children under five who cannot sit calmly for the photo must bring a 35 × 45 mm photograph with a plain white background."}</p>
       </section>
 
       <section className="panel">
@@ -113,7 +117,7 @@ export default function PassportGuideSections({ lang }) {
         <ul>
           <li>{np ? "Submit गरेपछि आवेदकले आफैं अनलाइन विवरण परिवर्तन गर्न पाउँदैन; दर्ता केन्द्रमा समयमै अनुरोध गर्नुहोस्।" : "After submission, applicants cannot edit the form themselves online; request correction at the enrollment centre promptly."}</li>
           <li>{np ? "फोटो/फाराम स्वीकृत हुनुअघि विवरण पुनः जाँच गर्नुहोस्। स्वीकृत भएपछि गल्ती सच्याउन नयाँ प्रक्रिया लाग्न सक्छ।" : "Review details before photo/form approval. Once approved, correcting an error may require a new application."}</li>
-          <li>{np ? "विभागको FAQ अनुसार हराएको राहदानीको प्रतिस्थापन आवेदनका लागि मात्र पत्रिकामा सूचना वा प्रहरी रिपोर्ट अनिवार्य छैन।" : "The Department FAQ says a newspaper notice or police report is not required solely to apply for a replacement after loss."}</li>
+          <li>{np ? "हराएको/चोरी भएको राहदानीबारे नजिकको आवेदन केन्द्रमा तुरुन्त सम्पर्क गरी रद्द गराउने प्रक्रिया अपनाउनुहोस्।" : "If a passport is lost or stolen, contact the nearest application centre promptly to report it and request cancellation."}</li>
           <li>{np ? "नयाँ राहदानी जारी भएपछि भेटिएको पुरानो हराएको राहदानी प्रयोग नगर्नुहोस्।" : "Do not use an old lost passport if it is found after a replacement has been issued."}</li>
           <li>{np ? "राहदानी जारी भइसकेपछि त्यसमा भएको विवरण सच्याउन सोही राहदानीमा सम्पादन हुँदैन; विभागको निर्देशनअनुसार नयाँ आवेदन प्रक्रिया आवश्यक पर्न सक्छ।" : "An already-issued passport cannot simply be edited; the Department says a new passport application may be required to correct issued details."}</li>
         </ul>
