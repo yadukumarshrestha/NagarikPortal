@@ -540,6 +540,33 @@ const TOPICS = [
       "प्रयोग गर्न नमिल्ने",
     ],
   },
+
+  {
+    id: "passport",
+    href: "/services/passport",
+    emoji: "🛂",
+    badge: { en: "Department of Passports", np: "राहदानी विभाग" },
+    title: {
+      en: "Nepal e-Passport — Online Application, Documents, Fees & Renewal",
+      np: "नेपाल e-Passport — अनलाइन आवेदन, आवश्यक कागजात, शुल्क र नवीकरण",
+    },
+    desc: {
+      en: "Complete Nepali e-Passport guide: first issuance, renewal, lost or damaged replacement, data correction, NIN, documents, appointment and passport fees.",
+      np: "पहिलो राहदानी, नवीकरण, हराएको वा बिग्रिएको राहदानी, विवरण सच्याउने, NIN, आवश्यक कागजात, Appointment र शुल्कसम्बन्धी सम्पूर्ण जानकारी।",
+    },
+    tags: [
+      "passport", "e passport", "e-passport", "nepal passport", "passport nepal",
+      "passport apply", "passport online apply", "passport pre enrollment", "passport appointment",
+      "passport renewal", "passport lost", "passport stolen", "passport damaged",
+      "passport replacement", "passport data correction", "passport fee", "34 pages", "66 pages",
+      "राहदानी", "पासपोर्ट", "ई पासपोर्ट", "विद्युतीय राहदानी", "राहदानी कसरी बनाउने",
+      "राहदानी अनलाइन फाराम", "राहदानी नवीकरण", "राहदानी हरायो", "राहदानी बिग्रियो",
+      "राहदानी बनाउन के के चाहिन्छ", "राहदानी शुल्क कति", "राहदानी मिति कसरी लिने",
+      "राहदानीको अवस्था", "passport kasari banaune", "passport form kasari bharne",
+      "passport banauna k k chaincha", "passport renew nepal", "passport harayo ke garne",
+    ],
+  },
+
   {
     id: "driving-licence",
     href: "/services/driving-licence",
