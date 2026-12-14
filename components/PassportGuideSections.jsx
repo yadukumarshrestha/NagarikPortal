@@ -1,0 +1,133 @@
+import Link from "next/link";
+
+const official = {
+  en: [
+    ["Department of Passports", "https://nepalpassport.gov.np/"],
+    ["e-Passport Pre-enrollment Portal", "https://emrtds.nepalpassport.gov.np/"],
+    ["Application procedure", "https://nepalpassport.gov.np/en/process/process-40"],
+    ["Required documents / where to apply", "https://nepalpassport.gov.np/en/process/process-20"],
+    ["Passport revenue / fees", "https://nepalpassport.gov.np/en/process/process-25"],
+    ["Frequently asked questions", "https://nepalpassport.gov.np/en/process/process-26"],
+  ],
+  np: [
+    ["राहदानी विभाग", "https://nepalpassport.gov.np/"],
+    ["e-Passport अनलाइन Pre-enrollment", "https://emrtds.nepalpassport.gov.np/"],
+    ["आवेदन प्रक्रिया", "https://nepalpassport.gov.np/process/-6"],
+    ["नेपालभित्र आवेदन र आवश्यक कागजात", "https://nepalpassport.gov.np/process/-1"],
+    ["राहदानी दस्तुर", "https://nepalpassport.gov.np/process/-41"],
+    ["आधिकारिक FAQ", "https://nepalpassport.gov.np/process/-27"],
+  ],
+};
+
+export default function PassportGuideSections({ lang }) {
+  const np = lang === "np";
+  const links = official[lang] || official.en;
+  return (
+    <div className="passport-guide-sections">
+      <section className="panel">
+        <h2>{np ? "आवेदन कहाँबाट दिने?" : "Where should you apply?"}</h2>
+        <ul>
+          <li>{np ? "नियमित सेवा: आफ्नो नागरिकता वा नाबालक परिचयपत्र जारी भएको जिल्ला प्रशासन कार्यालय (DAO) वा इलाका प्रशासन कार्यालय (AAO) बाट आवेदन दिनुहोस्।" : "Regular service: apply at the District Administration Office (DAO) or Area Administration Office (AAO) that issued your citizenship certificate or Minor Identity Card."}</li>
+          <li>{np ? "द्रुत सेवा: तत्काल आवश्यक भए राहदानी विभाग, त्रिपुरेश्वर, काठमाडौंमा आवेदन दिन सकिन्छ। DAO/AAO र विदेशस्थित नेपाली नियोगमा द्रुत सेवा उपलब्ध हुँदैन।" : "Expedited service: apply directly at the Department of Passports in Tripureshwor, Kathmandu. DAOs/AAOs and Nepali missions abroad do not offer fast-track service."}</li>
+          <li>{np ? "विदेशमा रहेका नेपालीले सम्बन्धित नेपाली दूतावास/नियोगको निर्देशनअनुसार आवेदन दिनुपर्छ।" : "Nepali citizens abroad should follow the instructions of the relevant Nepali embassy or mission."}</li>
+        </ul>
+        <p className="notice">{np ? "विभागका अनुसार नियमित सेवामा सामान्यतया १०–३० दिन र विभागको द्रुत सेवामा दर्तापछि सामान्यतया दुई कार्यदिन लाग्न सक्छ। यो अनुमानित अवधि हो; वास्तविक समय फरक हुन सक्छ।" : "The Department indicates around 10–30 days for regular DAO/AAO service and typically two working days after enrollment for its expedited service. These are estimates and may vary."}</p>
+      </section>
+
+      <section className="panel">
+        <h2>{np ? "आवश्यक कागजात: अवस्था अनुसार" : "Required documents by applicant type"}</h2>
+        <h3>{np ? "१६ वर्ष वा सोभन्दा माथिका वयस्क" : "Adults aged 16 or above"}</h3>
+        <ul>
+          <li>{np ? "नागरिकताको सक्कल प्रमाणपत्र।" : "Original Nepali citizenship certificate."}</li>
+          <li>{np ? "नेपालभित्र आवेदन गर्दा राष्ट्रिय परिचय नम्बर (NIN) अनिवार्य।" : "National Identity Number (NIN) is mandatory when applying in Nepal."}</li>
+          <li>{np ? "नवीकरण/प्रतिस्थापन भए हालको वा पुरानो राहदानीको सक्कल प्रति।" : "Original current/previous passport for renewal or replacement."}</li>
+        </ul>
+        <h3>{np ? "१६ वर्षमुनिका नाबालक" : "Minors under 16"}</h3>
+        <ul>
+          <li>{np ? "सक्कल नाबालक परिचयपत्र।" : "Original Minor Identity Card."}</li>
+          <li>{np ? "पहिलो आवेदनमा सम्बन्धित जिल्ला/इलाका प्रशासन कार्यालयबाट फोटोसहितको नाबालक परिचयपत्र प्रमाणीकरण आवश्यक पर्न सक्छ।" : "For first issuance, district/area administration verification of the Minor Identity Card with the child’s photograph may be required."}</li>
+          <li>{np ? "बाबु र आमाको नागरिकता तथा विवाह दर्ता प्रमाणपत्र लगायतका थप कागजात आवेदनको अवस्थाअनुसार लैजानुहोस्।" : "Carry parents’ citizenship certificates and marriage registration certificate, plus other documents applicable to the child’s case."}</li>
+          <li>{np ? "नाबालकको नवीकरणमा पुरानो राहदानी र नाबालक परिचयपत्रसम्बन्धी कागजात पनि चाहिन्छ।" : "For a minor’s renewal, bring the previous passport and the applicable Minor Identity Card documents."}</li>
+        </ul>
+        <h3>{np ? "सबै आवेदकले ध्यान दिनुपर्ने" : "For all applicants"}</h3>
+        <ul>
+          <li>{np ? "बारकोड र QR कोड भएको आवेदन फारामको पूरा PDF (प्रिन्ट वा मोबाइलमा मूल PDF; Screenshot होइन)।" : "Complete application PDF with barcode and QR code (printed or original PDF on a phone; not a screenshot)."}</li>
+          <li>{np ? "सम्बन्धित सेवाअनुसार राजस्व भुक्तानीको भौचर/रसिद।" : "Revenue payment voucher/receipt as required for the selected service."}</li>
+          <li>{np ? "अवस्था अनुसार थप प्रमाणपत्र चाहिन सक्छ; विभागको कागजात सूची हेर्नुहोस्।" : "Additional supporting documents may be required depending on the case; consult the Department’s document list."}</li>
+        </ul>
+      </section>
+
+      <section className="panel">
+        <h2>{np ? "अनलाइन Pre-enrollment फाराम भर्ने तरिका" : "How to complete online pre-enrollment"}</h2>
+        <ol>
+          <li>{np ? "आधिकारिक e-Passport Pre-enrollment Portal खोल्नुहोस्।" : "Open the official e-Passport Pre-enrollment Portal."}</li>
+          <li>{np ? "निर्देशन पढेर नयाँ आवेदन सुरु गर्नुहोस्।" : "Read the instructions and start a new application."}</li>
+          <li>{np ? "First Issuance, Renewal, Lost/Stolen, Damaged वा Modification मध्ये सही विकल्प छान्नुहोस्।" : "Choose the correct option: First Issuance, Renewal, Lost/Stolen, Damaged or Modification."}</li>
+          <li>{np ? "३४ वा ६६ पृष्ठ छानी आवेदन गर्ने स्थान र Appointment मिति/समय छान्नुहोस्।" : "Choose 34 or 66 pages, then select the application location and appointment date/time."}</li>
+          <li>{np ? "व्यक्तिगत, पारिवारिक, नागरिकता/NIN र राहदानीसम्बन्धी विवरण कागजातसँग मिलाएर भर्नुहोस्।" : "Enter personal, family, citizenship/NIN and passport details exactly as shown on your documents."}</li>
+          <li>{np ? "मागिएका कागजात स्पष्ट स्क्यान गरी पोर्टलले स्वीकार गर्ने ढाँचा र आकारमा अपलोड गर्नुहोस्।" : "Upload clear scans in the file format and size accepted by the portal."}</li>
+          <li>{np ? "सबै विवरण फेरि जाँचेर Save/Submit गर्नुहोस्।" : "Review all details carefully and Save/Submit the form."}</li>
+          <li>{np ? "डाउनलोड भएको पूरा PDF सुरक्षित राख्नुहोस् र तोकिएको समयमा दर्ता केन्द्र जानुहोस्।" : "Save the complete downloaded PDF and attend the enrollment centre at the booked time."}</li>
+        </ol>
+        <p className="notice">{np ? "फाइल आकारबारे विभागका वेबपृष्ठमा ३०० KB र १ MB दुवै सीमा उल्लेख भएका छन्। त्यसैले फाराममा अहिले देखाइएको वास्तविक Upload Limit नै पालना गर्नुहोस्।" : "The Department’s web pages currently show both 300 KB and 1 MB limits in different instructions. Follow the actual upload limit displayed by the live application form."}</p>
+      </section>
+
+      <section className="panel">
+        <h2>{np ? "३४ पृष्ठ र ६६ पृष्ठमध्ये कुन छान्ने?" : "Choosing between 34 and 66 pages"}</h2>
+        <ul>
+          <li>{np ? "३४ पृष्ठ: सामान्यतया कम वा मध्यम यात्रा गर्नेका लागि पर्याप्त हुन सक्छ।" : "34 pages: may be sufficient for occasional or moderate travel."}</li>
+          <li>{np ? "६६ पृष्ठ: बारम्बार यात्रा गर्ने र भिसा/प्रवेश छापका लागि थप पृष्ठ चाहिनेका लागि।" : "66 pages: provides more visa/stamp pages for frequent travellers."}</li>
+          <li>{np ? "६६ पृष्ठको राहदानीले भिसा लाग्ने सम्भावना बढाउँदैन; दुवैको वैधता समान हुन्छ।" : "A 66-page passport does not increase the likelihood of a visa; both booklets have the same validity."}</li>
+        </ul>
+      </section>
+
+      <section className="panel">
+        <h2>{np ? "राहदानी विभागमा प्रकाशित दस्तुर" : "Fees published for the Department of Passports"}</h2>
+        <p>{np ? "तलको तालिका राहदानी विभागको आधिकारिक शुल्क पृष्ठमा प्रकाशित दर हो। यो जिल्ला/इलाका प्रशासन कार्यालयको नियमित सेवाको शुल्क भनेर नबुझ्नुहोस्। आवेदन गर्ने केन्द्र र सेवाको प्रकारअनुसार अन्तिम रकम फरक हुन सक्छ; भुक्तानीअघि आधिकारिक पोर्टल/कार्यालयमा पुनः पुष्टि गर्नुहोस्।" : "The table below reproduces the rates published for the Department of Passports. Do not assume these are the regular-service fees at every DAO/AAO. The final amount depends on the service and enrollment centre; verify before payment."}</p>
+        <div className="table-wrap">
+          <table>
+            <thead><tr><th>{np ? "आवेदन प्रकार" : "Application type"}</th><th>34 {np ? "पृष्ठ" : "pages"}</th><th>66 {np ? "पृष्ठ" : "pages"}</th></tr></thead>
+            <tbody>
+              <tr><td>{np ? "नयाँ / नवीकरण (१० वर्ष वा माथि)" : "New / Renewal (age 10+)"}</td><td>रु. १२,०००</td><td>रु. २०,०००</td></tr>
+              <tr><td>{np ? "नयाँ / नवीकरण (१० वर्षमुनि)" : "New / Renewal (under 10)"}</td><td>रु. ९,५००</td><td>रु. १४,५००</td></tr>
+              <tr><td>{np ? "हराएको / बिग्रिएको (१० वर्ष वा माथि)" : "Lost / Damaged (age 10+)"}</td><td>रु. १७,०००</td><td>रु. २५,०००</td></tr>
+              <tr><td>{np ? "हराएको / बिग्रिएको (१० वर्षमुनि)" : "Lost / Damaged (under 10)"}</td><td>रु. १४,५००</td><td>रु. १९,५००</td></tr>
+              <tr><td>{np ? "कार्यालयको गल्ती (Official Error)" : "Official Error"}</td><td>{np ? "निःशुल्क" : "Free"}</td><td>{np ? "निःशुल्क" : "Free"}</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p className="notice">{np ? "द्रुत सेवाको थप शुल्कबारे विभागका फरक निर्देशन पृष्ठमा विवरण फरक देखिएकाले यहाँ छुट्टै कुल रकम गणना गरिएको छैन। भुक्तानी स्क्रिनमा देखिएको हालको रकम र विभागको ताजा सूचना नै अन्तिम मान्नुहोस्।" : "Different Department instruction pages describe expedited-service surcharges differently, so no extra amount is calculated here. Treat the current payment screen and latest Department notice as authoritative."}</p>
+      </section>
+
+      <section className="panel">
+        <h2>{np ? "दर्ता केन्द्रमा के हुन्छ?" : "What happens at the enrollment centre?"}</h2>
+        <ol>
+          <li>{np ? "बारकोड/QR सहितको फाराम र सक्कल कागजात रुजु हुन्छ।" : "The application form and original documents are verified."}</li>
+          <li>{np ? "सम्बन्धित सेवाको राजस्व भुक्तानी प्रक्रिया पूरा गरिन्छ।" : "The applicable revenue payment is completed."}</li>
+          <li>{np ? "फोटो, औंठाछाप तथा आवश्यक जैविक विवरण संकलन गरिन्छ।" : "The photograph, fingerprints and required biometric details are captured."}</li>
+          <li>{np ? "फाराममा भएको नाम, जन्ममिति र अन्य विवरण अन्तिम पटक जाँच गरी स्वीकृति दिनुहोस्।" : "Review the name, date of birth and all other details one final time before approving/signing the form."}</li>
+        </ol>
+        <p>{np ? "राहदानीका लागि छुट्टै फोटो सामान्यतया आवश्यक पर्दैन; दर्ता केन्द्रमै फोटो खिचिन्छ।" : "A separate passport-size photo is generally not required; the photograph is taken at the enrollment centre."}</p>
+      </section>
+
+      <section className="panel">
+        <h2>{np ? "गल्ती, हराएको वा बिग्रिएको राहदानीबारे सावधानी" : "Important corrections and replacement rules"}</h2>
+        <ul>
+          <li>{np ? "Submit गरेपछि आवेदकले आफैं अनलाइन विवरण परिवर्तन गर्न पाउँदैन; दर्ता केन्द्रमा समयमै अनुरोध गर्नुहोस्।" : "After submission, applicants cannot edit the form themselves online; request correction at the enrollment centre promptly."}</li>
+          <li>{np ? "फोटो/फाराम स्वीकृत हुनुअघि विवरण पुनः जाँच गर्नुहोस्। स्वीकृत भएपछि गल्ती सच्याउन नयाँ प्रक्रिया लाग्न सक्छ।" : "Review details before photo/form approval. Once approved, correcting an error may require a new application."}</li>
+          <li>{np ? "विभागको FAQ अनुसार हराएको राहदानीको प्रतिस्थापन आवेदनका लागि मात्र पत्रिकामा सूचना वा प्रहरी रिपोर्ट अनिवार्य छैन।" : "The Department FAQ says a newspaper notice or police report is not required solely to apply for a replacement after loss."}</li>
+          <li>{np ? "नयाँ राहदानी जारी भएपछि भेटिएको पुरानो हराएको राहदानी प्रयोग नगर्नुहोस्।" : "Do not use an old lost passport if it is found after a replacement has been issued."}</li>
+          <li>{np ? "राहदानी जारी भइसकेपछि त्यसमा भएको विवरण सच्याउन सोही राहदानीमा सम्पादन हुँदैन; विभागको निर्देशनअनुसार नयाँ आवेदन प्रक्रिया आवश्यक पर्न सक्छ।" : "An already-issued passport cannot simply be edited; the Department says a new passport application may be required to correct issued details."}</li>
+        </ul>
+      </section>
+
+      <section className="panel">
+        <h2>{np ? "आधिकारिक वेबसाइट तथा थप जानकारी" : "Official websites and further information"}</h2>
+        <ul>
+          {links.map(([label, href]) => <li key={href}><a href={href} target="_blank" rel="noopener noreferrer">{label}</a></li>)}
+        </ul>
+        <p className="notice">{np ? "NagarikPortal नेपाल सरकारको आधिकारिक वेबसाइट होइन। यो स्वतन्त्र नागरिक सूचना तथा मार्गदर्शन प्लेटफर्म हो। शुल्क, कागजात र नियम परिवर्तन हुन सक्ने भएकाले आवेदन/भुक्तानी गर्नुअघि राहदानी विभाग वा सम्बन्धित दर्ता केन्द्रको पछिल्लो सूचना जाँच गर्नुहोस्।" : "NagarikPortal is not an official Government of Nepal website. It is an independent citizen information guide. Fees, documents and procedures may change; verify the latest instructions with the Department of Passports or your enrollment centre before applying or paying."}</p>
+      </section>
+    </div>
+  );
+}
