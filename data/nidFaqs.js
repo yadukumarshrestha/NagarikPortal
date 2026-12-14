@@ -482,7 +482,6 @@ export const serviceFaqs = {
       { q: "How long does it take to receive an e-Passport?", a: "The Department’s official pages differ on regular-service timing: one states 10–30 days while its FAQ states 15–45 days. Treat neither as a guaranteed date. The Department states that expedited service is typically issued within two working days after enrollment." },
       { q: "Do I need to bring a passport photo?", a: "Usually no. The photograph is captured at the enrolment centre. Newborns and children under five who cannot sit calmly for the photo must bring a 35 mm × 45 mm photo with a plain white background." },
       { q: "Is the Department of Passports phone number toll-free?", a: "The Department publishes 01-5970330 (+977-1-5970330) as its enquiry/hotline number. Its official website does not identify this number as toll-free." },
-      { q: "Does a 66-page passport increase the chance of getting a visa?", a: "No. The Department says 34-page and 66-page passports have the same validity; the 66-page booklet simply provides more pages for frequent travel." },
     ],
     np: [
       { q: "नेपालभित्र e-Passport बनाउन कहाँ आवेदन दिने?", a: "नियमित सेवाका लागि नागरिकता वा नाबालक परिचयपत्र जारी भएको जिल्ला/इलाका प्रशासन कार्यालयमा आवेदन दिनुपर्छ। तत्काल सेवा चाहिने भए राहदानी विभाग, त्रिपुरेश्वर, काठमाडौंमा द्रुत सेवाका लागि आवेदन दिन सकिन्छ। जिल्ला/इलाका प्रशासन कार्यालयमा द्रुत सेवा उपलब्ध हुँदैन।" },
@@ -493,7 +492,6 @@ export const serviceFaqs = {
       { q: "राहदानी आउन कति समय लाग्छ?", a: "विभागका आधिकारिक पृष्ठमा नियमित सेवाको अवधि १०–३० दिन र FAQ मा १५–४५ दिन उल्लेख छ। त्यसैले निश्चित मिति ग्यारेन्टी हुँदैन। विभागको द्रुत सेवामा दर्तापछि सामान्यतया दुई कार्यदिन उल्लेख छ।" },
       { q: "e-Passport बनाउन फोटो साथमा लैजानुपर्छ?", a: "सामान्यतया पर्दैन। Enrollment Center मै फोटो खिचिन्छ। तर नवजात शिशु तथा फोटो खिच्दा शान्त बस्न नसक्ने पाँच वर्षमुनिका बालबालिकाले सेतो पृष्ठभूमि भएको ३५ × ४५ मि.मी. फोटो ल्याउनुपर्छ।" },
       { q: "राहदानी विभागको फोन नम्बर टोल फ्री हो?", a: "विभागले ०१-५९७०३३० (+९७७-१-५९७०३३०) लाई सोधपुछ/हटलाइन नम्बरका रूपमा प्रकाशित गरेको छ। आधिकारिक वेबसाइटले यसलाई टोल फ्री भनेको छैन।" },
-      { q: "६६ पृष्ठको राहदानी लिए भिसा लाग्ने सम्भावना बढी हुन्छ?", a: "हुँदैन। विभागका अनुसार ३४ र ६६ पृष्ठ दुवै राहदानीको वैधता समान हुन्छ। ६६ पृष्ठको पुस्तिकामा धेरै यात्रा गर्नेका लागि थप पृष्ठ मात्र उपलब्ध हुन्छ।" },
     ],
   },
 
