@@ -1,5 +1,3 @@
-import Link from "next/link";
-
 const official = {
   en: [
     ["Department of Passports", "https://nepalpassport.gov.np/"],
