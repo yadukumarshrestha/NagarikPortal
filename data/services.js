@@ -963,10 +963,157 @@ export const services = [
       },
     ],
   },
+
+  {
+    slug: "passport",
+    emoji: "🛂",
+    accent: "#7f1d3f",
+    image: null,
+    site: "https://nepalpassport.gov.np",
+    formUrl: "https://emrtds.nepalpassport.gov.np/",
+    formName: {
+      en: "Official e-Passport Pre-enrollment Portal",
+      np: "आधिकारिक विद्युतीय राहदानी Pre-enrollment पोर्टल",
+    },
+    name: { en: "e-Passport", np: "विद्युतीय राहदानी (e-Passport)" },
+    seoTitle: {
+      en: "e-Passport Nepal: Apply, Documents & Fees",
+      np: "ई-पासपोर्ट नेपाल: आवेदन, कागजात र शुल्क",
+    },
+    seoDesc: {
+      en: "Complete Nepal e-Passport guide: application types, required documents, online pre-enrollment, appointment, fees, processing time and collection.",
+      np: "नेपालमा विद्युतीय राहदानी बनाउने सम्पूर्ण गाइड: आवेदनका प्रकार, आवश्यक कागजात, अनलाइन Pre-enrollment, Appointment, शुल्क र राहदानी बुझ्ने प्रक्रिया।",
+    },
+    office: {
+      en: "Department of Passports, Ministry of Foreign Affairs",
+      np: "राहदानी विभाग, परराष्ट्र मन्त्रालय",
+    },
+    short: {
+      en: "An independent, step-by-step guide to applying for a Nepali e-Passport, preparing documents, booking an appointment and collecting the passport.",
+      np: "नेपाली विद्युतीय राहदानी (e-Passport) का लागि अनलाइन आवेदन, आवश्यक कागजात, मिति बुकिङ, शुल्क र राहदानी संकलन गर्ने चरणबद्ध नागरिक मार्गदर्शन।",
+    },
+    keywords: [
+      "e passport nepal", "e-passport nepal", "nepal passport online apply",
+      "passport application nepal", "passport pre enrollment nepal", "passport appointment nepal",
+      "passport renewal nepal", "passport lost nepal", "passport damaged nepal",
+      "passport replacement nepal", "passport data correction nepal", "passport fee nepal",
+      "34 page passport nepal", "66 page passport nepal", "passport required documents nepal",
+      "passport status check nepal", "department of passports nepal", "emrtds nepalpassport",
+      "राहदानी", "विद्युतीय राहदानी", "ई-पासपोर्ट", "राहदानी कसरी बनाउने",
+      "राहदानी अनलाइन फाराम", "राहदानी अनलाइन आवेदन", "राहदानी नवीकरण",
+      "राहदानी हराएमा", "राहदानी बिग्रिएमा", "राहदानी बनाउन चाहिने कागजात",
+      "राहदानी शुल्क", "राहदानी मिति बुकिङ", "राहदानी अवस्था जाँच",
+      "पासपोर्ट कसरी बनाउने", "passport kasari banaune", "passport ko form kasari bharne",
+      "passport renew kasari garne", "passport harayo ke garne", "passport fee kati lagcha",
+    ],
+    documents: {
+      en: [
+        "Original Nepali citizenship certificate (adult applicants) or original Minor Identity Card.",
+        "National Identity Number (NIN) for applicants aged 16 or above applying in Nepal. NIN is not mandatory for applicants under 16 or applications through Nepali missions abroad.",
+        "Current/previous Nepali passport in original, if applying for renewal or replacement.",
+        "Pre-enrollment application PDF containing the barcode and QR code (printed copy preferred; original downloaded PDF on a phone is accepted, not a screenshot).",
+        "For a minor: district/area administration verification and parents’ citizenship documents as applicable; additional documents depend on the minor’s case.",
+        "Bank voucher or revenue payment receipt, as applicable to the selected service and enrollment centre.",
+      ],
+      np: [
+        "वयस्कको हकमा नेपाली नागरिकताको सक्कल प्रमाणपत्र वा नाबालकको हकमा सक्कल नाबालक परिचयपत्र।",
+        "नेपालभित्र आवेदन दिने १६ वर्ष वा सोभन्दा माथिका आवेदकको राष्ट्रिय परिचय नम्बर (NIN)। १६ वर्षमुनिका र विदेशस्थित नेपाली नियोगबाट आवेदन दिनेमा NIN अनिवार्य छैन।",
+        "नवीकरण वा प्रतिस्थापनका लागि हालको/पुरानो नेपाली राहदानीको सक्कल प्रति।",
+        "बारकोड र QR कोड भएको Pre-enrollment फारामको PDF (प्रिन्ट गरेको प्रति प्राथमिक; मोबाइलमा ल्याउँदा मूल डाउनलोड गरिएको PDF, Screenshot होइन)।",
+        "नाबालकका लागि अवस्था अनुसार जिल्ला/इलाका प्रशासन कार्यालयको प्रमाणीकरण र बाबुआमाको नागरिकता लगायत थप कागजात।",
+        "सम्बन्धित सेवा र दर्ता केन्द्रले तोकेअनुसार बैंक भौचर वा राजस्व भुक्तानी रसिद।",
+      ],
+    },
+    steps: {
+      en: [
+        { title: "Prepare your documents and identify the correct service", text: "Check whether you need First Issuance, Renewal, Lost/Stolen Replacement, Damaged Replacement or Modification (Data Correction). Keep your original documents ready." },
+        { title: "Open the official pre-enrollment portal", text: "Use the Department of Passports portal at emrtds.nepalpassport.gov.np. Read the instructions, complete the required verification and start a new application." },
+        { title: "Choose the application type and passport booklet", text: "Select the correct application type, then choose 34 or 66 pages according to your travel needs." },
+        { title: "Select the enrollment centre and appointment", text: "Choose the eligible DAO/AAO, Department of Passports for urgent service, or the relevant Nepali mission abroad. Select an available date and time." },
+        { title: "Complete the form and upload documents", text: "Enter details exactly as shown in supporting documents. Upload clear scans in the format and size accepted by the live portal." },
+        { title: "Review, submit and save the original PDF", text: "Check every name, date and number before submission. Download and keep the complete barcode/QR PDF; do not rely on a screenshot." },
+        { title: "Attend enrollment and complete biometrics", text: "Visit the selected centre on time with original documents. The centre verifies the form, collects the applicable revenue and captures the photograph and biometric details." },
+        { title: "Track and collect your passport", text: "Wait for the centre’s SMS/email or other notification. Collect the passport from the designated office/mission with the required receipt and identity documents." },
+      ],
+      np: [
+        { title: "कागजात तयार गरी सही आवेदन प्रकार पहिचान गर्नुहोस्", text: "First Issuance, Renewal, Lost/Stolen Replacement, Damaged Replacement वा Modification (Data Correction) मध्ये आफ्नो अवस्थाअनुसार सही विकल्प छान्नुपर्ने हुन्छ। सक्कल कागजात तयार राख्नुहोस्।" },
+        { title: "आधिकारिक Pre-enrollment पोर्टल खोल्नुहोस्", text: "emrtds.nepalpassport.gov.np मा गई निर्देशन पढ्नुहोस्, आवश्यक प्रमाणीकरण पूरा गरी नयाँ आवेदन सुरु गर्नुहोस्।" },
+        { title: "आवेदन प्रकार र पृष्ठ संख्या छान्नुहोस्", text: "सही आवेदन प्रकार छानेपछि यात्राको आवश्यकताअनुसार ३४ वा ६६ पृष्ठको राहदानी छान्नुहोस्।" },
+        { title: "दर्ता केन्द्र र Appointment मिति/समय छान्नुहोस्", text: "योग्य जिल्ला/इलाका प्रशासन कार्यालय, द्रुत सेवाका लागि राहदानी विभाग वा विदेशमा सम्बन्धित नेपाली नियोग छानी उपलब्ध मिति र समय बुक गर्नुहोस्।" },
+        { title: "फाराम भरी कागजात अपलोड गर्नुहोस्", text: "नागरिकता तथा अन्य प्रमाणपत्रमा भएको विवरणसँग मिल्ने गरी नाम, जन्ममिति र नम्बर भर्नुहोस्। Live portal ले स्वीकार गर्ने ढाँचा र आकारमा स्पष्ट स्क्यान अपलोड गर्नुहोस्।" },
+        { title: "विवरण जाँच गरी Submit र PDF सुरक्षित गर्नुहोस्", text: "बुझाउनुअघि नाम, मिति र नम्बर पुनः जाँच गर्नुहोस्। बारकोड/QR सहितको पूरा PDF डाउनलोड गरी सुरक्षित राख्नुहोस्; Screenshot मात्र नल्याउनुहोस्।" },
+        { title: "दर्ता केन्द्रमा उपस्थित भई बायोमेट्रिक दिनुहोस्", text: "तोकिएको समयमा सक्कल कागजातसहित केन्द्रमा जानुहोस्। फाराम रुजु, लाग्ने राजस्व भुक्तानी, फोटो र जैविक विवरण संकलनको प्रक्रिया पूरा गर्नुहोस्।" },
+        { title: "अवस्था जाँच गरी राहदानी बुझ्नुहोस्", text: "SMS/Email वा सम्बन्धित केन्द्रको सूचनापछि आवश्यक रसिद र परिचय कागजातसहित आवेदन दिएको कार्यालय/नियोगबाट राहदानी बुझ्नुहोस्।" },
+      ],
+    },
+    categories: [
+      {
+        slug: "first-issuance",
+        icon: "user-plus",
+        title: { en: "First Issuance – New", np: "पहिलो पटक राहदानी (First Issuance – New)" },
+        summary: { en: "For applicants who have never held an MRP or e-Passport. A handwritten passport alone is treated as first issuance.", np: "पहिले MRP वा e-Passport नलिएका व्यक्तिका लागि। हस्तलिखित राहदानी मात्र लिएको भए पनि पहिलो आवेदन मानिन्छ।" },
+        details: {
+          bullets: {
+            en: ["Choose First Issuance – New if you have never held an MRP or e-Passport.", "If you previously held only a handwritten passport, choose First Issuance – New.", "Applicants aged 16+ applying in Nepal must provide their NIN."],
+            np: ["पहिले MRP वा e-Passport नलिएको भए First Issuance – New छान्नुहोस्।", "पहिले हस्तलिखित राहदानी मात्र लिएको भए पनि First Issuance – New छान्नुहोस्।", "नेपालभित्र आवेदन दिने १६ वर्ष वा सोभन्दा माथिका आवेदकले NIN उल्लेख गर्नुपर्छ।"],
+          },
+        },
+      },
+      {
+        slug: "renewal",
+        icon: "refresh",
+        title: { en: "Passport Renewal", np: "राहदानी नवीकरण (Renewal)" },
+        summary: { en: "For an existing MRP or e-Passport when you need a new passport and no data correction is required.", np: "पहिले MRP वा e-Passport लिइसकेको र विवरण परिवर्तन नगरी नयाँ राहदानी लिनुपर्ने अवस्थामा।" },
+        details: {
+          bullets: {
+            en: ["Choose Renewal if you previously held an MRP/e-Passport and the details do not need to change.", "Bring the current/previous passport and required identity documents.", "If details need correction, do not choose ordinary Renewal without checking the official instructions."],
+            np: ["पहिले MRP/e-Passport लिएको र विवरण सच्याउनुपर्ने नभए Renewal छान्नुहोस्।", "हालको/पुरानो राहदानी र आवश्यक परिचय कागजात साथमा लैजानुहोस्।", "विवरण सच्याउनुपर्ने भए साधारण Renewal मात्र नछानी आधिकारिक निर्देशन जाँच गर्नुहोस्।"],
+          },
+        },
+      },
+      {
+        slug: "lost-stolen",
+        icon: "shield-alert",
+        title: { en: "Replacement – Lost/Stolen", np: "हराएको/चोरी भएको राहदानीको प्रतिस्थापन" },
+        summary: { en: "For a passport that has been lost or stolen.", np: "राहदानी हराएको वा चोरी भएको अवस्थामा नयाँ राहदानी लिन।" },
+        details: {
+          bullets: {
+            en: ["Select Replacement – Lost/Stolen.", "The Department FAQ says a newspaper notice or police report is not required solely to apply for a replacement.", "If the lost passport is later found after a replacement is issued, do not use the old passport."],
+            np: ["Replacement – Lost/Stolen विकल्प छान्नुहोस्।", "विभागको FAQ अनुसार हराएको राहदानीको सट्टा आवेदन दिन पत्रिकामा सूचना वा प्रहरी रिपोर्ट अनिवार्य छैन।", "नयाँ राहदानी जारी भएपछि पुरानो हराएको राहदानी भेटिए पनि प्रयोग नगर्नुहोस्।"],
+          },
+        },
+      },
+      {
+        slug: "damaged",
+        icon: "file-pen",
+        title: { en: "Replacement – Damaged", np: "बिग्रिएको राहदानीको प्रतिस्थापन" },
+        summary: { en: "For torn, damaged or otherwise unusable passport booklets.", np: "च्यातिएको, बिग्रिएको वा प्रयोग गर्न नमिल्ने राहदानीको सट्टामा।" },
+        details: {
+          bullets: {
+            en: ["Select Replacement – Damaged when the passport booklet is damaged or unusable.", "Bring the damaged passport and supporting identity documents.", "If the error was made by the issuing office, follow the Department’s specific official-error instructions."],
+            np: ["राहदानी च्यातिएको, बिग्रिएको वा प्रयोग गर्न नमिल्ने भए Replacement – Damaged छान्नुहोस्।", "बिग्रिएको राहदानी र आवश्यक परिचय कागजात लैजानुहोस्।", "राहदानी जारी गर्ने कार्यालयकै गल्ती भए Official Error सम्बन्धी विभागको छुट्टै निर्देशन पालना गर्नुहोस्।"],
+          },
+        },
+      },
+      {
+        slug: "data-correction",
+        icon: "file-pen",
+        title: { en: "Modification – Data Correction", np: "विवरण सच्याउने (Modification – Data Correction)" },
+        summary: { en: "When information in the existing passport needs to be changed or corrected.", np: "पहिलेको राहदानीमा भएको विवरण सच्याउन वा परिवर्तन गर्नुपर्ने अवस्थामा।" },
+        details: {
+          bullets: {
+            en: ["For an applicant’s own error, the official process directs applicants to Modification – Data Correction.", "For an issuing-office error, select the same application option used for the incorrect passport and follow the official-error procedure.", "If an error is noticed after submission, ask the enrollment office about correction before the photograph/form approval."],
+            np: ["आवेदककै गल्तीले विवरण सच्याउनुपर्ने भए Modification – Data Correction छान्न विभागको निर्देशन छ।", "जारी गर्ने कार्यालयको गल्ती भए पहिले गलत राहदानी बनाउँदा प्रयोग भएको उही आवेदन विकल्प र Official Error प्रक्रिया अपनाउनुहोस्।", "Submit पछि गल्ती भेटिए फोटो/फाराम स्वीकृत हुनुअघि दर्ता केन्द्रमा सच्याउनेबारे अनुरोध गर्नुहोस्।"],
+          },
+        },
+      },
+    ],
+  },
+
 ];
 
 // धेरै खोजिएका सेवाको क्रम (अहिले static; पछि analytics बाट जोड्न सकिन्छ)
-export const popularSlugs = ["national-id", "driving-licence", "pan-card", "police-report"];
+export const popularSlugs = ["national-id", "passport", "driving-licence", "pan-card", "police-report"];
 
 // भाषा अनुसार flat object
 export function localize(s, lang) {
