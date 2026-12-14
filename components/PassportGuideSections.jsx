@@ -123,6 +123,15 @@ export default function PassportGuideSections({ lang }) {
         </ul>
       </section>
 
+      <section className="panel passport-contact-panel">
+        <h2>{np ? "राहदानी विभागमा सम्पर्क" : "Contact the Department of Passports"}</h2>
+        <p>{np ? "विभागको आधिकारिक वेबसाइटमा प्रकाशित सोधपुछ/हटलाइन नम्बर:" : "Enquiry/hotline number published on the Department’s official website:"}</p>
+        <p><a className="passport-phone" href="tel:+97715970330">01-5970330</a></p>
+        <p>{np ? "यो प्रकाशित टेलिफोन नम्बर हो। आधिकारिक वेबसाइटले यसलाई टोल फ्री नम्बर भनेको छैन।" : "This is a published telephone number. The official website does not describe it as toll-free."}</p>
+        <p>{np ? "कार्यालय: राहदानी विभाग, त्रिपुरेश्वर, काठमाडौं। प्रकाशित कार्यालय समय: सोमबार–शुक्रबार, बिहान ९ देखि दिउँसो ४ बजेसम्म।" : "Office: Department of Passports, Tripureshwor, Kathmandu. Published office hours: Monday–Friday, 9:00 AM–4:00 PM."}</p>
+        <p><a href="mailto:info@nepalpassport.gov.np">info@nepalpassport.gov.np</a></p>
+      </section>
+
       <section className="panel">
         <h2>{np ? "आधिकारिक वेबसाइट तथा थप जानकारी" : "Official websites and further information"}</h2>
         <ul>
