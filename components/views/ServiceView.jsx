@@ -8,6 +8,7 @@ import NidSubNav from "@/components/NidSubNav";
 import AdSlot from "@/components/AdSlot";
 import JsonLd from "@/components/JsonLd";
 import { serviceFaqs } from "@/data/nidFaqs";
+import PassportGuideSections from "@/components/PassportGuideSections";
 import { dict } from "@/lib/i18n";
 import { site, lp } from "@/lib/site";
 import { buildBreadcrumbNode, buildFaqNode, buildWebPageNode } from "@/lib/seo";
@@ -195,6 +196,8 @@ export default function ServiceView({ lang, s }) {
           lang={lang}
           labels={t.detail}
         />
+
+        {s.slug === "passport" && <PassportGuideSections lang={lang} /> }
 
         {Array.isArray(s.quickGuides) && s.quickGuides.length > 0 && (
           <section className="quick-guides" aria-label={lang === "np" ? "महत्वपूर्ण लिङ्कहरू" : "Key Guides"}>
