@@ -106,6 +106,34 @@ export default function PassportTopicView({ lang, category }) {
           <section><h2>{t.form}</h2>
             <p>{np ? "आधिकारिक Pre-enrollment पोर्टलमा गएर तलका चरण पालना गर्नुहोस्। स्क्रिनमा देखिएका field/विकल्प समयअनुसार बदलिन सक्छन्; पोर्टलले मागेको विवरणलाई प्राथमिकता दिनुहोस्।" : "Open the official pre-enrollment portal and follow these steps. Field labels and available choices can change; follow the live portal where it differs."}</p>
             {list(d.form)}
+            <h3>{np ? "फारामका मुख्य विवरण कसरी लेख्ने?" : "How to fill the main personal-detail fields"}</h3>
+            {bullets(np ? [
+              "Given Name: नागरिकता/नाबालक परिचयपत्रमा भएको नाममध्ये थरबाहेकको पहिलो र बीचका नाम लेख्नुहोस्। Mr./Ms./Dr. जस्ता उपाधि वा विशेष चिन्ह नराख्नुहोस्।",
+              "Surname: नागरिकता/नाबालक परिचयपत्रमा भएको थर लेख्नुहोस्। एकभन्दा बढी थर भए सबै लेख्नुहोस्; थरमा dot (.) भए dot नराखी लेख्नुहोस्। थर नभए Given Name कै नाम लेख्नुहोस्।",
+              "Place of Birth: नेपालमा जन्मेको भए जन्मस्थानको जिल्ला; विदेशमा जन्मेको भए जन्मेको देश छान्नुहोस्/लेख्नुहोस्।",
+              "Nationality: सामान्य नेपाली आवेदकले NEPALI लेख्नुहोस्।",
+              "Date of Birth: AD मिति नागरिकता/नाबालक परिचयपत्रको जन्ममितिबाट Gregorian पात्रोमा रूपान्तरण गरी लेख्नुहोस्; BS मिति पनि कागजातसँग मिलाउनुहोस्।",
+              "Sex: नागरिकतामा भएको अनुसार M, F वा X छान्नुहोस्।",
+              "Address: नागरिकता वा राष्ट्रिय परिचयपत्रअनुसार प्रदेश, जिल्ला, नगरपालिका/गाउँपालिका, वडा र उपलब्ध भए टोल/सडक लेख्नुहोस्। बसाइँसराइ भएको भए नयाँ ठेगानाको Migration Certificate अपलोड गर्नुहोस्।",
+              "Email / Phone: चलिरहेको Email र देशको कोडसहित सक्रिय मोबाइल नम्बर लेख्नुहोस्; राहदानी तयार/अस्वीकृत अवस्थाको सूचना यहीँ आउन सक्छ।",
+              "Citizenship/Minor ID: नम्बर, जारी मिति (BS) र जारी जिल्ला लेख्नुहोस्। नम्बर १४ अंकभन्दा लामो भए दायाँबाट अन्तिम १४ अंक मात्र राख्नुहोस्।",
+              "NIN: राष्ट्रिय परिचय नम्बर लेख्नुहोस्।",
+              "Latest Passport: पहिले राहदानी/Travel Document लिएको भए पछिल्लो नम्बर, जारी मिति र जारी भएको स्थान लेख्नुहोस्। हस्तलिखित राहदानी मात्र भएको भए त्यसको नम्बर उल्लेख गर्नु आवश्यक छैन।",
+              "Father’s Full Name / Mother’s Full Name: नागरिकतामा उल्लेख भएअनुसार बाबु र आमाको पूरा नाम लेख्नुहोस्।"
+            ] : [
+              "Given name: Enter first and middle names, excluding the surname, as supported by your identity documents. Do not add titles (Mr./Ms./Dr.) or symbols.",
+              "Surname: Enter the surname shown on citizenship/Minor ID. Include multiple surnames; omit dots in a surname. If there is no surname, repeat the given name.",
+              "Place of Birth: Enter the district if born in Nepal, or select/enter the country if born abroad.",
+              "Nationality: Enter NEPALI for an ordinary Nepali applicant.",
+              "Date of Birth: Convert the date on citizenship/Minor ID to Gregorian (AD) and ensure the BS date also matches the document.",
+              "Sex: Select M, F or X as shown on citizenship.",
+              "Address: Enter province, district, municipality/rural municipality, ward and available locality/street as shown on citizenship/NID. If relocated, upload the Migration Certificate for the new address.",
+              "Email / Phone: Enter a working email and active phone number with country code; status notifications may be sent there.",
+              "Citizenship/Minor ID: Enter its number, issue date (BS) and issuing district. If the number exceeds 14 digits, enter the last 14 digits from the right.",
+              "NIN: Enter your National Identity Number.",
+              "Latest Passport: If you held a passport/travel document, enter the latest number, issue date and place of issue. A handwritten passport number alone need not be entered.",
+              "Father’s Full Name / Mother’s Full Name: Enter both parents’ full names as shown on your citizenship certificate."
+            ])}
           </section>
           <section><h2>{t.visit}</h2>{list(d.visit)}</section>
           <section><h2>{t.fees}</h2>
