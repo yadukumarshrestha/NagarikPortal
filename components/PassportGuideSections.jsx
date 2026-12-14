@@ -79,9 +79,8 @@ export default function PassportGuideSections({ lang }) {
       <section className="panel">
         <h2>{np ? "३४ पृष्ठ र ६६ पृष्ठमध्ये कुन छान्ने?" : "Choosing between 34 and 66 pages"}</h2>
         <ul>
-          <li>{np ? "३४ पृष्ठ: सामान्यतया कम वा मध्यम यात्रा गर्नेका लागि पर्याप्त हुन सक्छ।" : "34 pages: may be sufficient for occasional or moderate travel."}</li>
-          <li>{np ? "६६ पृष्ठ: बारम्बार यात्रा गर्ने र भिसा/प्रवेश छापका लागि थप पृष्ठ चाहिनेका लागि।" : "66 pages: provides more visa/stamp pages for frequent travellers."}</li>
-          <li>{np ? "६६ पृष्ठको राहदानीले भिसा लाग्ने सम्भावना बढाउँदैन; दुवैको वैधता समान हुन्छ।" : "A 66-page passport does not increase the likelihood of a visa; both booklets have the same validity."}</li>
+          <li>{np ? "३४ पृष्ठको पुस्तिकामा कम पृष्ठ हुन्छ।" : "The 34-page booklet has fewer visa/stamp pages."}</li>
+          <li>{np ? "६६ पृष्ठको पुस्तिकामा थप पृष्ठ हुन्छ; धेरै यात्रा गर्नेले आवश्यकता अनुसार रोज्न सक्छन्।" : "The 66-page booklet has more visa/stamp pages; frequent travellers may choose it based on their needs."}</li>
         </ul>
       </section>
 
