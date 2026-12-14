@@ -968,7 +968,8 @@ export const services = [
     slug: "passport",
     emoji: "🛂",
     accent: "#7f1d3f",
-    image: null,
+    image: "https://verification1.nepalpassport.gov.np/uploads/epassport1_ebaa799e1a.jpg",
+    imageFit: "cover",
     site: "https://nepalpassport.gov.np",
     formUrl: "https://emrtds.nepalpassport.gov.np/",
     formName: {
@@ -1026,7 +1027,7 @@ export const services = [
     },
     steps: {
       en: [
-        { title: "Prepare your documents and identify the correct service", text: "Check whether you need First Issuance, Renewal, Lost/Stolen Replacement, Damaged Replacement or Modification (Data Correction). Keep your original documents ready." },
+        { title: "Prepare your documents and identify the correct service", text: "Check whether you need First Issuance, Renewal, Lost/Stolen Replacement, Damaged Replacement or and keep your original documents ready." },
         { title: "Open the official pre-enrollment portal", text: "Use the Department of Passports portal at emrtds.nepalpassport.gov.np. Read the instructions, complete the required verification and start a new application." },
         { title: "Choose the application type and passport booklet", text: "Select the correct application type, then choose 34 or 66 pages according to your travel needs." },
         { title: "Select the enrollment centre and appointment", text: "Choose the eligible DAO/AAO, Department of Passports for urgent service, or the relevant Nepali mission abroad. Select an available date and time." },
@@ -1036,7 +1037,7 @@ export const services = [
         { title: "Track and collect your passport", text: "Wait for the centre’s SMS/email or other notification. Collect the passport from the designated office/mission with the required receipt and identity documents." },
       ],
       np: [
-        { title: "कागजात तयार गरी सही आवेदन प्रकार पहिचान गर्नुहोस्", text: "First Issuance, Renewal, Lost/Stolen Replacement, Damaged Replacement वा Modification (Data Correction) मध्ये आफ्नो अवस्थाअनुसार सही विकल्प छान्नुपर्ने हुन्छ। सक्कल कागजात तयार राख्नुहोस्।" },
+        { title: "कागजात तयार गरी सही आवेदन प्रकार पहिचान गर्नुहोस्", text: "First Issuance, Renewal, Lost/Stolen Replacement, Damaged Replacement मध्ये आफ्नो अवस्थाअनुसार सही विकल्प छान्नुहोस्। फाराममा गल्ती भए फोटो खिच्ने/स्वीकृत गर्ने चरणअघि नै कर्मचारीलाई सच्याउन अनुरोध गर्नुहोस्।" },
         { title: "आधिकारिक Pre-enrollment पोर्टल खोल्नुहोस्", text: "emrtds.nepalpassport.gov.np मा गई निर्देशन पढ्नुहोस्, आवश्यक प्रमाणीकरण पूरा गरी नयाँ आवेदन सुरु गर्नुहोस्।" },
         { title: "आवेदन प्रकार र पृष्ठ संख्या छान्नुहोस्", text: "सही आवेदन प्रकार छानेपछि यात्राको आवश्यकताअनुसार ३४ वा ६६ पृष्ठको राहदानी छान्नुहोस्।" },
         { title: "दर्ता केन्द्र र Appointment मिति/समय छान्नुहोस्", text: "योग्य जिल्ला/इलाका प्रशासन कार्यालय, द्रुत सेवाका लागि राहदानी विभाग वा विदेशमा सम्बन्धित नेपाली नियोग छानी उपलब्ध मिति र समय बुक गर्नुहोस्।" },
@@ -1049,6 +1050,7 @@ export const services = [
     categories: [
       {
         slug: "first-issuance",
+        href: "/services/passport/first-issuance",
         icon: "user-plus",
         title: { en: "First Issuance – New", np: "पहिलो पटक राहदानी (First Issuance – New)" },
         summary: { en: "For applicants who have never held an MRP or e-Passport. A handwritten passport alone is treated as first issuance.", np: "पहिले MRP वा e-Passport नलिएका व्यक्तिका लागि। हस्तलिखित राहदानी मात्र लिएको भए पनि पहिलो आवेदन मानिन्छ।" },
@@ -1061,6 +1063,7 @@ export const services = [
       },
       {
         slug: "renewal",
+        href: "/services/passport/renewal",
         icon: "refresh",
         title: { en: "Passport Renewal", np: "राहदानी नवीकरण (Renewal)" },
         summary: { en: "For an existing MRP or e-Passport when you need a new passport and no data correction is required.", np: "पहिले MRP वा e-Passport लिइसकेको र विवरण परिवर्तन नगरी नयाँ राहदानी लिनुपर्ने अवस्थामा।" },
@@ -1073,18 +1076,20 @@ export const services = [
       },
       {
         slug: "lost-stolen",
+        href: "/services/passport/lost-stolen",
         icon: "shield-alert",
         title: { en: "Replacement – Lost/Stolen", np: "हराएको/चोरी भएको राहदानीको प्रतिस्थापन" },
         summary: { en: "For a passport that has been lost or stolen.", np: "राहदानी हराएको वा चोरी भएको अवस्थामा नयाँ राहदानी लिन।" },
         details: {
           bullets: {
-            en: ["Select Replacement – Lost/Stolen.", "The Department FAQ says a newspaper notice or police report is not required solely to apply for a replacement.", "If the lost passport is later found after a replacement is issued, do not use the old passport."],
-            np: ["Replacement – Lost/Stolen विकल्प छान्नुहोस्।", "विभागको FAQ अनुसार हराएको राहदानीको सट्टा आवेदन दिन पत्रिकामा सूचना वा प्रहरी रिपोर्ट अनिवार्य छैन।", "नयाँ राहदानी जारी भएपछि पुरानो हराएको राहदानी भेटिए पनि प्रयोग नगर्नुहोस्।"],
+            en: ["Select Replacement – Lost/Stolen.", "Contact the nearest passport application centre promptly to report the loss and request cancellation of the lost passport record.", "A passport reported as lost or stolen must not be used for travel even if it is later recovered."],
+            np: ["Replacement – Lost/Stolen विकल्प छान्नुहोस्।", "हराएको राहदानीको दुरुपयोग रोक्न नजिकको आवेदन केन्द्रमा आफ्नो परिचय खुल्ने कागजातसहित सम्पर्क गरी हराएको राहदानी रद्द गराउने प्रक्रिया अपनाउनुहोस्।", "हराएको/चोरी भएको भनी रिपोर्ट गरिएको राहदानी पछि भेटिए पनि यात्रा गर्न प्रयोग नगर्नुहोस्。"],
           },
         },
       },
       {
         slug: "damaged",
+        href: "/services/passport/damaged",
         icon: "file-pen",
         title: { en: "Replacement – Damaged", np: "बिग्रिएको राहदानीको प्रतिस्थापन" },
         summary: { en: "For torn, damaged or otherwise unusable passport booklets.", np: "च्यातिएको, बिग्रिएको वा प्रयोग गर्न नमिल्ने राहदानीको सट्टामा।" },
@@ -1097,13 +1102,14 @@ export const services = [
       },
       {
         slug: "data-correction",
+        href: "/services/passport/data-correction",
         icon: "file-pen",
-        title: { en: "Modification – Data Correction", np: "विवरण सच्याउने (Modification – Data Correction)" },
-        summary: { en: "When information in the existing passport needs to be changed or corrected.", np: "पहिलेको राहदानीमा भएको विवरण सच्याउन वा परिवर्तन गर्नुपर्ने अवस्थामा।" },
+        title: { en: "Correcting an Application Error", np: "आवेदनमा भएको त्रुटि सच्याउने प्रक्रिया" },
+        summary: { en: "A correction guide, not a fifth application type in current online instructions. Request correction before the photo/form is approved.", np: "यो हालको अनलाइन निर्देशनमा छुट्टै पाँचौँ आवेदन प्रकार होइन। फोटो/फाराम स्वीकृत हुनुअघि दर्ता केन्द्रमा सच्याउन अनुरोध गर्नुहोस्।" },
         details: {
           bullets: {
-            en: ["For an applicant’s own error, the official process directs applicants to Modification – Data Correction.", "For an issuing-office error, select the same application option used for the incorrect passport and follow the official-error procedure.", "If an error is noticed after submission, ask the enrollment office about correction before the photograph/form approval."],
-            np: ["आवेदककै गल्तीले विवरण सच्याउनुपर्ने भए Modification – Data Correction छान्न विभागको निर्देशन छ।", "जारी गर्ने कार्यालयको गल्ती भए पहिले गलत राहदानी बनाउँदा प्रयोग भएको उही आवेदन विकल्प र Official Error प्रक्रिया अपनाउनुहोस्।", "Submit पछि गल्ती भेटिए फोटो/फाराम स्वीकृत हुनुअघि दर्ता केन्द्रमा सच्याउनेबारे अनुरोध गर्नुहोस्।"],
+            en: ["If an error is found after submission, request correction at the enrollment centre before the photo is taken and the form is approved.", "For an issuing-office error, select the same application option used for the incorrect passport and follow the official-error procedure.", "If an error is noticed after submission, ask the enrollment office about correction before the photograph/form approval."],
+            np: ["Submit पछि गल्ती भेटिए फोटो खिच्ने र फाराम स्वीकृत गर्ने चरणअघि दर्ता केन्द्रमा सच्याउन अनुरोध गर्नुहोस्।", "जारी गर्ने कार्यालयको गल्ती भए पहिले गलत राहदानी बनाउँदा प्रयोग भएको उही आवेदन विकल्प र Official Error प्रक्रिया अपनाउनुहोस्।", "Submit पछि गल्ती भेटिए फोटो/फाराम स्वीकृत हुनुअघि दर्ता केन्द्रमा सच्याउनेबारे अनुरोध गर्नुहोस्।"],
           },
         },
       },
