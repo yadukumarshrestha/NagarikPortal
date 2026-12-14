@@ -103,7 +103,16 @@ export default function PassportTopicView({ lang, category }) {
           <p className="detail-lead">{category.summary}</p>
           <section><h2>{t.applies}</h2>{bullets(d.applies)}</section>
           <section><h2>{t.docs}</h2>{bullets(d.docs)}</section>
-          <section><h2>{t.form}</h2>
+          <section className="passport-video-guide">
+            <h2>{np ? "भिडियोबाट फाराम भर्ने तरिका सिक्नुहोस्" : "Watch the application walkthrough"}</h2>
+            <p>{np ? "तलको भिडियोले अनलाइन Pre-enrollment, व्यक्तिगत विवरण, कागजात Upload, Appointment र Submit गर्ने प्रक्रिया देखाउँछ। भिडियोमा देखिएका पुराना विकल्प Live Portal भन्दा फरक भए हालको Portal लाई प्राथमिकता दिनुहोस्।" : "This walkthrough covers online pre-enrollment, personal details, document uploads, appointment booking and submission. If an older video differs from the live portal, follow the current portal."}</p>
+            <div className="video-embed" style={{ position: "relative", paddingBottom: "56.25%", height: 0, overflow: "hidden", borderRadius: "14px" }}>
+              <iframe src="https://www.youtube-nocookie.com/embed/9CDAb9DI40s" title={np ? "नेपाल ePassport फाराम भर्ने भिडियो" : "Nepal ePassport form filling tutorial"} loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: 0 }} />
+            </div>
+            <p><a href="https://www.youtube.com/watch?v=tqN83o9CaKQ" target="_blank" rel="noopener noreferrer">{np ? "अर्को २०२६ को चरणबद्ध भिडियो हेर्नुहोस्" : "Watch another 2026 step-by-step tutorial"} <ExternalLink size={14} /></a></p>
+            <p><a href="https://youtu.be/lM2eb1rq1lY" target="_blank" rel="noopener noreferrer">{np ? "जिल्ला प्रशासन कार्यालयले सिफारिस गरेको पुरानो फाराम भर्ने भिडियो" : "Older form-filling video linked by a District Administration Office"} <ExternalLink size={14} /></a></p>
+          </section>
+                    <section><h2>{t.form}</h2>
             <p>{np ? "आधिकारिक Pre-enrollment पोर्टलमा गएर तलका चरण पालना गर्नुहोस्। स्क्रिनमा देखिएका field/विकल्प समयअनुसार बदलिन सक्छन्; पोर्टलले मागेको विवरणलाई प्राथमिकता दिनुहोस्।" : "Open the official pre-enrollment portal and follow these steps. Field labels and available choices can change; follow the live portal where it differs."}</p>
             {list(d.form)}
             <h3>{np ? "फारामका मुख्य विवरण कसरी लेख्ने?" : "How to fill the main personal-detail fields"}</h3>
