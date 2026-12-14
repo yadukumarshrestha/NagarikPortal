@@ -7,6 +7,7 @@ const official = {
     ["Passport revenue / fees", "https://nepalpassport.gov.np/en/process/process-25"],
     ["Frequently asked questions", "https://nepalpassport.gov.np/en/process/process-26"],
     ["Passport photo guidance", "https://nepalpassport.gov.np/en/process/what-kind-of-photo-is-required-for-the-passport"],
+    ["Passport Act and Rules (official downloads)", "https://nepalpassport.gov.np/downloads"],
     ["National Identity Number requirement", "https://nepalpassport.gov.np/en/process/is-national-identity-card-mandatory-for-passport"],
   ],
   np: [
@@ -17,6 +18,7 @@ const official = {
     ["राहदानी दस्तुर", "https://nepalpassport.gov.np/process/-41"],
     ["आधिकारिक FAQ", "https://nepalpassport.gov.np/process/-27"],
     ["राहदानीको फोटो सम्बन्धी निर्देशन", "https://nepalpassport.gov.np/process/process-47"],
+    ["राहदानी ऐन २०७६ र नियमावली २०७७ (आधिकारिक डाउनलोड)", "https://nepalpassport.gov.np/downloads"],
     ["राष्ट्रिय परिचय नम्बर (NIN) सम्बन्धी निर्देशन", "https://nepalpassport.gov.np/process/process-46"],
   ],
 };
@@ -85,7 +87,7 @@ export default function PassportGuideSections({ lang }) {
 
       <section className="panel">
         <h2>{np ? "राहदानी विभागमा प्रकाशित दस्तुर" : "Fees published for the Department of Passports"}</h2>
-        <p>{np ? "तलको तालिका राहदानी विभागको आधिकारिक शुल्क पृष्ठमा प्रकाशित दर हो। यो जिल्ला/इलाका प्रशासन कार्यालयको नियमित सेवाको शुल्क भनेर नबुझ्नुहोस्। आवेदन गर्ने केन्द्र र सेवाको प्रकारअनुसार अन्तिम रकम फरक हुन सक्छ; भुक्तानीअघि आधिकारिक पोर्टल/कार्यालयमा पुनः पुष्टि गर्नुहोस्।" : "The table below reproduces the rates published for the Department of Passports. Do not assume these are the regular-service fees at every DAO/AAO. The final amount depends on the service and enrollment centre; verify before payment."}</p>
+        <p>{np ? "जिल्ला/इलाका प्रशासन कार्यालयको नियमित नयाँ/नवीकरण सेवामा ३४ पृष्ठको रु. ५,००० र ६६ पृष्ठको रु. १०,००० दर सरकारी जिल्ला प्रशासन कार्यालयको सेवा पृष्ठमा प्रकाशित छ। कार्यालयअनुसार आवेदन अघि पुष्टि गर्नुहोस्। तलको छुट्टै तालिका राहदानी विभाग, त्रिपुरेश्वरको शुल्क हो; जिल्लाको शुल्क होइन।" : "A government DAO service page publishes regular new/renewal fees of NPR 5,000 for 34 pages and NPR 10,000 for 66 pages. Confirm with your own DAO before applying. The separate table below is for the Department of Passports in Tripureshwor, not DAO/AAO regular service."}</p>
         <div className="table-wrap">
           <table>
             <thead><tr><th>{np ? "आवेदन प्रकार" : "Application type"}</th><th>34 {np ? "पृष्ठ" : "pages"}</th><th>66 {np ? "पृष्ठ" : "pages"}</th></tr></thead>
