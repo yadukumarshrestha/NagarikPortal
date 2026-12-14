@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { ArrowLeft, ExternalLink } from "lucide-react";
 import { lp } from "@/lib/site";
+import JsonLd from "@/components/JsonLd";
 
 const official = {
   en: "https://nepalpassport.gov.np/en/process/process-40",
@@ -100,6 +101,19 @@ export default function PassportTopicView({ lang, category }) {
     ["faq", np ? "प्रश्नोत्तर" : "FAQs"],
   ];
   const stepTitle = (i) => np ? `चरण ${String(i + 1).padStart(2, "०")}` : `Step ${String(i + 1).padStart(2, "0")}`;
+  const pageUrl = `https://yadukumarshrestha.com.np${lp(lang, `/services/passport/${category.slug}`)}`;
+  const howToSchema = {
+    "@context": "https://schema.org",
+    "@type": "HowTo",
+    "@id": `${pageUrl}#howto`,
+    "name": category.title,
+    "inLanguage": np ? "ne-NP" : "en",
+    "step": [
+      { "@type": "HowToStep", "position": 1, "name": np ? "आधिकारिक पोर्टल खोल्नुहोस्" : "Open the official portal", "text": np ? "राहदानी विभागको वेबसाइटबाट Apply for Passport खोल्नुहोस्।" : "Open Apply for Passport from the Department of Passports website." },
+      ...d.form.map((item, i) => ({ "@type": "HowToStep", "position": i + 2, "name": stepTitle(i), "text": item, "url": `${pageUrl}#passport-step-${i + 1}` })),
+      { "@type": "HowToStep", "position": d.form.length + 2, "name": np ? "दर्ता केन्द्रमा उपस्थित हुनुहोस्" : "Attend the enrolment centre", "text": d.visit.join(" ") }
+    ]
+  };
   return (
     <div className="detail">
       <div className="container">
