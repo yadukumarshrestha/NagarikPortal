@@ -7,6 +7,8 @@ const official = {
     ["Passport revenue / fees", "https://nepalpassport.gov.np/en/process/process-25"],
     ["Frequently asked questions", "https://nepalpassport.gov.np/en/process/process-26"],
     ["Passport photo guidance", "https://nepalpassport.gov.np/en/process/what-kind-of-photo-is-required-for-the-passport"],
+    ["Online payment portal (Department expedited service)", "https://nepalpassport.gov.np/online-payment"],
+    ["Department system notice (updated 4 July 2026)", "https://nepalpassport.gov.np/updates/update-54"],
     ["Passport Act and Rules (official downloads)", "https://nepalpassport.gov.np/downloads"],
     ["National Identity Number requirement", "https://nepalpassport.gov.np/en/process/is-national-identity-card-mandatory-for-passport"],
   ],
@@ -18,6 +20,8 @@ const official = {
     ["राहदानी दस्तुर", "https://nepalpassport.gov.np/process/-41"],
     ["आधिकारिक FAQ", "https://nepalpassport.gov.np/process/-27"],
     ["राहदानीको फोटो सम्बन्धी निर्देशन", "https://nepalpassport.gov.np/process/process-47"],
+    ["विभागको अनलाइन भुक्तानी पोर्टल (द्रुत सेवा)", "https://nepalpassport.gov.np/online-payment"],
+    ["विभागको नयाँ प्रणालीसम्बन्धी सूचना (४ जुलाई २०२६)", "https://nepalpassport.gov.np/updates/update-54"],
     ["राहदानी ऐन २०७६ र नियमावली २०७७ (आधिकारिक डाउनलोड)", "https://nepalpassport.gov.np/downloads"],
     ["राष्ट्रिय परिचय नम्बर (NIN) सम्बन्धी निर्देशन", "https://nepalpassport.gov.np/process/process-46"],
   ],
@@ -99,7 +103,7 @@ export default function PassportGuideSections({ lang }) {
             </tbody>
           </table>
         </div>
-        <p className="notice">{np ? "द्रुत सेवाको थप दस्तुरबारे विभागको नेपाली र अंग्रेजी पृष्ठमा ६६ पृष्ठको राहदानीका लागि फरक रकम उल्लेख छ। कुल रकम यहाँ अनुमान गरिएको छैन; भुक्तानीअघि विभागको हालको सूचना र आधिकारिक भुक्तानी स्क्रिन जाँच गर्नुहोस्।" : "The Department’s Nepali and English pages show different 66-page expedited surcharges. No total is calculated here; verify the latest Department notice and official payment screen before paying."}</p>
+        <p className="notice">{np ? "द्रुत सेवाको थप दस्तुरबारे विभागको नेपाली र अंग्रेजी पृष्ठमा ६६ पृष्ठको राहदानीका लागि फरक रकम उल्लेख छ। कुल रकम यहाँ अनुमान गरिएको छैन; भुक्तानीअघि विभागको हालको सूचना र आधिकारिक भुक्तानी स्क्रिन जाँच गर्नुहोस्। विभागको अनलाइन भुक्तानी पोर्टल द्रुत सेवाका लागि मात्र हो; DAO/AAO को नियमित सेवाका आवेदकले उक्त पोर्टल प्रयोग नगर्नुहोस्। राजस्व खातामा रकम जम्मा भएपछि भुक्तानी फिर्ता/रद्द नहुने विभागको सर्त छ।" : "The Department’s Nepali and English pages show different 66-page expedited surcharges. No total is calculated here; verify the latest Department notice and official payment screen before paying. The Department’s online payment portal says online payment is only for its expedited service; regular DAO/AAO applicants should not use that portal. Once revenue is deposited, the payment cannot be reversed or refunded."}</p>
       </section>
 
       <section className="panel">
