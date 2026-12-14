@@ -1011,7 +1011,7 @@ export const services = [
       en: [
         "Original Nepali citizenship certificate (adult applicants) or original Minor Identity Card.",
         "National Identity Number (NIN) for applicants aged 16 or above applying in Nepal. NIN is not mandatory for applicants under 16 or applications through Nepali missions abroad.",
-        "Current/previous Nepali passport in original, if applying for renewal or replacement.",
+        "Original current/expired passport for renewal, or damaged passport for a damaged-passport replacement. For a lost/stolen passport, follow the application centre’s loss-reporting instructions.",
         "Pre-enrollment application PDF containing the barcode and QR code (printed copy preferred; original downloaded PDF on a phone is accepted, not a screenshot).",
         "For a minor: district/area administration verification and parents’ citizenship documents as applicable; additional documents depend on the minor’s case.",
         "Bank voucher or revenue payment receipt, as applicable to the selected service and enrollment centre.",
@@ -1019,7 +1019,7 @@ export const services = [
       np: [
         "वयस्कको हकमा नेपाली नागरिकताको सक्कल प्रमाणपत्र वा नाबालकको हकमा सक्कल नाबालक परिचयपत्र।",
         "नेपालभित्र आवेदन दिने १६ वर्ष वा सोभन्दा माथिका आवेदकको राष्ट्रिय परिचय नम्बर (NIN)। १६ वर्षमुनिका र विदेशस्थित नेपाली नियोगबाट आवेदन दिनेमा NIN अनिवार्य छैन।",
-        "नवीकरण वा प्रतिस्थापनका लागि हालको/पुरानो नेपाली राहदानीको सक्कल प्रति।",
+        "नवीकरणका लागि हालको/म्याद सकिएको राहदानीको सक्कल, वा बिग्रिएको राहदानी प्रतिस्थापनका लागि बिग्रिएको राहदानी। हराएको/चोरी भएको अवस्थामा आवेदन केन्द्रको निर्देशन पालना गर्नुहोस्।",
         "बारकोड र QR कोड भएको Pre-enrollment फारामको PDF (प्रिन्ट गरेको प्रति प्राथमिक; मोबाइलमा ल्याउँदा मूल डाउनलोड गरिएको PDF, Screenshot होइन)।",
         "नाबालकका लागि अवस्था अनुसार जिल्ला/इलाका प्रशासन कार्यालयको प्रमाणीकरण र बाबुआमाको नागरिकता लगायत थप कागजात।",
         "सम्बन्धित सेवा र दर्ता केन्द्रले तोकेअनुसार बैंक भौचर वा राजस्व भुक्तानी रसिद।",
@@ -1027,7 +1027,7 @@ export const services = [
     },
     steps: {
       en: [
-        { title: "Prepare your documents and identify the correct service", text: "Check whether you need First Issuance, Renewal, Lost/Stolen Replacement, Damaged Replacement or and keep your original documents ready." },
+        { title: "Prepare your documents and identify the correct service", text: "Check whether you need First Issuance, Renewal, Lost/Stolen Replacement or Damaged Replacement. Keep the required original documents ready." },
         { title: "Open the official pre-enrollment portal", text: "Use the Department of Passports portal at emrtds.nepalpassport.gov.np. Read the instructions, complete the required verification and start a new application." },
         { title: "Choose the application type and passport booklet", text: "Select the correct application type, then choose 34 or 66 pages according to your travel needs." },
         { title: "Select the enrollment centre and appointment", text: "Choose the eligible DAO/AAO, Department of Passports for urgent service, or the relevant Nepali mission abroad. Select an available date and time." },
