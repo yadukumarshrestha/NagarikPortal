@@ -101,6 +101,21 @@ export default function PassportTopicView({ lang, category }) {
     ["faq", np ? "प्रश्नोत्तर" : "FAQs"],
   ];
   const stepTitle = (i) => np ? `चरण ${String(i + 1).padStart(2, "०")}` : `Step ${String(i + 1).padStart(2, "0")}`;
+  const commonPortalSteps = np ? [
+    "राहदानी विभागको आधिकारिक वेबसाइट खोल्नुहोस् र Apply for Passport चयन गरी Pre-enrollment Portal मा जानुहोस्।",
+    "निर्देशन पढ्नुहोस्, सहमति/स्वीकृति checkbox टिक गर्नुहोस् र Next थिच्नुहोस्।",
+    "स्क्रिनमा मागिएको CAPTCHA सही भरी अगाडि बढ्नुहोस्।",
+    "Data Privacy Consent पढेर स्वीकार गर्नुहोस्।",
+    "आवेदनको देश, प्रदेश, जिल्ला र Enrollment Location छान्नुहोस्; उपलब्ध Appointment मिति/समय जाँचेर बुक गर्नुहोस्।",
+    "त्यसपछि आफ्नो आवेदन प्रकारअनुसार बाँकी विवरण, कागजात Upload र Submit प्रक्रिया पूरा गर्नुहोस्।"
+  ] : [
+    "Open the Department of Passports website, select Apply for Passport and continue to the Pre-enrollment Portal.",
+    "Read the instructions, tick the acknowledgement/consent checkbox and select Next.",
+    "Complete the CAPTCHA shown by the portal.",
+    "Read and accept the Data Privacy Consent to continue.",
+    "Choose the application country, province, district and enrolment location; select an available appointment date/time.",
+    "Continue with the service-specific form, document uploads and submission."
+  ];
   const pageUrl = `https://yadukumarshrestha.com.np${lp(lang, `/services/passport/${category.slug}`)}`;
   const howToSchema = {
     "@context": "https://schema.org",
@@ -143,6 +158,9 @@ export default function PassportTopicView({ lang, category }) {
           </section>
                     <section id="online-steps"><h2>{t.form}</h2>
             <p>{np ? "आधिकारिक Pre-enrollment पोर्टलमा गएर तलका चरण पालना गर्नुहोस्। स्क्रिनमा देखिएका field/विकल्प समयअनुसार बदलिन सक्छन्; पोर्टलले मागेको विवरणलाई प्राथमिकता दिनुहोस्।" : "Open the official pre-enrollment portal and follow these steps. Field labels and available choices can change; follow the live portal where it differs."}</p>
+            <h3>{np ? "पोर्टल सुरु गर्ने साझा चरणहरू" : "Common steps to start the portal"}</h3>
+            <div className="passport-step-list">{commonPortalSteps.map((item, i) => <article className="passport-step-card" key={`portal-${i}`}><span className="passport-step-number">{stepTitle(i)}</span><p>{item}</p></article>)}</div>
+            <h3>{np ? "तपाईंको आवेदन प्रकारअनुसारका चरणहरू" : "Steps for your application type"}</h3>
             <div className="passport-step-list">{d.form.map((item, i) => <article className="passport-step-card" id={`passport-step-${i + 1}`} key={i}><span className="passport-step-number">{stepTitle(i)}</span><p>{item}</p></article>)}</div>
             <h3>{np ? "फारामका मुख्य विवरण कसरी लेख्ने?" : "How to fill the main personal-detail fields"}</h3>
             <div className="table-wrap"><table><thead><tr><th>{np ? "Portal Field" : "Portal field"}</th><th>{np ? "अर्थ" : "Meaning"}</th><th>{np ? "के विवरण भर्ने?" : "What to enter"}</th></tr></thead><tbody>{(np ? [
