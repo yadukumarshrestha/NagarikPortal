@@ -154,7 +154,7 @@ export default function PassportTopicView({ lang, category }) {
             <div className="video-embed" style={{ position: "relative", paddingBottom: "56.25%", height: 0, overflow: "hidden", borderRadius: "14px" }}>
               <iframe src="https://www.youtube-nocookie.com/embed/9CDAb9DI40s" title={np ? "नेपाल ePassport फाराम भर्ने भिडियो" : "Nepal ePassport form filling tutorial"} loading="lazy" referrerPolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowFullScreen style={{ position: "absolute", inset: 0, width: "100%", height: "100%", border: 0 }} />
             </div>
-            <p><a href="https://www.youtube.com/watch?v=tqN83o9CaKQ" target="_blank" rel="noopener noreferrer">{np ? "अर्को २०२६ को चरणबद्ध भिडियो हेर्नुहोस्" : "Watch another 2026 step-by-step tutorial"} <ExternalLink size={14} /></a></p>
+            <p><a href="https://www.youtube.com/watch?v=-8L9vpwZNl0" target="_blank" rel="noopener noreferrer">{np ? "राहदानी विभागको आधिकारिक आवेदन भिडियो हेर्नुहोस्" : "Watch the Department of Passports’ official application video"} <ExternalLink size={14} /></a></p>
             <p><a href="https://youtu.be/lM2eb1rq1lY" target="_blank" rel="noopener noreferrer">{np ? "जिल्ला प्रशासन कार्यालयले सिफारिस गरेको पुरानो फाराम भर्ने भिडियो" : "Older form-filling video linked by a District Administration Office"} <ExternalLink size={14} /></a></p>
           </section>
                     <section id="online-steps"><h2>{t.form}</h2>
