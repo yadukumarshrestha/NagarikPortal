@@ -97,6 +97,7 @@ export default function PassportTopicView({ lang, category }) {
     ["enrolment-centre", t.visit],
     ["fees", t.fees],
     ["important-notes", t.note],
+    ["faq", np ? "प्रश्नोत्तर" : "FAQs"],
   ];
   const stepTitle = (i) => np ? `चरण ${String(i + 1).padStart(2, "०")}` : `Step ${String(i + 1).padStart(2, "0")}`;
   return (
@@ -130,34 +131,34 @@ export default function PassportTopicView({ lang, category }) {
             <p>{np ? "आधिकारिक Pre-enrollment पोर्टलमा गएर तलका चरण पालना गर्नुहोस्। स्क्रिनमा देखिएका field/विकल्प समयअनुसार बदलिन सक्छन्; पोर्टलले मागेको विवरणलाई प्राथमिकता दिनुहोस्।" : "Open the official pre-enrollment portal and follow these steps. Field labels and available choices can change; follow the live portal where it differs."}</p>
             <div className="passport-step-list">{d.form.map((item, i) => <article className="passport-step-card" id={`passport-step-${i + 1}`} key={i}><span className="passport-step-number">{stepTitle(i)}</span><p>{item}</p></article>)}</div>
             <h3>{np ? "फारामका मुख्य विवरण कसरी लेख्ने?" : "How to fill the main personal-detail fields"}</h3>
-            {bullets(np ? [
-              "Given Name: नागरिकता/नाबालक परिचयपत्रमा भएको नाममध्ये थरबाहेकको पहिलो र बीचका नाम लेख्नुहोस्। Mr./Ms./Dr. जस्ता उपाधि वा विशेष चिन्ह नराख्नुहोस्।",
-              "Surname: नागरिकता/नाबालक परिचयपत्रमा भएको थर लेख्नुहोस्। एकभन्दा बढी थर भए सबै लेख्नुहोस्; थरमा dot (.) भए dot नराखी लेख्नुहोस्। थर नभए Given Name कै नाम लेख्नुहोस्।",
-              "Place of Birth: नेपालमा जन्मेको भए जन्मस्थानको जिल्ला; विदेशमा जन्मेको भए जन्मेको देश छान्नुहोस्/लेख्नुहोस्।",
-              "Nationality: सामान्य नेपाली आवेदकले NEPALI लेख्नुहोस्।",
-              "Date of Birth: AD मिति नागरिकता/नाबालक परिचयपत्रको जन्ममितिबाट Gregorian पात्रोमा रूपान्तरण गरी लेख्नुहोस्; BS मिति पनि कागजातसँग मिलाउनुहोस्।",
-              "Sex: नागरिकतामा भएको अनुसार M, F वा X छान्नुहोस्।",
-              "Address: नागरिकता वा राष्ट्रिय परिचयपत्रअनुसार प्रदेश, जिल्ला, नगरपालिका/गाउँपालिका, वडा र उपलब्ध भए टोल/सडक लेख्नुहोस्। बसाइँसराइ भएको भए नयाँ ठेगानाको Migration Certificate अपलोड गर्नुहोस्।",
-              "Email / Phone: चलिरहेको Email र देशको कोडसहित सक्रिय मोबाइल नम्बर लेख्नुहोस्; राहदानी तयार/अस्वीकृत अवस्थाको सूचना यहीँ आउन सक्छ।",
-              "Citizenship/Minor ID: नम्बर, जारी मिति (BS) र जारी जिल्ला लेख्नुहोस्। नम्बर १४ अंकभन्दा लामो भए दायाँबाट अन्तिम १४ अंक मात्र राख्नुहोस्।",
-              "NIN: राष्ट्रिय परिचय नम्बर लेख्नुहोस्।",
-              "Latest Passport: पहिले राहदानी/Travel Document लिएको भए पछिल्लो नम्बर, जारी मिति र जारी भएको स्थान लेख्नुहोस्। हस्तलिखित राहदानी मात्र भएको भए त्यसको नम्बर उल्लेख गर्नु आवश्यक छैन।",
-              "Father’s Full Name / Mother’s Full Name: नागरिकतामा उल्लेख भएअनुसार बाबु र आमाको पूरा नाम लेख्नुहोस्।"
+            <div className="table-wrap"><table><thead><tr><th>{np ? "Portal Field" : "Portal field"}</th><th>{np ? "अर्थ" : "Meaning"}</th><th>{np ? "के विवरण भर्ने?" : "What to enter"}</th></tr></thead><tbody>{(np ? [
+              ["Given Name", "थरबाहेकको पहिलो/बीचको नाम", "आधिकारिक परिचयपत्रमा भएको नामअनुसार; उपाधि नथप्ने।"],
+              ["Surname", "थर", "कागजातमा भएको थर; थर नभए विभागको निर्देशन पालना गर्ने।"],
+              ["Place of Birth", "जन्मस्थान", "नेपालमा जन्मेको भए जिल्ला; विदेशमा जन्मेको भए वास्तविक जन्मदेश।"],
+              ["Nationality", "राष्ट्रियता", "सामान्य नेपाली आवेदकका लागि NEPALI।"],
+              ["Date of Birth", "जन्ममिति", "आधिकारिक कागजातको मिति सही Gregorian/AD ढाँचामा रूपान्तरण गरी जाँच्ने।"],
+              ["Sex", "लिङ्ग", "नागरिकतामा देखिएअनुसार उपलब्ध M/F/X विकल्प।"],
+              ["Citizenship / Minor ID", "नागरिकता/नाबालक परिचयपत्र", "नम्बर, जारी मिति र जारी जिल्ला कागजातसँग मिलाउने।"],
+              ["National Identity Number", "राष्ट्रिय परिचय नम्बर", "नेपालभित्र आवेदन गर्दा लागू हुने NIN विवरण प्रविष्ट गर्ने।"],
+              ["Address", "ठेगाना", "प्रदेश, जिल्ला, स्थानीय तह, वडा र मागिएका टोल/सडक विवरण।"],
+              ["Email / Phone", "सम्पर्क विवरण", "सक्रिय इमेल र देशको कोडसहित मोबाइल नम्बर।"],
+              ["Father / Mother", "बाबु/आमाको नाम", "आधिकारिक प्रमाणमा भएको पूरा नाम।"],
+              ["Previous Passport", "पुरानो राहदानी", "Renewal/Replacement मा पुरानो राहदानीको विवरण जस्ताको तस्तै।"]
             ] : [
-              "Given name: Enter first and middle names, excluding the surname, as supported by your identity documents. Do not add titles (Mr./Ms./Dr.) or symbols.",
-              "Surname: Enter the surname shown on citizenship/Minor ID. Include multiple surnames; omit dots in a surname. If there is no surname, repeat the given name.",
-              "Place of Birth: Enter the district if born in Nepal, or select/enter the country if born abroad.",
-              "Nationality: Enter NEPALI for an ordinary Nepali applicant.",
-              "Date of Birth: Convert the date on citizenship/Minor ID to Gregorian (AD) and ensure the BS date also matches the document.",
-              "Sex: Select M, F or X as shown on citizenship.",
-              "Address: Enter province, district, municipality/rural municipality, ward and available locality/street as shown on citizenship/NID. If relocated, upload the Migration Certificate for the new address.",
-              "Email / Phone: Enter a working email and active phone number with country code; status notifications may be sent there.",
-              "Citizenship/Minor ID: Enter its number, issue date (BS) and issuing district. If the number exceeds 14 digits, enter the last 14 digits from the right.",
-              "NIN: Enter your National Identity Number.",
-              "Latest Passport: If you held a passport/travel document, enter the latest number, issue date and place of issue. A handwritten passport number alone need not be entered.",
-              "Father’s Full Name / Mother’s Full Name: Enter both parents’ full names as shown on your citizenship certificate."
-            ])}
-          </section>
+              ["Given Name", "First and middle names", "Match the official identity document; do not add titles."],
+              ["Surname", "Family name", "Use the surname shown on the official document."],
+              ["Place of Birth", "Birth location", "Use the district for a Nepal birth or the actual country for a foreign birth."],
+              ["Nationality", "Nationality", "NEPALI for an ordinary Nepali applicant."],
+              ["Date of Birth", "Date of birth", "Convert the official date to Gregorian/AD accurately."],
+              ["Sex", "Sex marker", "Choose the available M/F/X value matching the citizenship record."],
+              ["Citizenship / Minor ID", "Identity document", "Match number, issue date and issuing district."],
+              ["National Identity Number", "NIN", "Enter applicable NIN details when applying within Nepal."],
+              ["Address", "Residential address", "Enter province, district, local level, ward and requested locality."],
+              ["Email / Phone", "Contact details", "Use an active email and phone number with country code."],
+              ["Father / Mother", "Parents' names", "Use full names supported by official records."],
+              ["Previous Passport", "Previous passport details", "For renewal/replacement, copy details exactly from the previous passport."]
+            ]).map(([field, meaning, instruction]) => <tr key={field}><td><strong>{field}</strong></td><td>{meaning}</td><td>{instruction}</td></tr>)}</tbody></table></div>
+            <p className="notice">{np ? "फाराममा देखिने वास्तविक field र अनिवार्य चिन्ह पोर्टलको संस्करणअनुसार फरक हुन सक्छ। अनुमान गरेर विवरण नभर्नुहोस्; आधिकारिक कागजात र Live Portal लाई प्राथमिकता दिनुहोस्।" : "Visible fields and required markers can vary by portal version. Never guess a value; follow your official documents and the live portal."}</p></section>
           <section id="enrolment-centre"><h2>{t.visit}</h2>{list(d.visit)}</section>
           <section id="fees"><h2>{t.fees}</h2>
             <p>{np ? "तलका दर राहदानी विभागको प्रकाशित शुल्क तालिकाअनुसार हुन्। उमेरको गणना र सेवा प्रकार आवेदनको दिनको आधिकारिक नियमअनुसार पुष्टि गर्नुहोस्।" : "The following amounts are from the Department’s published fee table. Confirm age category and service type under the rules in force on the application date."}</p>
@@ -174,6 +175,22 @@ export default function PassportTopicView({ lang, category }) {
             <h3>{t.upload}</h3><p>{t.uploadText}</p>
             <h3>{t.timeline}</h3><p>{t.timelineText}</p>
             <h3>{t.last}</h3><p>{t.lastText}</p>
+          </section>
+          <section id="faq">
+            <h2>{np ? "बारम्बार सोधिने प्रश्नहरू" : "Frequently asked questions"}</h2>
+            {(np ? [
+              ["Submit गरेपछि गल्ती सच्याउन मिल्छ?", "फोटो खिचेर फाराममा दस्तखत/अन्तिम स्वीकृति दिनुअघि Verification वा Live Enrolment कर्मचारीलाई सच्याउन अनुरोध गर्नुहोस्। अन्तिम स्वीकृतिपछि प्रक्रिया रद्द वा नयाँ आवेदन आवश्यक पर्न सक्छ।"],
+              ["Appointment को दिन के लैजाने?", "बारकोड र QR भएको पूरा PDF, नागरिकता/नाबालक परिचयपत्रको सक्कल, लागू हुने NIN विवरण, पुरानो राहदानी भए त्यसको सक्कल र राजस्व रसिद/भौचर लैजानुहोस्।"],
+              ["३४ वा ६६ पृष्ठमध्ये कुन रोज्ने?", "धेरै यात्रा गरी थप भिसा/प्रवेश छापका लागि पृष्ठ चाहिने सम्भावना भए ६६ पृष्ठ रोज्न सकिन्छ। दुवैको राहदानी मान्यता समान हुन्छ।"],
+              ["राहदानी हराएर पछि भेटिए के गर्ने?", "हराएको/चोरी भएको भनी रिपोर्ट गरिएको राहदानी प्रयोग गरेर यात्रा नगर्नुहोस्। नजिकको आवेदन केन्द्रलाई जानकारी दिनुहोस्।"],
+              ["जिल्ला प्रशासन कार्यालयबाट द्रुत सेवा पाइन्छ?", "पाइँदैन। DAO/AAO मा नियमित सेवा हुन्छ; द्रुत सेवा राहदानी विभाग, त्रिपुरेश्वरबाट मात्र उपलब्ध हुन्छ।"]
+            ] : [
+              ["Can I correct a form after submitting it?", "Ask the verification or live-enrolment officer to correct it before the photograph is taken and the form is signed/finally approved. After final approval, cancellation or a fresh application may be required."],
+              ["What should I bring to my appointment?", "Bring the complete barcode/QR application PDF, original citizenship/Minor ID, applicable NIN details, previous passport if any, and the applicable revenue receipt/voucher."],
+              ["Should I choose 34 or 66 pages?", "Choose 66 pages if you expect to need more visa/entry stamp pages. Both booklet sizes have the same passport validity."],
+              ["What if my reported lost passport is later found?", "Do not use a passport reported lost or stolen for travel, even if recovered. Inform the nearest application centre."],
+              ["Can I get expedited service at a DAO?", "No. Regular service is available at DAOs/AAOs; expedited service is available at the Department of Passports in Tripureshwor."]
+            ]).map(([question, answer]) => <article className="passport-faq-item" key={question}><h3>{question}</h3><p>{answer}</p></article>)}
           </section>
           <div className="detail-actions">
             <a className="btn btn-primary" href="https://emrtds.nepalpassport.gov.np/" target="_blank" rel="noopener noreferrer">{np ? "आधिकारिक Pre-enrollment खोल्नुहोस्" : "Open official pre-enrollment"} <ExternalLink size={15} /></a>
