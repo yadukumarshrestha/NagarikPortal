@@ -8,7 +8,7 @@ import NidSubNav from "@/components/NidSubNav";
 import AdSlot from "@/components/AdSlot";
 import JsonLd from "@/components/JsonLd";
 import { serviceFaqs } from "@/data/nidFaqs";
-import PassportGuideSections from "@/components/PassportGuideSections";
+import PassportLandingView from "@/components/PassportLandingView";
 import { dict } from "@/lib/i18n";
 import { site, lp } from "@/lib/site";
 import { buildBreadcrumbNode, buildFaqNode, buildWebPageNode } from "@/lib/seo";
@@ -107,6 +107,10 @@ export default function ServiceView({ lang, s }) {
       ...(faqs.length > 0 ? [buildFaqNode({ id: `${url}#faq`, url, faqs })] : []),
     ],
   };
+
+  if (s.slug === "passport") {
+    return <PassportLandingView lang={lang} s={s} schema={schema} faqs={faqs} />;
+  }
 
   return (
     <div className="detail">
