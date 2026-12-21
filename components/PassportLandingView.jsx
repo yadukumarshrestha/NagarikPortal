@@ -29,6 +29,8 @@ export default function PassportLandingView({ lang, s, schema, faqs }) {
   const np = lang === "np";
   const t = dict[lang];
   const startUrl = "https://emrtds.nepalpassport.gov.np/";
+  const statusUrl = "https://nepalpassport.gov.np/";
+  const mapUrl = "https://www.google.com/maps/search/?api=1&query=Department+of+Passports+Tripureshwor+Kathmandu+Nepal";
   return (
     <div className="detail passport-landing">
       <JsonLd data={schema} />
@@ -52,6 +54,18 @@ export default function PassportLandingView({ lang, s, schema, faqs }) {
             <p className="passport-independent-note">{np ? "यो सरकारी वेबसाइट होइन; आधिकारिक निर्देशनलाई आधार मानेर तयार गरिएको स्वतन्त्र जानकारीमूलक गाइड हो।" : "This is an independent information guide, not a government website."}</p>
           </div>
           <div className="passport-hero-image"><ServiceImage src={s.image} alt={s.name + " — " + s.altName} emoji={s.emoji} fit={s.imageFit} /></div>
+        </section>
+
+        <section className="passport-quick-facts" aria-label={np ? "राहदानीको मुख्य जानकारी" : "Passport quick facts"}>
+          <article><strong>{np ? "रु. ५,०००" : "NPR 5,000"}</strong><span>{np ? "DAO/AAO मा सामान्य नयाँ/नवीकरण शुल्क (१० वर्ष माथि)" : "Regular new/renewal fee at DAO/AAO (age 10+)"}</span></article>
+          <article><strong>{np ? "१५–४५ दिन" : "15–45 days"}</strong><span>{np ? "DAO/AAO बाट सामान्यतया लाग्ने समय" : "Typical DAO/AAO processing window"}</span></article>
+          <article><strong>{np ? "१६ वर्ष+" : "Age 16+"}</strong><span>{np ? "नेपालमा आवेदन गर्दा NIN अनिवार्य" : "NIN required when applying in Nepal"}</span></article>
+        </section>
+
+        <section className="passport-apply-links" aria-label={np ? "अनलाइन सेवा" : "Online services"}>
+          <h2>{np ? "अनलाइन राहदानी सेवा" : "Online passport services"}</h2>
+          <p>{np ? <>आधिकारिक <a href={startUrl} target="_blank" rel="noopener noreferrer">Passport application form (e-Passport online registration)</a> भर्नुहोस् र त्यहीँ उपलब्ध मिति/समयबाट <a href={startUrl} target="_blank" rel="noopener noreferrer">passport appointment</a> बुक गर्नुहोस्। आवेदनको अवस्था हेर्न <a href={statusUrl} target="_blank" rel="noopener noreferrer">passport status check / Check passport status</a> खोल्नुहोस्।</> : <>Complete the official <a href={startUrl} target="_blank" rel="noopener noreferrer">Passport application form (e-Passport online registration)</a>, book a <a href={startUrl} target="_blank" rel="noopener noreferrer">passport appointment</a> in the portal, or use the Department website to <a href={statusUrl} target="_blank" rel="noopener noreferrer">check passport status</a>.</>}</p>
+          <p className="passport-inline-note">{np ? <>फाराम भर्नुअघि <a href="https://nepalpassport.gov.np/process/-6" target="_blank" rel="noopener noreferrer">राहदानी विभागको आधिकारिक फाराम भर्ने निर्देशन</a> पढ्नुहोस्।</> : <>Before starting, read the <a href="https://nepalpassport.gov.np/en/process/process-40" target="_blank" rel="noopener noreferrer">Department of Passports application instructions</a>.</>}</p>
         </section>
 
         <section className="passport-choice-section" id="categories">
@@ -83,6 +97,38 @@ export default function PassportLandingView({ lang, s, schema, faqs }) {
               {s.steps.map((step, index) => <li key={step.title}><span>{index + 1}</span><div><strong>{step.title}</strong><p>{step.text}</p></div></li>)}
             </ol>
           </article>
+        </section>
+
+        <section className="passport-local-info" id="fees">
+          <div>
+            <span className="passport-step-label">{np ? "शुल्क र समय" : "FEES & PROCESSING TIME"}</span>
+            <h2>{np ? "DAO / AAO बाट राहदानी बनाउँदा" : "Applying through a DAO / AAO"}</h2>
+            <p>{np ? <>१० वर्ष वा सोभन्दा माथिका आवेदकको सामान्य नयाँ वा नवीकरण आवेदनमा जिल्ला/इलाका प्रशासन कार्यालयको शुल्क <strong>रु. ५,०००</strong> हो। विभागको प्रकाशित FAQ अनुसार DAO/AAO बाट राहदानी आउन सामान्यतया <strong>१५ देखि ४५ दिन</strong> लाग्न सक्छ—करिब एक महिना वा बढी समय छुट्याउनुहोस्। जिल्लाको दूरी, ढुवानी र आवेदन चापले समय फरक पार्न सक्छ।</> : <>For applicants aged 10 or above, the published fee schedule lists <strong>NPR 5,000</strong> for a regular new or renewal application through a District/Area Administration Office. The Department’s FAQ gives a <strong>15–45 day</strong> processing window—allow around one month or longer. Actual timing can vary with location, transport and workload.</>}</p>
+            <p className="passport-inline-note">{np ? <>नाबालक, हराएको/बिग्रिएको राहदानी वा अन्य विशेष अवस्थाको शुल्क फरक हुन सक्छ। भुक्तानीअघि <a href={officialLinks[lang][2]} target="_blank" rel="noopener noreferrer">आधिकारिक शुल्क तालिका</a> र सम्बन्धित कार्यालयबाट पुष्टि गर्नुहोस्।</> : <>Fees differ for minors, lost/damaged passports and other cases. Confirm the <a href={officialLinks[lang][2]} target="_blank" rel="noopener noreferrer">official fee schedule</a> and your enrolment centre before payment.</>}</p>
+          </div>
+          <div>
+            <span className="passport-step-label">{np ? "त्रिपुरेश्वर, काठमाडौं" : "TRIPURESHWOR, KATHMANDU"}</span>
+            <h2>{np ? "राहदानी विभाग कहाँ छ?" : "Where is the Department of Passports?"}</h2>
+            <p>{np ? "राहदानी विभाग, त्रिपुरेश्वर, काठमाडौं, नेपाल। यहाँ विभागबाट उपलब्ध द्रुत सेवा मात्र सञ्चालन हुन्छ; नियमित सेवा DAO/AAO बाट लिनुहोस्।" : "Department of Passports, Tripureshwor, Kathmandu, Nepal. The Department handles urgent service; regular service is provided through DAOs/AAOs."}</p>
+            <a href={mapUrl} target="_blank" rel="noopener noreferrer">{np ? "Tripureshwor Passport Office Location नक्सामा हेर्नुहोस्" : "View Tripureshwor Passport Office location on map"} <ExternalLink size={14} /></a>
+          </div>
+        </section>
+
+        <section className="passport-photo-info" id="photo">
+          <h2>{np ? "Passport photo requirements: फोटो आफैं लैजानुपर्छ?" : "Passport photo requirements"}</h2>
+          <p>{np ? <>सामान्यतया वयस्कको फोटो दर्ता केन्द्रमै खिचिन्छ; पहिले नै फोटो upload वा passport-size photo बनाउनु पर्दैन। ५ वर्षमुनिका बालबालिकाका लागि भने ३५ × ४५ mm, सेतो पृष्ठभूमि र border नभएको passport-size photo मागिन सक्छ। त्यसैले <strong>create passport size photo online free</strong> गर्ने वेबसाइटबाट बनाएको फोटो वयस्कको आवेदनमा आवश्यक हुँदैन।</> : <>For most applicants, the photograph is captured at the enrolment centre, so adults do not need to upload a passport photo in advance. For children under five, the Department asks for a 35 × 45 mm passport-size photo with a plain white background and no border. An online passport-photo maker is therefore not needed for most adult applications.</>}</p>
+          <a href={np ? "https://nepalpassport.gov.np/process/-35" : "https://nepalpassport.gov.np/en/process/what-kind-of-photo-is-required-for-the-passport"} target="_blank" rel="noopener noreferrer">{np ? "फोटोसम्बन्धी विभागको आधिकारिक निर्देशन" : "Official passport photo instructions"} <ExternalLink size={14} /></a>
+        </section>
+
+        <section className="passport-ranking-info">
+          <h2>{np ? "Henley Passport Index 2026 मा नेपालको राहदानी" : "Nepal in the Henley Passport Index 2026"}</h2>
+          <p>{np ? <>Henley Passport Index 2026 को उपलब्ध ranking अनुसार नेपाली राहदानी ९८औँ स्थानमा र ३४ गन्तव्यमा visa-free access सहित देखाइएको छ। यो यात्रा पहुँचसम्बन्धी अन्तर्राष्ट्रिय सूचक हो; राहदानी आवेदन वा सरकारी शुल्क निर्धारण गर्ने निकाय होइन।</> : <>The available Henley Passport Index 2026 ranking lists Nepal at 98th, with access to 34 destinations without a prior visa. This is an international travel-access index, not an authority for passport applications or government fees.</>}</p>
+          <a href="https://www.henleyglobal.com/passport-index/ranking" target="_blank" rel="noopener noreferrer">{np ? "Henley Passport Index 2026 को पछिल्लो ranking हेर्नुहोस्" : "View the latest Henley Passport Index 2026 ranking"} <ExternalLink size={14} /></a>
+        </section>
+
+        <section className="passport-updates-note">
+          <h2>{np ? "Passport system update र processing pause सम्बन्धी सूचना" : "Passport system updates and processing pauses"}</h2>
+          <p>{np ? <>राहदानी प्रणालीको update, सेवा अवरुद्ध वा processing pause हुन सक्ने सूचना समयअनुसार बदलिन्छ। कुनै pause भएको अनुमान नगर्नुहोस्; आवेदन वा कार्यालय जानुअघि <a href="https://nepalpassport.gov.np/" target="_blank" rel="noopener noreferrer">राहदानी विभागको आधिकारिक सूचना</a> जाँच्नुहोस्।</> : <>System updates, service interruptions and processing pauses are time-sensitive. Do not rely on old social posts; check the <a href="https://nepalpassport.gov.np/en" target="_blank" rel="noopener noreferrer">Department of Passports’ official notices</a> before applying or visiting.</>}</p>
         </section>
 
         <section className="passport-reminder">
