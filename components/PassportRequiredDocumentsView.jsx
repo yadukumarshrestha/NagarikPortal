@@ -15,7 +15,7 @@ const officialLinks = {
   ],
   np: [
     ["नेपालभित्र आवेदन गर्दा आवश्यक कागजात", "https://nepalpassport.gov.np/process/-8"],
-    ["विदेशबाट आवेदन गर्दा आवश्यक कागजात", "https://nepalpassport.gov.np/process/-9"],
+    ["विदेशबाट आवेदन गर्दा आवश्यक कागजात", "https://nepalpassport.gov.np/process/-7"],
     ["राष्ट्रिय परिचय नम्बर (NIN) सम्बन्धी निर्देशन", "https://nepalpassport.gov.np/process/process-46"],
     ["राहदानी आवेदन भर्ने तरिका", "https://nepalpassport.gov.np/process/-6"],
     ["जुनसुकै जिल्लाबाट आवेदन दिन मिल्ने सम्बन्धी सूचना", "https://nepalpassport.gov.np/en/process/i-reside-in-a-district-other-than-the-one-where-i-was-issued-citizenship-can-i-apply-for-a-passport-from-there"],
