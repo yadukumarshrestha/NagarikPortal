@@ -84,6 +84,12 @@ export default function PassportLandingView({ lang, s, schema, faqs }) {
           </div>
         </section>
 
+        <section className="passport-apply-links passport-required-shortcut" id="required-documents">
+          <h2>{np ? "राहदानी बनाउन आवश्यक कागजातको पूरा सूची" : "Complete passport required documents checklist"}</h2>
+          <p>{np ? "वयस्क, नाबालक, नवीकरण, हराएको/बिग्रिएको राहदानी र विदेशबाट आवेदन गर्दा चाहिने कागजात छुट्टाछुट्टै हेर्नुहोस्।" : "See separate document lists for adults, minors, renewal, lost/damaged passports and applications from abroad."}</p>
+          <Link className="btn btn-primary" href={lp(lang, "/services/passport/passport-required-document")}>{np ? "आवश्यक कागजातको पूरा सूची हेर्नुहोस्" : "View complete required documents"} <ArrowRight size={15}/></Link>
+        </section>
+
         <section className="passport-basics-grid">
           <article className="passport-info-card">
             <span className="passport-step-label">{np ? "STEP 2" : "STEP 2"}</span>
