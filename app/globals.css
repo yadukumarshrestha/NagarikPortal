@@ -4651,3 +4651,38 @@ img { max-width: 100%; display: block; }
 .passport-official-guide-note p{margin:0;line-height:1.7;font-size:14px}
 .passport-official-guide-note a{color:var(--crimson);font-weight:750;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:640px){.passport-fee-table{min-width:560px;font-size:12px}.passport-fee-table th,.passport-fee-table td{padding:10px 11px}.passport-fee-table tbody th{min-width:160px}}
+
+
+/* Passport required-documents guide */
+.passport-required-hero{padding:clamp(22px,4vw,40px);margin:12px 0 30px;border:1px solid var(--line);border-radius:20px;background:var(--white);box-shadow:var(--shadow-sm)}
+.passport-required-hero h1{font-family:var(--font-display),serif;font-size:clamp(27px,4vw,40px);line-height:1.2;color:var(--navy);margin:0 0 12px}
+.passport-required-hero .detail-lead{max-width:78ch;margin:0 0 16px}
+.passport-required-note{display:flex;align-items:flex-start;gap:8px;font-size:12.5px;line-height:1.65;color:var(--muted);margin:0}
+.passport-required-note svg{flex:0 0 auto;color:#0f766e;margin-top:2px}
+.passport-required-section{margin:30px 0}
+.passport-required-section .passport-section-heading{margin-bottom:16px}
+.passport-required-section .passport-section-heading h2{font-family:var(--font-display),serif;font-size:clamp(21px,2.6vw,28px);font-weight:400;color:var(--navy);margin:0}
+.passport-required-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.passport-required-card{padding:17px;border:1px solid var(--line);border-radius:14px;background:var(--white)}
+.passport-required-card h3{font-size:15px;line-height:1.45;color:var(--navy);margin:0 0 8px}
+.passport-required-card p{font-size:13.5px;line-height:1.7;color:var(--ink);margin:0}
+.passport-required-list{display:grid;gap:11px;padding-left:22px;margin:14px 0}
+.passport-required-list li{padding-left:4px;line-height:1.75;font-size:14px}
+.passport-required-list a{color:var(--crimson);font-weight:700;text-decoration:underline;text-underline-offset:2px}
+.passport-required-list a svg{display:inline-block;vertical-align:middle}
+.passport-required-actions{display:flex;flex-wrap:wrap;gap:10px;margin:18px 0 0}
+.passport-required-faq{display:grid;gap:0;border:1px solid var(--line);border-radius:14px;background:var(--white);overflow:hidden}
+.passport-required-faq details{padding:15px 17px;border-bottom:1px solid var(--line)}
+.passport-required-faq details:last-child{border-bottom:0}
+.passport-required-faq summary{font-weight:750;color:var(--navy);cursor:pointer;line-height:1.55}
+.passport-required-faq p{margin:10px 0 0;font-size:14px;line-height:1.75;color:var(--ink)}
+.passport-related-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.passport-related-links a{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:12px 14px;border:1px solid var(--line);border-radius:11px;background:var(--white);color:var(--ink);text-decoration:none;font-size:13.5px;font-weight:700}
+.passport-related-links a:hover{border-color:var(--crimson);color:var(--crimson)}
+.passport-required-inline-link{display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:11px 13px;margin:14px 0 18px;border:1px solid var(--line);border-radius:11px;background:var(--surface,#fff);font-size:13px;line-height:1.5}
+.passport-required-inline-link>svg{color:#0f766e;flex:0 0 auto}
+.passport-required-inline-link span{flex:1 1 220px}
+.passport-required-inline-link a,.passport-docs-quick-link a{display:inline-flex;align-items:center;gap:6px;color:var(--crimson);font-weight:800;text-decoration:underline;text-underline-offset:2px}
+.passport-docs-quick-link{margin:8px 0 14px;font-size:13.5px}
+.passport-required-shortcut .btn{display:inline-flex;align-items:center;gap:8px;margin-top:4px}
+@media(max-width:680px){.passport-required-grid,.passport-related-links{grid-template-columns:minmax(0,1fr)}.passport-required-hero{padding:19px}.passport-required-card{padding:15px}.passport-required-actions{display:grid}.passport-required-actions .btn{justify-content:center}.passport-required-inline-link{align-items:flex-start}.passport-required-inline-link a{flex-basis:100%;margin-left:25px}}
