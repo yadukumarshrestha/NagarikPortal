@@ -1057,6 +1057,15 @@ export const services = [
         { title: "अवस्था जाँच गरी राहदानी बुझ्नुहोस्", text: "SMS/Email वा सम्बन्धित केन्द्रको सूचनापछि आवश्यक रसिद र परिचय कागजातसहित आवेदन दिएको कार्यालय/नियोगबाट राहदानी बुझ्नुहोस्।" },
       ],
     },
+    quickGuides: [
+      {
+        href: "/services/passport/passport-required-document",
+        icon: "file-check",
+        badge: { en: "Document checklist", np: "कागजात चेकलिस्ट" },
+        title: { en: "Passport Required Documents — Complete Checklist", np: "राहदानी बनाउन आवश्यक कागजात — पूरा सूची" },
+        desc: { en: "A separate checklist for adults, minors, renewal, lost/damaged passports, applications abroad and conditional supporting certificates.", np: "वयस्क, नाबालक, नवीकरण, हराएको/बिग्रिएको राहदानी, विदेशबाट आवेदन र विशेष अवस्थाका प्रमाणपत्रको छुट्टै सूची।" },
+      },
+    ],
     categories: [
       {
         slug: "first-issuance",
