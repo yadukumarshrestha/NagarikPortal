@@ -34,8 +34,9 @@ export default function PassportGuideSections({ lang }) {
     <div className="passport-guide-sections">
       <section className="panel">
         <h2>{np ? "आवेदन कहाँबाट दिने?" : "Where should you apply?"}</h2>
+        <p className="passport-docs-quick-link"><a href={np ? "/np/services/passport/passport-required-document" : "/services/passport/passport-required-document"}>{np ? "राहदानी बनाउन आवश्यक सबै कागजातको छुट्टै चेकलिस्ट हेर्नुहोस्" : "Open the complete passport required documents checklist"}</a></p>
         <ul>
-          <li>{np ? "नियमित सेवा: आफ्नो नागरिकता वा नाबालक परिचयपत्र जारी भएको जिल्ला प्रशासन कार्यालय (DAO) वा इलाका प्रशासन कार्यालय (AAO) बाट आवेदन दिनुहोस्।" : "Regular service: apply at the District Administration Office (DAO) or Area Administration Office (AAO) that issued your citizenship certificate or Minor Identity Card."}</li>
+          <li>{np ? "नियमित सेवा: २०८३ साउन १४ को नियमावली संशोधनपछि नेपालका जुनसुकै जिल्लाको योग्य दर्ता केन्द्रबाट आवेदन दिन सकिन्छ। Live Portal मा उपलब्ध केन्द्र छान्नुहोस्।" : "Regular service: following the amendment to Schedule 1 of the Passport Regulations on 2083 Saun 14, applicants may use an eligible enrolment centre in any district in Nepal. Select an available centre in the live portal."}</li>
           <li>{np ? "द्रुत सेवा: तत्काल आवश्यक भए राहदानी विभाग, त्रिपुरेश्वर, काठमाडौंमा आवेदन दिन सकिन्छ। DAO/AAO र विदेशस्थित नेपाली नियोगमा द्रुत सेवा उपलब्ध हुँदैन।" : "Expedited service: apply directly at the Department of Passports in Tripureshwor, Kathmandu. DAOs/AAOs and Nepali missions abroad do not offer fast-track service."}</li>
           <li>{np ? "विदेशमा रहेका नेपालीले सम्बन्धित नेपाली दूतावास/नियोगको निर्देशनअनुसार आवेदन दिनुपर्छ।" : "Nepali citizens abroad should follow the instructions of the relevant Nepali embassy or mission."}</li>
         </ul>
