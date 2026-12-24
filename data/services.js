@@ -990,8 +990,8 @@ export const services = [
       np: "राहदानी विभाग, परराष्ट्र मन्त्रालय",
     },
     short: {
-      en: "An independent, step-by-step guide to applying for a Nepali e-Passport, preparing documents, booking an appointment and collecting the passport.",
-      np: "नेपाली विद्युतीय राहदानी (e-Passport) का लागि अनलाइन आवेदन, आवश्यक कागजात, मिति बुकिङ, शुल्क र राहदानी संकलन गर्ने चरणबद्ध नागरिक मार्गदर्शन।",
+      en: "Nepal e-Passport guide with verified DAO/AAO and Department fees, renewal documents, NIN rules, appointment, processing time and official application links.",
+      np: "नेपाल e-Passport गाइड: DAO/AAO तथा राहदानी विभागको शुल्क, नवीकरणका कागजात, NIN नियम, Appointment, लाग्ने समय र आधिकारिक आवेदन लिंक।",
     },
     keywords: [
       "e passport nepal", "e-passport nepal", "nepal passport online apply",
@@ -1016,23 +1016,26 @@ export const services = [
     documents: {
       en: [
         "Original Nepali citizenship certificate (adult applicants) or original Minor Identity Card.",
-        "National Identity Number (NIN) for applicants aged 16 or above applying in Nepal. NIN is not mandatory for applicants under 16 or applications through Nepali missions abroad.",
-        "Original current/expired passport for renewal, or damaged passport for a damaged-passport replacement. For a lost/stolen passport, follow the application centre’s loss-reporting instructions.",
-        "Pre-enrollment application PDF containing the barcode and QR code (printed copy preferred; original downloaded PDF on a phone is accepted, not a screenshot).",
-        "For a minor: district/area administration verification and parents’ citizenship documents as applicable; additional documents depend on the minor’s case.",
-        "Bank voucher or revenue payment receipt, as applicable to the selected service and enrollment centre.",
+        "National Identity Card or National Identity Number (NIN) for applicants aged 16 or above applying inside Nepal. It is not mandatory for applicants under 16 or those applying through Nepali missions abroad.",
+        "Original current/expired Nepali passport for renewal. For a damaged-passport replacement, bring the damaged passport; for a lost/stolen passport, follow the application centre’s reporting and cancellation instructions.",
+        "Pre-enrollment application PDF containing the barcode and QR code (printed copy preferred; if using a phone, bring the original downloaded PDF, not a screenshot).",
+        "Bank voucher or revenue payment receipt for the selected service. DAO/AAO regular applicants should use the payment method instructed by their office; the Department's online payment portal is for expedited service.",
+        "For applicants under 16: original Minor Identity Card and the relevant district/area administration verification; bring parents'/guardian's original citizenship documents as applicable.",
+        "Additional documents only when relevant: SEE/SLC or higher education certificate for a qualifying date-of-birth difference; marriage registration and husband's citizenship for adding a husband's surname; divorce certificate for removing a former husband's surname.",
       ],
       np: [
-        "वयस्कको हकमा नेपाली नागरिकताको सक्कल प्रमाणपत्र वा नाबालकको हकमा सक्कल नाबालक परिचयपत्र।",
-        "नेपालभित्र आवेदन दिने १६ वर्ष वा सोभन्दा माथिका आवेदकको राष्ट्रिय परिचय नम्बर (NIN)। १६ वर्षमुनिका र विदेशस्थित नेपाली नियोगबाट आवेदन दिनेमा NIN अनिवार्य छैन।",
-        "नवीकरणका लागि हालको/म्याद सकिएको राहदानीको सक्कल, वा बिग्रिएको राहदानी प्रतिस्थापनका लागि बिग्रिएको राहदानी। हराएको/चोरी भएको अवस्थामा आवेदन केन्द्रको निर्देशन पालना गर्नुहोस्।",
+        "वयस्कको हकमा नेपाली नागरिकताको सक्कल प्रमाणपत्र वा १६ वर्षमुनिका आवेदकको हकमा सक्कल नाबालक परिचयपत्र।",
+        "नेपालभित्र आवेदन दिने १६ वर्ष वा सोभन्दा माथिका आवेदकको राष्ट्रिय परिचयपत्र वा राष्ट्रिय परिचय नम्बर (NIN) अनिवार्य हुन्छ। १६ वर्षमुनिका र विदेशस्थित नेपाली नियोगबाट आवेदन दिनेमा NIN अनिवार्य छैन।",
+        "नवीकरणका लागि हालको/म्याद सकिएको नेपाली राहदानीको सक्कल। बिग्रिएको राहदानी प्रतिस्थापन गर्दा बिग्रिएको राहदानी र हराएको/चोरी भएको अवस्थामा आवेदन केन्द्रको रिपोर्ट तथा रद्द गर्ने निर्देशन पालना गर्नुहोस्।",
         "बारकोड र QR कोड भएको Pre-enrollment फारामको PDF (प्रिन्ट गरेको प्रति प्राथमिक; मोबाइलमा ल्याउँदा मूल डाउनलोड गरिएको PDF, Screenshot होइन)।",
-        "नाबालकका लागि अवस्था अनुसार जिल्ला/इलाका प्रशासन कार्यालयको प्रमाणीकरण र बाबुआमाको नागरिकता लगायत थप कागजात।",
-        "सम्बन्धित सेवा र दर्ता केन्द्रले तोकेअनुसार बैंक भौचर वा राजस्व भुक्तानी रसिद।",
+        "छानेको सेवाअनुसार बैंक भौचर वा राजस्व भुक्तानी रसिद। DAO/AAO को नियमित सेवाका लागि सम्बन्धित कार्यालयले भनेको भुक्तानी विधि अपनाउनुहोस्; विभागको अनलाइन भुक्तानी पोर्टल द्रुत सेवाका लागि हो।",
+        "१६ वर्षमुनिका आवेदकका लागि नाबालक परिचयपत्र र सम्बन्धित जिल्ला/इलाका प्रशासन कार्यालयको प्रमाणीकरण; अवस्था अनुसार बाबुआमा/संरक्षकको सक्कल नागरिकता पनि लैजानुहोस्।",
+        "अवस्था अनुसार थप कागजात: जन्ममिति फरक परेको योग्य अवस्थामा SEE/SLC वा सोभन्दा माथिको शैक्षिक प्रमाणपत्र; पतिको थर थप्न विवाह दर्ता र पतिको नागरिकता; पूर्व पतिको थर हटाउन सम्बन्ध विच्छेद प्रमाणपत्र।",
       ],
     },
     steps: {
       en: [
+        { title: "Check the fee and choose the service channel", text: "For regular service through a DAO/AAO, the fee is NPR 5,000 for 34 pages or NPR 10,000 for 66 pages; typical processing is 10–30 days. At the Department of Passports in Tripureshwor, expedited service costs NPR 12,000 (34 pages) or NPR 20,000 (66 pages), typically around two working days. DAO/AAO fees are paid by the method instructed by the office; the Department's online payment portal is for expedited service. Confirm the current amount before payment." },
         { title: "Prepare your documents and identify the correct service", text: "Check whether you need First Issuance, Renewal, Lost/Stolen Replacement or Damaged Replacement. Keep the required original documents ready." },
         { title: "Open the official pre-enrollment portal", text: "Use the Department of Passports portal at emrtds.nepalpassport.gov.np. Read the instructions, complete the required verification and start a new application." },
         { title: "Choose the application type and passport booklet", text: "Select the correct application type, then choose 34 or 66 pages according to your travel needs." },
@@ -1043,6 +1046,7 @@ export const services = [
         { title: "Track and collect your passport", text: "Wait for the centre’s SMS/email or other notification. Collect the passport from the designated office/mission with the required receipt and identity documents." },
       ],
       np: [
+        { title: "शुल्क र आवेदन गर्ने कार्यालय छान्नुहोस्", text: "DAO/AAO बाट नियमित सेवामा ३४ पृष्ठको रु. ५,००० वा ६६ पृष्ठको रु. १०,००० लाग्छ; सामान्यतया १०–३० दिन लाग्न सक्छ। त्रिपुरेश्वरस्थित राहदानी विभागको द्रुत सेवामा ३४ पृष्ठको रु. १२,००० वा ६६ पृष्ठको रु. २०,००० लाग्छ; सामान्यतया करिब २ कार्यदिन लाग्छ। DAO/AAO को भुक्तानी सम्बन्धित कार्यालयले तोकेको विधिबाट गर्नुहोस्; विभागको अनलाइन भुक्तानी द्रुत सेवाका लागि मात्र हो। रकम बुझाउनुअघि आधिकारिक दर पुनः पुष्टि गर्नुहोस्।" },
         { title: "कागजात तयार गरी सही आवेदन प्रकार पहिचान गर्नुहोस्", text: "First Issuance, Renewal, Lost/Stolen Replacement, Damaged Replacement मध्ये आफ्नो अवस्थाअनुसार सही विकल्प छान्नुहोस्। फाराममा गल्ती भए फोटो खिच्ने/स्वीकृत गर्ने चरणअघि नै कर्मचारीलाई सच्याउन अनुरोध गर्नुहोस्।" },
         { title: "आधिकारिक Pre-enrollment पोर्टल खोल्नुहोस्", text: "emrtds.nepalpassport.gov.np मा गई निर्देशन पढ्नुहोस्, आवश्यक प्रमाणीकरण पूरा गरी नयाँ आवेदन सुरु गर्नुहोस्।" },
         { title: "आवेदन प्रकार र पृष्ठ संख्या छान्नुहोस्", text: "सही आवेदन प्रकार छानेपछि यात्राको आवश्यकताअनुसार ३४ वा ६६ पृष्ठको राहदानी छान्नुहोस्।" },
@@ -1075,8 +1079,8 @@ export const services = [
         summary: { en: "For an existing MRP or e-Passport when you need a new passport and no data correction is required.", np: "पहिले MRP वा e-Passport लिइसकेको र विवरण परिवर्तन नगरी नयाँ राहदानी लिनुपर्ने अवस्थामा।" },
         details: {
           bullets: {
-            en: ["Choose Renewal if you previously held an MRP/e-Passport and the details do not need to change.", "Bring the current/previous passport and required identity documents.", "If details need correction, do not choose ordinary Renewal without checking the official instructions."],
-            np: ["पहिले MRP/e-Passport लिएको र विवरण सच्याउनुपर्ने नभए Renewal छान्नुहोस्।", "हालको/पुरानो राहदानी र आवश्यक परिचय कागजात साथमा लैजानुहोस्।", "विवरण सच्याउनुपर्ने भए साधारण Renewal मात्र नछानी आधिकारिक निर्देशन जाँच गर्नुहोस्।"],
+            en: ["Choose Renewal if you previously held an MRP/e-Passport and the details do not need to change.", "DAO/AAO regular fee: NPR 5,000 for 34 pages or NPR 10,000 for 66 pages; typical processing is 10–30 days.", "Department of Passports expedited fee: NPR 12,000 for 34 pages or NPR 20,000 for 66 pages; typically around two working days.", "Bring the current/previous passport and required identity documents.", "For lost or damaged passports, an additional NPR 5,000 applies to the ordinary fee under Schedule 4; confirm the exact fee for your age and service channel.", "If details need correction, do not choose ordinary Renewal without checking the official instructions."],
+            np: ["पहिले MRP/e-Passport लिएको र विवरण सच्याउनुपर्ने नभए Renewal छान्नुहोस्।", "DAO/AAO नियमित शुल्क: ३४ पृष्ठ रु. ५,००० वा ६६ पृष्ठ रु. १०,०००; सामान्यतया १०–३० दिन लाग्न सक्छ।", "राहदानी विभागको द्रुत सेवा शुल्क: ३४ पृष्ठ रु. १२,००० वा ६६ पृष्ठ रु. २०,०००; सामान्यतया करिब २ कार्यदिन लाग्छ।", "हालको/पुरानो राहदानी र आवश्यक परिचय कागजात साथमा लैजानुहोस्।", "हराएको वा बिग्रिएको राहदानीमा अनुसूची-४ अनुसार साधारण शुल्कमा थप रु. ५,००० लाग्छ; उमेर र सेवा च्यानलअनुसार अन्तिम रकम पुष्टि गर्नुहोस्।", "विवरण सच्याउनुपर्ने भए साधारण Renewal मात्र नछानी आधिकारिक निर्देशन जाँच गर्नुहोस्।"],
           },
         },
       },
