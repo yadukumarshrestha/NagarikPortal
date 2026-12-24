@@ -1,7 +1,7 @@
 const official = {
   en: [
     ["Department of Passports", "https://nepalpassport.gov.np/"],
-    ["e-Passport Pre-enrollment Portal", "https://emrtds.nepalpassport.gov.np/"],
+    ["e-Passport Pre-enrollment Portal", "https://online.nepalpassport.gov.np/"],
     ["Application procedure", "https://nepalpassport.gov.np/en/process/process-40"],
     ["Required documents / where to apply", "https://nepalpassport.gov.np/en/process/process-20"],
     ["Passport revenue / fees", "https://nepalpassport.gov.np/en/process/process-25"],
@@ -14,7 +14,7 @@ const official = {
   ],
   np: [
     ["राहदानी विभाग", "https://nepalpassport.gov.np/"],
-    ["e-Passport अनलाइन Pre-enrollment", "https://emrtds.nepalpassport.gov.np/"],
+    ["e-Passport अनलाइन Pre-enrollment", "https://online.nepalpassport.gov.np/"],
     ["आवेदन प्रक्रिया", "https://nepalpassport.gov.np/process/-6"],
     ["नेपालभित्र आवेदन र आवश्यक कागजात", "https://nepalpassport.gov.np/process/-1"],
     ["राहदानी दस्तुर", "https://nepalpassport.gov.np/process/-41"],
