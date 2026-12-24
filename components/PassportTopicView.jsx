@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowLeft, ExternalLink } from "lucide-react";
+import { ArrowLeft, ArrowRight, ExternalLink, FileCheck2 } from "lucide-react";
 import { lp } from "@/lib/site";
 import JsonLd from "@/components/JsonLd";
 
@@ -141,6 +141,11 @@ export default function PassportTopicView({ lang, category }) {
           <p className="detail-office">{np ? "राहदानी आवेदनको विस्तृत नागरिक मार्गदर्शन" : "Detailed citizen guide to passport application"}</p>
           <h1>{category.title}</h1>
           <p className="detail-lead">{category.summary}</p>
+          <div className="passport-required-inline-link">
+            <FileCheck2 size={17}/>
+            <span>{np ? "सबै आवेदनका लागि चाहिने कागजात एउटै ठाउँमा हेर्नुहोस्।" : "See the complete document checklist for every passport application type."}</span>
+            <Link href={lp(lang, "/services/passport/passport-required-document")}>{np ? "आवश्यक कागजात" : "Required documents"} <ArrowRight size={15}/></Link>
+          </div>
           <div className="passport-guide-toc" aria-label={np ? "छिटो नेभिगेसन" : "Quick navigation"}>
             <strong>{np ? "यस पृष्ठमा" : "On this page"}</strong>
             <nav>{navItems.map(([id, label]) => <a key={id} href={`#${id}`}>{label}</a>)}</nav>
