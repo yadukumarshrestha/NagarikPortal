@@ -8,6 +8,16 @@ export default function nextConfig(phase) {
     async redirects() {
       return [
         {
+          source: '/service/passport/passport-required-document',
+          destination: '/services/passport/passport-required-document',
+          permanent: true,
+        },
+        {
+          source: '/np/service/passport/passport-required-document',
+          destination: '/np/services/passport/passport-required-document',
+          permanent: true,
+        },
+        {
           source: '/services/national-id/naya-darta/required-documents',
           destination: '/services/national-id/required-documents',
           permanent: true,
