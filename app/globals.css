@@ -4633,3 +4633,21 @@ img { max-width: 100%; display: block; }
 .passport-local-info>div{margin:0}
 .passport-ranking-info,.passport-updates-note{background:var(--surface,#fff)}
 @media(max-width:680px){.passport-quick-facts{grid-template-columns:1fr}.passport-quick-facts article{grid-template-columns:auto 1fr;align-items:center;gap:10px}.passport-quick-facts strong{font-size:18px}.passport-local-info{grid-template-columns:1fr}.passport-apply-links,.passport-local-info>div,.passport-photo-info,.passport-ranking-info,.passport-updates-note{padding:17px}}
+
+/* Passport fee tables: readable on desktop and horizontally scrollable on phones */
+.passport-fee-table-wrap{width:100%;max-width:100%;overflow-x:auto;margin:16px 0 18px;border:1px solid var(--line);border-radius:12px;background:var(--white);-webkit-overflow-scrolling:touch}
+.passport-fee-table{width:100%;min-width:600px;border-collapse:separate;border-spacing:0;font-size:13px;line-height:1.55}
+.passport-fee-table th,.passport-fee-table td{padding:13px 14px;border-bottom:1px solid var(--line);border-right:1px solid var(--line);text-align:left;vertical-align:top}
+.passport-fee-table thead th{position:sticky;top:0;background:var(--surface-muted,rgba(15,23,42,.05));color:var(--navy);font-weight:800}
+.passport-fee-table tbody th{min-width:190px;background:var(--surface,#fff);font-weight:700}
+.passport-fee-table tr:last-child th,.passport-fee-table tr:last-child td{border-bottom:0}
+.passport-fee-table th:last-child,.passport-fee-table td:last-child{border-right:0}
+.passport-fee-table tbody tr:hover{background:rgba(15,118,110,.035)}
+.passport-fee-main{min-width:0}
+.passport-fee-main h3{margin:18px 0 8px;font-size:15px;color:var(--navy)}
+.passport-fee-main .passport-inline-note{margin-top:10px}
+.passport-official-guide-note{margin:16px 0 22px;padding:15px 17px;border:1px solid var(--line);border-radius:12px;background:var(--surface,#fff)}
+.passport-official-guide-note h2{margin:0 0 7px;font-size:18px;color:var(--navy)}
+.passport-official-guide-note p{margin:0;line-height:1.7;font-size:14px}
+.passport-official-guide-note a{color:var(--crimson);font-weight:750;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:640px){.passport-fee-table{min-width:560px;font-size:12px}.passport-fee-table th,.passport-fee-table td{padding:10px 11px}.passport-fee-table tbody th{min-width:160px}}
