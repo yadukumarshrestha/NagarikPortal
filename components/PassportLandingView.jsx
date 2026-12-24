@@ -100,16 +100,55 @@ export default function PassportLandingView({ lang, s, schema, faqs }) {
         </section>
 
         <section className="passport-local-info" id="fees">
-          <div>
+          <div className="passport-fee-main">
             <span className="passport-step-label">{np ? "शुल्क र समय" : "FEES & PROCESSING TIME"}</span>
-            <h2>{np ? "DAO / AAO बाट राहदानी बनाउँदा" : "Applying through a DAO / AAO"}</h2>
-            <p>{np ? <>१० वर्ष वा सोभन्दा माथिका आवेदकको सामान्य नयाँ वा नवीकरण आवेदनमा जिल्ला/इलाका प्रशासन कार्यालयको शुल्क <strong>रु. ५,०००</strong> हो। विभागको प्रकाशित FAQ अनुसार DAO/AAO बाट राहदानी आउन सामान्यतया <strong>१५ देखि ४५ दिन</strong> लाग्न सक्छ—करिब एक महिना वा बढी समय छुट्याउनुहोस्। जिल्लाको दूरी, ढुवानी र आवेदन चापले समय फरक पार्न सक्छ।</> : <>For applicants aged 10 or above, the published fee schedule lists <strong>NPR 5,000</strong> for a regular new or renewal application through a District/Area Administration Office. The Department’s FAQ gives a <strong>15–45 day</strong> processing window—allow around one month or longer. Actual timing can vary with location, transport and workload.</>}</p>
-            <p className="passport-inline-note">{np ? <>नाबालक, हराएको/बिग्रिएको राहदानी वा अन्य विशेष अवस्थाको शुल्क फरक हुन सक्छ। भुक्तानीअघि <a href={officialLinks[lang][2]} target="_blank" rel="noopener noreferrer">आधिकारिक शुल्क तालिका</a> र सम्बन्धित कार्यालयबाट पुष्टि गर्नुहोस्।</> : <>Fees differ for minors, lost/damaged passports and other cases. Confirm the <a href={officialLinks[lang][2]} target="_blank" rel="noopener noreferrer">official fee schedule</a> and your enrolment centre before payment.</>}</p>
+            <h2>{np ? "राहदानीको सरकारी शुल्क" : "Official passport fees"}</h2>
+            <p>{np ? "नेपालभित्र आवेदन गर्दा कार्यालय र सेवाको प्रकारअनुसार शुल्क फरक हुन्छ। तलको तालिका राहदानी नियमावलीको अनुसूची–४ र राहदानी विभागको प्रकाशित शुल्क तालिकामा आधारित छ।" : "Fees depend on the application office, booklet size, age and whether the passport is lost or damaged. This summary follows Schedule 4 of the Passport Regulation and the Department's published fee table."}</p>
+            <div className="passport-fee-table-wrap">
+              <table className="passport-fee-table">
+                <thead>
+                  <tr>
+                    <th>{np ? "आवेदनको प्रकार" : "Application type"}</th>
+                    <th>{np ? "DAO / AAO" : "DAO / AAO"}</th>
+                    <th>{np ? "राहदानी विभाग" : "Department of Passports"}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th>{np ? "नयाँ / नवीकरण (१० वर्ष वा माथि)" : "New / renewal (age 10+)"}</th>
+                    <td>{np ? "३४ पृष्ठ: रु. ५,०००<br/>६६ पृष्ठ: रु. १०,०००" : "34 pages: NPR 5,000<br/>66 pages: NPR 10,000"}</td>
+                    <td>{np ? "३४ पृष्ठ: रु. १२,०००<br/>६६ पृष्ठ: रु. २०,०००" : "34 pages: NPR 12,000<br/>66 pages: NPR 20,000"}</td>
+                  </tr>
+                  <tr>
+                    <th>{np ? "नयाँ / नवीकरण (१० वर्षमुनि)" : "New / renewal (under age 10)"}</th>
+                    <td>{np ? "३४ पृष्ठ: रु. २,५००<br/>६६ पृष्ठ: रु. ५,०००" : "34 pages: NPR 2,500<br/>66 pages: NPR 5,000"}</td>
+                    <td>{np ? "३४ पृष्ठ: रु. ९,५००<br/>६६ पृष्ठ: रु. १४,५००" : "34 pages: NPR 9,500<br/>66 pages: NPR 14,500"}</td>
+                  </tr>
+                  <tr>
+                    <th>{np ? "हराएको / बिग्रिएको (१० वर्ष वा माथि)" : "Lost / damaged (age 10+)"}</th>
+                    <td>{np ? "नियमित शुल्कमा थप रु. ५,०००" : "Add NPR 5,000 to the regular fee"}</td>
+                    <td>{np ? "३४ पृष्ठ: रु. १७,०००<br/>६६ पृष्ठ: रु. २५,०००" : "34 pages: NPR 17,000<br/>66 pages: NPR 25,000"}</td>
+                  </tr>
+                  <tr>
+                    <th>{np ? "हराएको / बिग्रिएको (१० वर्षमुनि)" : "Lost / damaged (under age 10)"}</th>
+                    <td>{np ? "कार्यालयबाट पुष्टि गर्नुहोस्" : "Confirm with the DAO / AAO"}</td>
+                    <td>{np ? "३४ पृष्ठ: रु. १४,५००<br/>६६ पृष्ठ: रु. १९,५००" : "34 pages: NPR 14,500<br/>66 pages: NPR 19,500"}</td>
+                  </tr>
+                  <tr>
+                    <th>{np ? "कार्यालयको गल्ती (योग्य अवस्थामा)" : "Official error (where eligible)"}</th>
+                    <td>{np ? "निःशुल्क हुन सक्छ" : "May be free of charge"}</td>
+                    <td>{np ? "निःशुल्क" : "Free of charge"}</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>{np ? <>DAO/AAO मा नियमित सेवा मात्र उपलब्ध हुन्छ। सामान्यतया १०–३० दिन लाग्न सक्छ; विभागको FAQ मा १५–४५ दिन पनि उल्लेख भएकाले समय निश्चित हुँदैन। विभाग, त्रिपुरेश्वरमा द्रुत सेवाको प्रकाशित शुल्क ३४ पृष्ठको रु. १२,००० र ६६ पृष्ठको रु. २०,००० हो; सामान्यतया दर्तापछि करिब २ कार्यदिन लाग्छ।</> : <>DAOs and AAOs provide regular service only. The Department's location page says 10–30 days, while its FAQ also states 15–45 days, so timing is not guaranteed. At the Department in Tripureshwor, expedited service costs NPR 12,000 for 34 pages or NPR 20,000 for 66 pages and is typically issued around two working days after enrollment.</>}</p>
+            <p className="passport-inline-note">{np ? <>DAO/AAO को नियमित सेवाका लागि सम्बन्धित कार्यालयले तोकेको बैंक भौचर/भुक्तानी विधि अपनाउनुहोस्। राहदानी विभागको <a href="https://nepalpassport.gov.np/online-payment" target="_blank" rel="noopener noreferrer">अनलाइन ConnectIPS भुक्तानी</a> द्रुत सेवाका लागि मात्र हो। भुक्तानीअघि <a href={officialLinks[lang][2]} target="_blank" rel="noopener noreferrer">आधिकारिक शुल्क तालिका</a> र आफ्नो कार्यालयबाट रकम पुष्टि गर्नुहोस्।</> : <>For regular DAO/AAO service, follow the office's bank-voucher/payment instructions. The Department's <a href="https://nepalpassport.gov.np/en/online-payment" target="_blank" rel="noopener noreferrer">online ConnectIPS payment</a> is for expedited service only. Confirm the <a href={officialLinks[lang][2]} target="_blank" rel="noopener noreferrer">official fee schedule</a> and your office before paying.</>}</p>
           </div>
           <div>
             <span className="passport-step-label">{np ? "त्रिपुरेश्वर, काठमाडौं" : "TRIPURESHWOR, KATHMANDU"}</span>
             <h2>{np ? "राहदानी विभाग कहाँ छ?" : "Where is the Department of Passports?"}</h2>
-            <p>{np ? "राहदानी विभाग, त्रिपुरेश्वर, काठमाडौं, नेपाल। यहाँ विभागबाट उपलब्ध द्रुत सेवा मात्र सञ्चालन हुन्छ; नियमित सेवा DAO/AAO बाट लिनुहोस्।" : "Department of Passports, Tripureshwor, Kathmandu, Nepal. The Department handles urgent service; regular service is provided through DAOs/AAOs."}</p>
+            <p>{np ? "राहदानी विभाग, त्रिपुरेश्वर, काठमाडौं, नेपाल। यहाँ द्रुत सेवा उपलब्ध हुन्छ; नियमित सेवा DAO/AAO बाट लिनुहोस्।" : "Department of Passports, Tripureshwor, Kathmandu, Nepal. Expedited service is available here; regular service is provided through DAOs/AAOs."}</p>
             <a href={mapUrl} target="_blank" rel="noopener noreferrer">{np ? "Tripureshwor Passport Office Location नक्सामा हेर्नुहोस्" : "View Tripureshwor Passport Office location on map"} <ExternalLink size={14} /></a>
           </div>
         </section>
