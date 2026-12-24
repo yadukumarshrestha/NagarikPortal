@@ -14,8 +14,8 @@ export async function generateMetadata({ params }) {
   return pageMetadata({
     lang: "np",
     path: `/services/passport/${topic}`,
-    title: `${category.title}: Nepal e-Passport Guide | NagarikPortal`,
-    description: category.summary,
+    title: category.seoTitle || `${category.title}: Nepal e-Passport Guide | NagarikPortal`,
+    description: category.seoDesc || category.summary,
     keywords: ["Nepal passport", "e-passport Nepal", category.title, category.summary],
   });
 }
