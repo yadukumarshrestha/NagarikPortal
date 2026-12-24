@@ -568,6 +568,31 @@ const TOPICS = [
   },
 
   {
+    id: "passport-required-documents",
+    href: "/services/passport/passport-required-document",
+    emoji: "📋",
+    badge: { en: "Passport Documents", np: "राहदानी कागजात" },
+    title: {
+      en: "Nepal Passport Required Documents — Complete Checklist for Adults, Minors & Renewal",
+      np: "नेपाल राहदानी बनाउन आवश्यक कागजात — वयस्क, नाबालक र नवीकरणको पूरा सूची",
+    },
+    desc: {
+      en: "Find the documents for Nepali e-Passport applications in Nepal or abroad, including citizenship, Minor ID, NIN, previous passport and conditional certificates.",
+      np: "नेपालभित्र वा विदेशबाट राहदानी बनाउन चाहिने नागरिकता, नाबालक परिचयपत्र, NIN, पुरानो राहदानी र विशेष अवस्थामा चाहिने प्रमाणपत्रको सूची।",
+    },
+    tags: [
+      "passport required documents", "passport documents nepal", "documents required for passport",
+      "e passport required documents", "passport document checklist", "passport renewal documents",
+      "passport documents for minor", "minor passport documents nepal", "passport documents abroad",
+      "passport nin requirement", "passport application documents",
+      "राहदानी बनाउन आवश्यक कागजात", "पासपोर्ट बनाउन के के चाहिन्छ", "राहदानी कागजात सूची",
+      "पासपोर्ट कागजात", "नाबालक राहदानी कागजात", "राहदानी नवीकरण कागजात",
+      "पासपोर्टको लागि नागरिकता", "पासपोर्टको लागि NIN", "passport banauna k k chaincha",
+      "passport ko lagi k k chaincha", "passport documents list nepal",
+    ],
+  },
+
+  {
     id: "driving-licence",
     href: "/services/driving-licence",
     emoji: "🚗",
