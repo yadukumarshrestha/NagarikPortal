@@ -971,7 +971,7 @@ export const services = [
     image: "https://verification1.nepalpassport.gov.np/uploads/epassport1_ebaa799e1a.jpg",
     imageFit: "cover",
     site: "https://nepalpassport.gov.np",
-    formUrl: "https://emrtds.nepalpassport.gov.np/",
+    formUrl: "https://online.nepalpassport.gov.np/",
     formName: {
       en: "Official e-Passport Pre-enrollment Portal",
       np: "आधिकारिक विद्युतीय राहदानी Pre-enrollment पोर्टल",
@@ -1037,7 +1037,7 @@ export const services = [
       en: [
         { title: "Check the fee and choose the service channel", text: "For regular service through a DAO/AAO, the fee is NPR 5,000 for 34 pages or NPR 10,000 for 66 pages; typical processing is 10–30 days. At the Department of Passports in Tripureshwor, expedited service costs NPR 12,000 (34 pages) or NPR 20,000 (66 pages), typically around two working days. DAO/AAO fees are paid by the method instructed by the office; the Department's online payment portal is for expedited service. Confirm the current amount before payment." },
         { title: "Prepare your documents and identify the correct service", text: "Check whether you need First Issuance, Renewal, Lost/Stolen Replacement or Damaged Replacement. Keep the required original documents ready." },
-        { title: "Open the official pre-enrollment portal", text: "Use the Department of Passports portal at emrtds.nepalpassport.gov.np. Read the instructions, complete the required verification and start a new application." },
+        { title: "Open the official pre-enrollment portal", text: "Use the Department of Passports portal at online.nepalpassport.gov.np. Read the instructions, complete the required verification and start a new application." },
         { title: "Choose the application type and passport booklet", text: "Select the correct application type, then choose 34 or 66 pages according to your travel needs." },
         { title: "Select the enrollment centre and appointment", text: "Choose the eligible DAO/AAO, Department of Passports for urgent service, or the relevant Nepali mission abroad. Select an available date and time." },
         { title: "Complete the form and upload documents", text: "Enter details exactly as shown in supporting documents. Upload clear scans in the format and size accepted by the live portal." },
@@ -1048,7 +1048,7 @@ export const services = [
       np: [
         { title: "शुल्क र आवेदन गर्ने कार्यालय छान्नुहोस्", text: "DAO/AAO बाट नियमित सेवामा ३४ पृष्ठको रु. ५,००० वा ६६ पृष्ठको रु. १०,००० लाग्छ; सामान्यतया १०–३० दिन लाग्न सक्छ। त्रिपुरेश्वरस्थित राहदानी विभागको द्रुत सेवामा ३४ पृष्ठको रु. १२,००० वा ६६ पृष्ठको रु. २०,००० लाग्छ; सामान्यतया करिब २ कार्यदिन लाग्छ। DAO/AAO को भुक्तानी सम्बन्धित कार्यालयले तोकेको विधिबाट गर्नुहोस्; विभागको अनलाइन भुक्तानी द्रुत सेवाका लागि मात्र हो। रकम बुझाउनुअघि आधिकारिक दर पुनः पुष्टि गर्नुहोस्।" },
         { title: "कागजात तयार गरी सही आवेदन प्रकार पहिचान गर्नुहोस्", text: "First Issuance, Renewal, Lost/Stolen Replacement, Damaged Replacement मध्ये आफ्नो अवस्थाअनुसार सही विकल्प छान्नुहोस्। फाराममा गल्ती भए फोटो खिच्ने/स्वीकृत गर्ने चरणअघि नै कर्मचारीलाई सच्याउन अनुरोध गर्नुहोस्।" },
-        { title: "आधिकारिक Pre-enrollment पोर्टल खोल्नुहोस्", text: "emrtds.nepalpassport.gov.np मा गई निर्देशन पढ्नुहोस्, आवश्यक प्रमाणीकरण पूरा गरी नयाँ आवेदन सुरु गर्नुहोस्।" },
+        { title: "आधिकारिक Pre-enrollment पोर्टल खोल्नुहोस्", text: "online.nepalpassport.gov.np मा गई निर्देशन पढ्नुहोस्, आवश्यक प्रमाणीकरण पूरा गरी नयाँ आवेदन सुरु गर्नुहोस्।" },
         { title: "आवेदन प्रकार र पृष्ठ संख्या छान्नुहोस्", text: "सही आवेदन प्रकार छानेपछि यात्राको आवश्यकताअनुसार ३४ वा ६६ पृष्ठको राहदानी छान्नुहोस्।" },
         { title: "दर्ता केन्द्र र Appointment मिति/समय छान्नुहोस्", text: "योग्य जिल्ला/इलाका प्रशासन कार्यालय, द्रुत सेवाका लागि राहदानी विभाग वा विदेशमा सम्बन्धित नेपाली नियोग छानी उपलब्ध मिति र समय बुक गर्नुहोस्।" },
         { title: "फाराम भरी कागजात अपलोड गर्नुहोस्", text: "नागरिकता तथा अन्य प्रमाणपत्रमा भएको विवरणसँग मिल्ने गरी नाम, जन्ममिति र नम्बर भर्नुहोस्। Live portal ले स्वीकार गर्ने ढाँचा र आकारमा स्पष्ट स्क्यान अपलोड गर्नुहोस्।" },
