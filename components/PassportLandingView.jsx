@@ -11,14 +11,14 @@ import { dict } from "@/lib/i18n";
 const officialLinks = {
   np: [
     ["आवेदन भर्ने आधिकारिक निर्देशन", "https://nepalpassport.gov.np/process/-6"],
-    ["आवश्यक कागजात र आवेदन स्थान", "https://nepalpassport.gov.np/process/-1"],
+    ["नेपालभित्र आवेदन गर्दा आवश्यक कागजात", "https://nepalpassport.gov.np/process/-8"],
     ["राहदानी दस्तुर", "https://nepalpassport.gov.np/process/-41"],
     ["NIN सम्बन्धी निर्देशन", "https://nepalpassport.gov.np/process/process-46"],
     ["राहदानी विभाग", "https://nepalpassport.gov.np/"],
   ],
   en: [
     ["Application instructions", "https://nepalpassport.gov.np/en/process/process-40"],
-    ["Required documents and application locations", "https://nepalpassport.gov.np/en/process/process-20"],
+    ["Required documents for e-Passport applications", "https://nepalpassport.gov.np/en/process/process-23"],
     ["Passport fees", "https://nepalpassport.gov.np/en/process/process-25"],
     ["National Identity Number (NIN)", "https://nepalpassport.gov.np/en/process/is-national-identity-card-mandatory-for-passport"],
     ["Department of Passports", "https://nepalpassport.gov.np/"],
