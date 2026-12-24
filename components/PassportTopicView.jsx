@@ -233,7 +233,7 @@ export default function PassportTopicView({ lang, category }) {
             ]).map(([question, answer]) => <article className="passport-faq-item" key={question}><h3>{question}</h3><p>{answer}</p></article>)}
           </section>
           <div className="detail-actions">
-            <a className="btn btn-primary" href="https://emrtds.nepalpassport.gov.np/" target="_blank" rel="noopener noreferrer">{np ? "आधिकारिक Pre-enrollment खोल्नुहोस्" : "Open official pre-enrollment"} <ExternalLink size={15} /></a>
+            <a className="btn btn-primary" href="https://online.nepalpassport.gov.np/" target="_blank" rel="noopener noreferrer">{np ? "आधिकारिक Pre-enrollment खोल्नुहोस्" : "Open official pre-enrollment"} <ExternalLink size={15} /></a>
             <a className="btn btn-ghost" href={official[lang]} target="_blank" rel="noopener noreferrer">{np ? "विभागको आधिकारिक निर्देशन" : "Official Department instructions"} <ExternalLink size={15} /></a>
           </div>
           <p className="notice">{np ? "यो NagarikPortal को स्वतन्त्र नागरिक मार्गदर्शन हो, सरकारी वेबसाइट होइन। आवेदन Submit वा भुक्तानी गर्नुअघि Live Portal र सम्बन्धित दर्ता केन्द्रको पछिल्लो निर्देशन जाँच गर्नुहोस्।" : "This is an independent NagarikPortal citizen guide, not a government website. Check the live portal and your enrolment centre’s latest instructions before submitting or paying."}</p>
