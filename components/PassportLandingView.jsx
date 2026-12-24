@@ -28,7 +28,7 @@ const officialLinks = {
 export default function PassportLandingView({ lang, s, schema, faqs }) {
   const np = lang === "np";
   const t = dict[lang];
-  const startUrl = "https://emrtds.nepalpassport.gov.np/";
+  const startUrl = "https://online.nepalpassport.gov.np/";
   const statusUrl = "https://nepalpassport.gov.np/";
   const mapUrl = "https://www.google.com/maps/search/?api=1&query=Department+of+Passports+Tripureshwor+Kathmandu+Nepal";
   return (
@@ -58,7 +58,7 @@ export default function PassportLandingView({ lang, s, schema, faqs }) {
 
         <section className="passport-quick-facts" aria-label={np ? "राहदानीको मुख्य जानकारी" : "Passport quick facts"}>
           <article><strong>{np ? "रु. ५,०००" : "NPR 5,000"}</strong><span>{np ? "DAO/AAO मा सामान्य नयाँ/नवीकरण शुल्क (१० वर्ष माथि)" : "Regular new/renewal fee at DAO/AAO (age 10+)"}</span></article>
-          <article><strong>{np ? "१५–४५ दिन" : "15–45 days"}</strong><span>{np ? "DAO/AAO बाट सामान्यतया लाग्ने समय" : "Typical DAO/AAO processing window"}</span></article>
+          <article><strong>{np ? "१०–३० दिन" : "10–30 days"}</strong><span>{np ? "DAO/AAO नियमित सेवाको सामान्य अवधि" : "Typical DAO/AAO regular-service window"}</span></article>
           <article><strong>{np ? "१६ वर्ष+" : "Age 16+"}</strong><span>{np ? "नेपालमा आवेदन गर्दा NIN अनिवार्य" : "NIN required when applying in Nepal"}</span></article>
         </section>
 
@@ -155,7 +155,7 @@ export default function PassportLandingView({ lang, s, schema, faqs }) {
 
         <section className="passport-photo-info" id="photo">
           <h2>{np ? "Passport photo requirements: फोटो आफैं लैजानुपर्छ?" : "Passport photo requirements"}</h2>
-          <p>{np ? <>सामान्यतया वयस्कको फोटो दर्ता केन्द्रमै खिचिन्छ; पहिले नै फोटो upload वा passport-size photo बनाउनु पर्दैन। ५ वर्षमुनिका बालबालिकाका लागि भने ३५ × ४५ mm, सेतो पृष्ठभूमि र border नभएको passport-size photo मागिन सक्छ। त्यसैले <strong>create passport size photo online free</strong> गर्ने वेबसाइटबाट बनाएको फोटो वयस्कको आवेदनमा आवश्यक हुँदैन।</> : <>For most applicants, the photograph is captured at the enrolment centre, so adults do not need to upload a passport photo in advance. For children under five, the Department asks for a 35 × 45 mm passport-size photo with a plain white background and no border. An online passport-photo maker is therefore not needed for most adult applications.</>}</p>
+          <p>{np ? <>सामान्यतया वयस्कको फोटो दर्ता केन्द्रमै खिचिन्छ; पहिले नै फोटो upload वा passport-size photo बनाउनु पर्दैन। नवजात शिशु तथा फोटो खिच्दा शान्तसँग बस्न नसक्ने पाँच वर्षमुनिका बालबालिकाका लागि ३५ × ४५ mm, सेतो पृष्ठभूमि र border नभएको फोटो ल्याउनुपर्छ। त्यसैले <strong>create passport size photo online free</strong> गर्ने वेबसाइटबाट बनाएको फोटो वयस्कको आवेदनमा आवश्यक हुँदैन।</> : <>For most applicants, the photograph is captured at the enrolment centre, so adults do not need to upload a passport photo in advance. Newborns and children under five who cannot sit calmly for the photograph must bring a 35 × 45 mm photo with a plain white background and no border. An online passport-photo maker is therefore not needed for most adult applications.</>}</p>
           <a href={np ? "https://nepalpassport.gov.np/process/-35" : "https://nepalpassport.gov.np/en/process/what-kind-of-photo-is-required-for-the-passport"} target="_blank" rel="noopener noreferrer">{np ? "फोटोसम्बन्धी विभागको आधिकारिक निर्देशन" : "Official passport photo instructions"} <ExternalLink size={14} /></a>
         </section>
 
