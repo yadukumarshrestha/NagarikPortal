@@ -1063,7 +1063,9 @@ export const services = [
         href: "/services/passport/first-issuance",
         icon: "user-plus",
         title: { en: "First Issuance – New", np: "पहिलो पटक राहदानी (First Issuance – New)" },
-        summary: { en: "For applicants who have never held an MRP or e-Passport. A handwritten passport alone is treated as first issuance.", np: "पहिले MRP वा e-Passport नलिएका व्यक्तिका लागि। हस्तलिखित राहदानी मात्र लिएको भए पनि पहिलो आवेदन मानिन्छ।" },
+        summary: { en: "Apply for your first Nepali e-Passport: eligibility, citizenship or Minor ID, NIN rules, documents, online form and appointment steps.", np: "पहिलो पटक नेपाली e-Passport बनाउने तरिका: नागरिकता वा नाबालक परिचयपत्र, NIN नियम, आवश्यक कागजात, अनलाइन फाराम र Appointment।" },
+        seoTitle: { en: "Nepal New Passport: Documents & Application", np: "नेपाल नयाँ पासपोर्ट: कागजात र आवेदन प्रक्रिया" },
+        seoDesc: { en: "Learn how to apply for a first Nepali e-Passport, including adult and minor documents, NIN rules, online pre-enrollment, appointment and fees.", np: "पहिलो नेपाली e-Passport बनाउन चाहिने वयस्क तथा नाबालकका कागजात, NIN नियम, अनलाइन Pre-enrollment, Appointment र शुल्कको जानकारी।" },
         details: {
           bullets: {
             en: ["Choose First Issuance – New if you have never held an MRP or e-Passport.", "If you previously held only a handwritten passport, choose First Issuance – New.", "Applicants aged 16+ applying in Nepal must provide their NIN."],
@@ -1076,7 +1078,9 @@ export const services = [
         href: "/services/passport/renewal",
         icon: "refresh",
         title: { en: "Passport Renewal", np: "राहदानी नवीकरण (Renewal)" },
-        summary: { en: "For an existing MRP or e-Passport when you need a new passport and no data correction is required.", np: "पहिले MRP वा e-Passport लिइसकेको र विवरण परिवर्तन नगरी नयाँ राहदानी लिनुपर्ने अवस्थामा।" },
+        summary: { en: "Renew an existing MRP or e-Passport when the personal details remain unchanged: validity, old passport, NIN, documents, fee and appointment.", np: "व्यक्तिगत विवरण परिवर्तन नगरी MRP वा e-Passport नवीकरण गर्ने तरिका: म्याद, पुरानो राहदानी, NIN, कागजात, शुल्क र Appointment।" },
+        seoTitle: { en: "Nepal Passport Renewal: Documents & Fees", np: "नेपाल पासपोर्ट नवीकरण: कागजात र शुल्क" },
+        seoDesc: { en: "Nepal passport renewal guide: when to renew an MRP/e-Passport, old passport and citizenship documents, NIN, 34/66-page fees and appointment.", np: "नेपाल पासपोर्ट नवीकरण कहिले गर्ने, पुरानो राहदानी, नागरिकता, NIN, ३४/६६ पृष्ठको शुल्क र अनलाइन Appointment बारे जान्नुहोस्।" },
         details: {
           bullets: {
             en: ["Choose Renewal if you previously held an MRP/e-Passport and the details do not need to change.", "DAO/AAO regular fee: NPR 5,000 for 34 pages or NPR 10,000 for 66 pages; typical processing is 10–30 days.", "Department of Passports expedited fee: NPR 12,000 for 34 pages or NPR 20,000 for 66 pages; typically around two working days.", "Bring the current/previous passport and required identity documents.", "For lost or damaged passports, an additional NPR 5,000 applies to the ordinary fee under Schedule 4; confirm the exact fee for your age and service channel.", "If details need correction, do not choose ordinary Renewal without checking the official instructions."],
@@ -1089,7 +1093,9 @@ export const services = [
         href: "/services/passport/lost-stolen",
         icon: "shield-alert",
         title: { en: "Replacement – Lost/Stolen", np: "हराएको/चोरी भएको राहदानीको प्रतिस्थापन" },
-        summary: { en: "For a passport that has been lost or stolen.", np: "राहदानी हराएको वा चोरी भएको अवस्थामा नयाँ राहदानी लिन।" },
+        summary: { en: "Replace a lost or stolen Nepali passport: report and cancel the old record, documents, no police report/newspaper notice requirement, fees and application.", np: "हराएको वा चोरी भएको नेपाली राहदानीको अभिलेख रद्द गर्ने, कागजात, प्रहरी रिपोर्ट/पत्रिकाको सूचना नचाहिने नियम, शुल्क र नयाँ आवेदन प्रक्रिया।" },
+        seoTitle: { en: "Lost Passport Nepal: Report & Replacement", np: "पासपोर्ट हराएमा: रिपोर्ट र नयाँ राहदानी प्रक्रिया" },
+        seoDesc: { en: "What to do when a Nepali passport is lost or stolen: official cancellation, required documents, no police report or newspaper notice, fees and replacement.", np: "नेपाली पासपोर्ट हराए वा चोरी भएमा के गर्ने? आधिकारिक रद्द प्रक्रिया, कागजात, प्रहरी रिपोर्ट/पत्रिकाको सूचना नचाहिने नियम र नयाँ राहदानी शुल्क।" },
         details: {
           bullets: {
             en: ["Select Replacement – Lost/Stolen.", "Contact the nearest passport application centre promptly to report the loss and request cancellation of the lost passport record.", "A passport reported as lost or stolen must not be used for travel even if it is later recovered."],
@@ -1102,7 +1108,9 @@ export const services = [
         href: "/services/passport/damaged",
         icon: "file-pen",
         title: { en: "Replacement – Damaged", np: "बिग्रिएको राहदानीको प्रतिस्थापन" },
-        summary: { en: "For torn, damaged or otherwise unusable passport booklets.", np: "च्यातिएको, बिग्रिएको वा प्रयोग गर्न नमिल्ने राहदानीको सट्टामा।" },
+        summary: { en: "Replace a torn, damaged or unusable Nepali passport. Learn the original-booklet requirement, documents, Official Error cases, fees and application steps.", np: "च्यातिएको, बिग्रिएको वा प्रयोग गर्न नमिल्ने नेपाली राहदानी प्रतिस्थापन गर्ने तरिका: सक्कल पुस्तिका, कागजात, Official Error, शुल्क र आवेदन।" },
+        seoTitle: { en: "Damaged Passport Nepal: Replacement Guide", np: "बिग्रिएको पासपोर्ट: प्रतिस्थापन प्रक्रिया र शुल्क" },
+        seoDesc: { en: "Nepal damaged passport replacement guide: original damaged booklet, citizenship and NIN, applicant or office error, fees, appointment and steps.", np: "बिग्रिएको नेपाली पासपोर्टको सक्कल पुस्तिका, नागरिकता, NIN, आवेदक वा कार्यालयको गल्ती, शुल्क, Appointment र प्रतिस्थापन प्रक्रिया।" },
         details: {
           bullets: {
             en: ["Select Replacement – Damaged when the passport booklet is damaged or unusable.", "Bring the damaged passport and supporting identity documents.", "If the error was made by the issuing office, follow the Department’s specific official-error instructions."],
@@ -1115,7 +1123,9 @@ export const services = [
         href: "/services/passport/data-correction",
         icon: "file-pen",
         title: { en: "Correcting an Application Error", np: "आवेदनमा भएको त्रुटि सच्याउने प्रक्रिया" },
-        summary: { en: "Choose Modification – Data Correction when an applicant needs to correct or change details from the previous passport.", np: "अघिल्लो राहदानीमा भएका विवरण आवेदकले सच्याउन वा परिवर्तन गर्नुपर्ने भए Modification – Data Correction विकल्प छान्नुहोस्।" },
+        summary: { en: "Correct personal details in an issued Nepali passport or a submitted application: applicant error vs official error, proof documents, fees and correction steps.", np: "जारी राहदानी वा बुझाइसकेको आवेदनमा नाम, जन्ममिति लगायत विवरण सच्याउने तरिका: आवेदकको गल्ती, कार्यालयको गल्ती, प्रमाण कागजात र शुल्क।" },
+        seoTitle: { en: "Nepal Passport Data Correction: Documents", np: "पासपोर्ट विवरण सच्याउने: कागजात र प्रक्रिया" },
+        seoDesc: { en: "How to correct Nepali passport details: Modification–Data Correction, official vs applicant error, supporting certificates, enrolment-centre steps and fees.", np: "नेपाली पासपोर्टमा नाम, जन्ममिति वा अन्य विवरण सच्याउने, Official Error र Personal Error छुट्याउने, प्रमाणपत्र, केन्द्रको प्रक्रिया र शुल्क।" },
         details: {
           bullets: {
             en: ["Choose Modification – Data Correction when the applicant needs to correct or change details from the previous passport, as described by the Department.", "If the mistake was made by the issuing office, follow the Department’s Official Error instructions instead of assuming the applicant-correction route applies.", "If a submitted application contains a mistake, request correction at the enrolment centre before photo capture and final approval."],
@@ -1158,6 +1168,8 @@ export function localize(s, lang) {
       href: c.href,
       title: c.title[lang],
       summary: c.summary[lang],
+      seoTitle: c.seoTitle ? c.seoTitle[lang] : "",
+      seoDesc: c.seoDesc ? c.seoDesc[lang] : "",
       details: c.details
         ? {
             fee: c.details.fee ? c.details.fee[lang] : "",
