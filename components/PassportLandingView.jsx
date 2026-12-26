@@ -29,7 +29,7 @@ export default function PassportLandingView({ lang, s, schema, faqs }) {
   const np = lang === "np";
   const t = dict[lang];
   const startUrl = "https://online.nepalpassport.gov.np/";
-  const statusUrl = "https://nepalpassport.gov.np/";
+  const statusUrl = np ? "https://nepalpassport.gov.np/" : "https://nepalpassport.gov.np/en";
   const mapUrl = "https://www.google.com/maps/search/?api=1&query=Department+of+Passports+Tripureshwor+Kathmandu+Nepal";
   return (
     <div className="detail passport-landing">
@@ -50,6 +50,7 @@ export default function PassportLandingView({ lang, s, schema, faqs }) {
             <div className="passport-hero-actions">
               <a className="btn btn-primary" href={startUrl} target="_blank" rel="noopener noreferrer">{np ? "अनलाइन आवेदन सुरु गर्नुहोस्" : "Start online application"} <ExternalLink size={15} /></a>
               <a className="btn btn-ghost" href={officialLinks[lang][0][1]} target="_blank" rel="noopener noreferrer">{np ? "विभागको निर्देशन" : "Official instructions"} <ExternalLink size={15} /></a>
+              <a className="btn btn-ghost" href="#passport-status-check">{np ? "राहदानीको अवस्था जाँच" : "Check passport status"} <ArrowRight size={15} /></a>
             </div>
             <p className="passport-independent-note">{np ? "यो सरकारी वेबसाइट होइन; आधिकारिक निर्देशनलाई आधार मानेर तयार गरिएको स्वतन्त्र जानकारीमूलक गाइड हो।" : "This is an independent information guide, not a government website."}</p>
           </div>
@@ -62,9 +63,16 @@ export default function PassportLandingView({ lang, s, schema, faqs }) {
           <article><strong>{np ? "१६ वर्ष+" : "Age 16+"}</strong><span>{np ? "नेपालमा आवेदन गर्दा NIN अनिवार्य" : "NIN required when applying in Nepal"}</span></article>
         </section>
 
+        <section className="passport-apply-links passport-required-shortcut passport-status-shortcut" id="passport-status-check">
+          <h2>{np ? "Passport Status Check: राहदानीको अवस्था अनलाइन जाँच गर्नुहोस्" : "Check Nepal Passport Status Online"}</h2>
+          <p>{np ? <>आवेदन Submit गरेपछि पाएको <strong>Reference No./Barcode</strong> सुरक्षित राख्नुहोस्। राहदानी विभागको आधिकारिक वेबसाइटमा गएर त्यसैबाट “राहदानीको स्थिति जाँच” गर्न सकिन्छ। Reference नम्बर नभए विवरणबाट जाँच गर्ने विकल्पमा नागरिकता नम्बर, जन्ममिति (ई.सं.), जन्मस्थान र थर मागिन्छ।</> : <>After submitting your application, keep the <strong>Reference No./Barcode</strong>. Open the Department of Passports website and use “Check e-passport status”. If you do not have the reference number, the details-based option asks for your citizenship number, date of birth in AD, place of birth and surname.</>}</p>
+          <p className="passport-inline-note">{np ? <>विभागको FAQ अनुसार Nepal ePassport मोबाइल एपबाट पनि स्थिति हेर्न सकिन्छ। आवेदन अस्वीकृत भए उपलब्ध गराएको मोबाइल नम्बर र इमेलमा सूचना आउँछ; त्यसपछि सम्बन्धित दर्ता केन्द्रसँग सम्पर्क गर्नुहोस्। विभागले फोनबाट राहदानीको अवस्था जानकारी गराउन नसकिने जनाएको छ।</> : <>The Department’s FAQ also points applicants to the Nepal ePassport mobile app. If an application is rejected, the Department says a notice is sent to the mobile number and email provided; contact the enrolment centre for resubmission. The Department does not provide application-status updates by phone.</>}</p>
+          <a className="btn btn-primary" href={statusUrl} target="_blank" rel="noopener noreferrer">{np ? "आधिकारिक राहदानी Status Check खोल्नुहोस्" : "Open official passport status check"} <ExternalLink size={15} /></a>
+        </section>
+
         <section className="passport-apply-links" aria-label={np ? "अनलाइन सेवा" : "Online services"}>
           <h2>{np ? "अनलाइन राहदानी सेवा" : "Online passport services"}</h2>
-          <p>{np ? <>आधिकारिक <a href={startUrl} target="_blank" rel="noopener noreferrer">Passport application form (e-Passport online registration)</a> भर्नुहोस् र त्यहीँ उपलब्ध मिति/समयबाट <a href={startUrl} target="_blank" rel="noopener noreferrer">passport appointment</a> बुक गर्नुहोस्। आवेदनको अवस्था हेर्न <a href={statusUrl} target="_blank" rel="noopener noreferrer">passport status check / Check passport status</a> खोल्नुहोस्।</> : <>Complete the official <a href={startUrl} target="_blank" rel="noopener noreferrer">Passport application form (e-Passport online registration)</a>, book a <a href={startUrl} target="_blank" rel="noopener noreferrer">passport appointment</a> in the portal, or use the Department website to <a href={statusUrl} target="_blank" rel="noopener noreferrer">check passport status</a>.</>}</p>
+          <p>{np ? <>आधिकारिक <a href={startUrl} target="_blank" rel="noopener noreferrer">Passport application form (e-Passport online registration)</a> भर्नुहोस् र त्यहीँ उपलब्ध मिति/समयबाट <a href={startUrl} target="_blank" rel="noopener noreferrer">passport appointment</a> बुक गर्नुहोस्। आवेदनको अवस्था हेर्न <a href="#passport-status-check">passport status check / Check passport status</a> खोल्नुहोस्।</> : <>Complete the official <a href={startUrl} target="_blank" rel="noopener noreferrer">Passport application form (e-Passport online registration)</a>, book a <a href={startUrl} target="_blank" rel="noopener noreferrer">passport appointment</a> in the portal, or use the Department website to <a href={statusUrl} target="_blank" rel="noopener noreferrer">check passport status</a>.</>}</p>
           <p className="passport-inline-note">{np ? <>फाराम भर्नुअघि <a href="https://nepalpassport.gov.np/process/-6" target="_blank" rel="noopener noreferrer">राहदानी विभागको आधिकारिक फाराम भर्ने निर्देशन</a> पढ्नुहोस्।</> : <>Before starting, read the <a href="https://nepalpassport.gov.np/en/process/process-40" target="_blank" rel="noopener noreferrer">Department of Passports application instructions</a>.</>}</p>
         </section>
 
