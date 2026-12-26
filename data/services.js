@@ -982,18 +982,21 @@ export const services = [
       np: "नेपाल पासपोर्ट फाराम: आवेदन, कागजात र शुल्क",
     },
     seoDesc: {
-      en: "Nepal passport application form, e-passport online registration, required documents, NIN, DAO/AAO fees, appointment, status check and processing time.",
-      np: "नेपाल पासपोर्ट आवेदन फाराम, e-Passport अनलाइन दर्ता, नागरिकता, NIN, DAO/AAO शुल्क, Appointment, Status Check र लाग्ने समयबारे सरल गाइड।",
+      en: "Apply for a Nepal passport online: form, documents, NIN, fees and appointments. Check e-passport status using your reference number or applicant details.",
+      np: "नेपाल पासपोर्ट फाराम, अनलाइन आवेदन, कागजात, NIN र शुल्कबारे जान्नुहोस्। Reference No./Barcode वा विवरणबाट e-Passport Status Check गर्ने तरिका पनि।",
     },
     office: {
       en: "Department of Passports, Ministry of Foreign Affairs",
       np: "राहदानी विभाग, परराष्ट्र मन्त्रालय",
     },
     short: {
-      en: "Nepal e-Passport guide with verified DAO/AAO and Department fees, renewal documents, NIN rules, appointment, processing time and official application links.",
-      np: "नेपाल e-Passport गाइड: DAO/AAO तथा राहदानी विभागको शुल्क, नवीकरणका कागजात, NIN नियम, Appointment, लाग्ने समय र आधिकारिक आवेदन लिंक।",
+      en: "Nepal passport form and e-Passport guide covering documents, NIN, fees, appointments, processing time and official status-check options.",
+      np: "नेपाल पासपोर्ट आवेदन गाइड: कागजात, NIN, शुल्क, Appointment, लाग्ने समय र आधिकारिक राहदानी Status Check गर्ने तरिका।",
     },
     keywords: [
+      "passport nepal", "nepal passport", "passport department", "department of passport",
+      "passport check", "passport status", "passport check status", "passport online", "online passport",
+      "passport form online", "passport online form", "passport form nepal",
       "e passport nepal", "e-passport nepal", "nepal passport online apply",
       "passport application nepal", "passport pre enrollment nepal", "passport appointment nepal",
       "passport renewal nepal", "passport lost nepal", "passport damaged nepal",
