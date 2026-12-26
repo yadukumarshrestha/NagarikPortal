@@ -116,7 +116,12 @@ export async function POST(request) {
 
   let body;
   try {
-    body = await request.json();
+    const rawBody = await request.text();
+    if (new TextEncoder().encode(rawBody).byteLength > 2048) {
+      audit("request_too_large", ipHash, 413);
+      return json({ ok: false, error: "Request is too large." }, 413);
+    }
+    body = JSON.parse(rawBody);
   } catch {
     audit("invalid_json", ipHash, 400);
     return json({ ok: false, error: "Please submit a valid request." }, 400);
