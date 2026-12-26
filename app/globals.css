@@ -4721,3 +4721,8 @@ img { max-width: 100%; display: block; }
 .passport-status-spinner{animation:passport-status-spin 1s linear infinite}
 @keyframes passport-status-spin{to{transform:rotate(360deg)}}
 @media(max-width:600px){.passport-status-checker{padding:14px}.passport-status-input-row{display:grid}.passport-status-input-row .btn{width:100%;min-height:45px}.passport-status-result{padding:13px}}
+
+
+.passport-status-consent{display:flex;align-items:flex-start;gap:9px;margin-top:8px;padding:11px 12px;border:1px solid var(--line);border-radius:10px;background:var(--surface,#fff);font-size:12px!important;font-weight:500!important;line-height:1.55;color:var(--ink)!important;cursor:pointer}
+.passport-status-consent input{width:17px;height:17px;flex:none;margin:1px 0 0;accent-color:#0f766e}
+.passport-status-consent span{flex:1}
