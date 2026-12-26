@@ -5,6 +5,7 @@ import InteractiveChecklist from "@/components/InteractiveChecklist";
 import NidFaqSection from "@/components/NidFaqSection";
 import JsonLd from "@/components/JsonLd";
 import AdSlot from "@/components/AdSlot";
+import PassportStatusChecker from "@/components/PassportStatusChecker";
 import { site, lp } from "@/lib/site";
 import { dict } from "@/lib/i18n";
 
@@ -65,9 +66,9 @@ export default function PassportLandingView({ lang, s, schema, faqs }) {
 
         <section className="passport-apply-links passport-required-shortcut passport-status-shortcut" id="passport-status-check">
           <h2>{np ? "Passport Status Check: राहदानीको अवस्था अनलाइन जाँच गर्नुहोस्" : "Check Nepal Passport Status Online"}</h2>
-          <p>{np ? <>आवेदन Submit गरेपछि पाएको <strong>Reference No./Barcode</strong> सुरक्षित राख्नुहोस्। राहदानी विभागको आधिकारिक वेबसाइटमा गएर त्यसैबाट “राहदानीको स्थिति जाँच” गर्न सकिन्छ। Reference नम्बर नभए विवरणबाट जाँच गर्ने विकल्पमा नागरिकता नम्बर, जन्ममिति (ई.सं.), जन्मस्थान र थर मागिन्छ।</> : <>After submitting your application, keep the <strong>Reference No./Barcode</strong>. Open the Department of Passports website and use “Check e-passport status”. If you do not have the reference number, the details-based option asks for your citizenship number, date of birth in AD, place of birth and surname.</>}</p>
-          <p className="passport-inline-note">{np ? <>विभागको FAQ अनुसार Nepal ePassport मोबाइल एपबाट पनि स्थिति हेर्न सकिन्छ। आवेदन अस्वीकृत भए उपलब्ध गराएको मोबाइल नम्बर र इमेलमा सूचना आउँछ; त्यसपछि सम्बन्धित दर्ता केन्द्रसँग सम्पर्क गर्नुहोस्। विभागले फोनबाट राहदानीको अवस्था जानकारी गराउन नसकिने जनाएको छ।</> : <>The Department’s FAQ also points applicants to the Nepal ePassport mobile app. If an application is rejected, the Department says a notice is sent to the mobile number and email provided; contact the enrolment centre for resubmission. The Department does not provide application-status updates by phone.</>}</p>
-          <a className="btn btn-primary" href={statusUrl} target="_blank" rel="noopener noreferrer">{np ? "आधिकारिक राहदानी Status Check खोल्नुहोस्" : "Open official passport status check"} <ExternalLink size={15} /></a>
+          <p>{np ? <>आवेदन Submit गरेपछि प्राप्त <strong>Reference No./Barcode</strong> राखेर तलैबाट स्थिति जाँच गर्नुहोस्। Reference नम्बर नभए विभागको आधिकारिक वेबसाइटमा उपलब्ध विवरणबाट जाँच गर्ने विकल्प प्रयोग गर्न सक्नुहुन्छ।</> : <>Enter the <strong>Reference Number / Barcode</strong> from your application to check its latest status here. If you do not have the reference number, use the details-based option on the Department’s official website.</>}</p>
+          <p className="passport-inline-note">{np ? <>विभागको FAQ अनुसार Nepal ePassport मोबाइल एपबाट पनि स्थिति हेर्न सकिन्छ। आवेदन अस्वीकृत भए उपलब्ध गराएको मोबाइल नम्बर र इमेलमा सूचना आउन सक्छ; त्यसपछि सम्बन्धित नामांकन केन्द्रसँग सम्पर्क गर्नुहोस्।</> : <>The Nepal ePassport mobile app is another official status-check option. If an application is disapproved, contact your enrolment centre for the next steps.</>}</p>
+          <PassportStatusChecker lang={lang} />
         </section>
 
         <section className="passport-apply-links" aria-label={np ? "अनलाइन सेवा" : "Online services"}>
