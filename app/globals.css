@@ -4686,3 +4686,38 @@ img { max-width: 100%; display: block; }
 .passport-docs-quick-link{margin:8px 0 14px;font-size:13.5px}
 .passport-required-shortcut .btn{display:inline-flex;align-items:center;gap:8px;margin-top:4px}
 @media(max-width:680px){.passport-required-grid,.passport-related-links{grid-template-columns:minmax(0,1fr)}.passport-required-hero{padding:19px}.passport-required-card{padding:15px}.passport-required-actions{display:grid}.passport-required-actions .btn{justify-content:center}.passport-required-inline-link{align-items:flex-start}.passport-required-inline-link a{flex-basis:100%;margin-left:25px}}
+
+
+/* Live passport status checker */
+.passport-status-shortcut{scroll-margin-top:24px}
+.passport-status-checker{margin:18px 0 4px;padding:18px;border:1px solid var(--line);border-radius:14px;background:var(--surface,#fff)}
+.passport-status-checker-heading{display:flex;align-items:flex-start;gap:12px;margin-bottom:17px}
+.passport-status-checker-icon{display:grid;place-items:center;flex:none;width:38px;height:38px;border-radius:11px;background:rgba(15,118,110,.1);color:#0f766e}
+.passport-status-checker-heading h3{margin:0 0 5px;color:var(--navy);font-size:16px}
+.passport-status-checker-heading p{margin:0;color:var(--muted);font-size:13px;line-height:1.6}
+.passport-status-form{display:grid;gap:8px}
+.passport-status-form label{font-size:13px;font-weight:750;color:var(--navy)}
+.passport-status-input-row{display:flex;gap:9px;align-items:stretch}
+.passport-status-input-row input{min-width:0;flex:1;height:46px;padding:0 13px;border:1px solid var(--line);border-radius:10px;background:var(--white);color:var(--ink);font:inherit;font-size:14px}
+.passport-status-input-row input:focus{outline:3px solid rgba(15,118,110,.14);border-color:#0f766e}
+.passport-status-input-row .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:145px}
+.passport-status-input-row .btn:disabled{opacity:.6;cursor:not-allowed}
+.passport-status-privacy{margin:9px 0 0!important;color:var(--muted)!important;font-size:11.5px!important;line-height:1.55!important}
+.passport-status-feedback{display:flex;align-items:flex-start;gap:9px;margin:14px 0 0;padding:12px 13px;border:1px solid var(--line);border-radius:10px;font-size:13px;line-height:1.6}
+.passport-status-feedback svg{flex:none;margin-top:1px}
+.passport-status-error{border-color:rgba(185,28,28,.22);background:rgba(185,28,28,.045);color:#991b1b}
+.passport-status-result{margin-top:15px;padding:16px;border:1px solid var(--line);border-radius:12px;background:var(--white)}
+.passport-status-result-top{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.passport-status-result-top>strong{font-size:14px;color:var(--navy)}
+.passport-status-badge{display:inline-flex;align-items:center;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:800}
+.passport-status-badge.is-disapproved{background:rgba(185,28,28,.09);color:#991b1b}
+.passport-status-badge.is-neutral{background:rgba(100,116,139,.1);color:var(--ink)}
+.passport-status-message{margin:12px 0 8px!important;padding:12px;border-radius:9px;background:var(--surface,#f8fafc);font-size:14px!important;line-height:1.75!important;white-space:pre-wrap}
+.passport-status-date{margin:0!important;color:var(--muted)!important;font-size:12px!important}
+.passport-status-next-step{display:flex;align-items:flex-start;gap:8px;margin-top:12px;padding:10px 11px;border-radius:9px;background:rgba(185,28,28,.05);color:#991b1b;font-size:12.5px;line-height:1.6}
+.passport-status-next-step svg{flex:none;margin-top:1px}
+.passport-status-source{display:flex;align-items:center;gap:6px;margin-top:13px;color:var(--muted);font-size:11.5px}
+.passport-status-official-link{display:inline-flex;align-items:center;gap:7px;margin-top:12px;color:var(--crimson);font-size:12.5px;font-weight:750;text-decoration:underline;text-underline-offset:2px}
+.passport-status-spinner{animation:passport-status-spin 1s linear infinite}
+@keyframes passport-status-spin{to{transform:rotate(360deg)}}
+@media(max-width:600px){.passport-status-checker{padding:14px}.passport-status-input-row{display:grid}.passport-status-input-row .btn{width:100%;min-height:45px}.passport-status-result{padding:13px}}
